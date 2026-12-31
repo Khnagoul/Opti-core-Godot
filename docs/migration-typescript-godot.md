@@ -2,9 +2,9 @@
 
 ## Périmètre
 
-La référence est le commit `3e5f778` de [Khnagoul/Opti-core](https://github.com/Khnagoul/Opti-core), contenant 40 fichiers TypeScript. Chaque fichier source a un équivalent dans ce projet : domaines, données, point d’entrée, feuille de style, version et 15 fichiers de tests.
+La première vague de migration porte le commit `3e5f778` de [Khnagoul/Opti-core](https://github.com/Khnagoul/Opti-core), contenant 40 fichiers TypeScript. Chaque fichier source de ce socle a un équivalent dans ce projet : domaines, données, point d’entrée, feuille de style, version et 15 fichiers de tests.
 
-Cette migration porte les éléments **existants** dans le TypeScript. Elle n’invente pas les fonctionnalités seulement présentes dans le backlog : récompenses, sauvegarde, talents, sorts actifs ou cell shading.
+Un second volet porte la PR ouverte [#26](https://github.com/Khnagoul/Opti-core/pull/26), commit `2afd1b188b1a87911743fe7ef7ee3741223fa3b7`. Son inventaire et les choix d’adaptation sont documentés dans **[docs/references/pr-26-recovery.md](references/pr-26-recovery.md)**. Les autres PR récupérées sont isolées dans des branches et des pull requests séparées.
 
 ## Correspondance des fichiers
 
@@ -96,20 +96,18 @@ Les imports/exports ES sont remplacés par `preload`. Les réexports TypeScript 
 
 ### 8. Interface
 
-L’interface TypeScript actuelle ne contenait qu’un écran d’initialisation. Godot contient une tranche verticale supplémentaire : sélection d’une arme et d’une gemme, stats, DPS, combat automatique et journal.
+L’interface initiale TypeScript ne contenait qu’un écran d’initialisation. Godot propose maintenant deux onglets :
 
-Limites de cette interface :
+- **Combat rapide** : les **20 armes** et **20 gemmes** sont sélectionnables, avec stats, DPS et rencontre automatique. Seule la première gemme socketée est exposée et la sélection est désactivée pour les armes sans socket.
+- **Journal de run** : port de la PR #26 avec soins configurables, pause, reprise, rejeu, barres de PV, journal chronologique, clôture d’étage, pages de carnet, citations, lore, EXP, navigation et nouvelle run. Le carnet reste en mémoire pendant la run, comme dans la PR source.
 
-- les **20 armes** et **20 gemmes** sont sélectionnables ;
-- seule la **première gemme socketée** est exposée dans l’interface ;
-- la sélection de gemme est désactivée pour les armes sans socket ;
-- les armures, enchantements, contenants et étages sont disponibles dans les données, domaines et tests, mais n’ont pas encore leur interface complète de build ou de progression.
+Les armures, enchantements et contenants restent disponibles dans les données, domaines et tests, mais n’ont pas encore leur interface complète. Le rendu HTML du carnet est remplacé par du texte Godot brut, ce qui supprime le besoin d’échappement HTML.
 
 ### 9. Tests
 
-Les 15 fichiers `*.test.ts` ont chacun une suite `*.test.gd`. `tests/run_tests.gd` les exécute avec `tests/test_context.gd`.
+Les 15 fichiers `*.test.ts` du socle ont chacun une suite `*.test.gd`. Les quatre suites de la PR #26 ont été ajoutées. `tests/run_tests.gd` exécute maintenant **19 suites** avec `tests/test_context.gd`.
 
-Le nombre de contrôles n’est pas identique au nombre de tests Vitest : les boucles et assertions sont regroupées différemment, et les tests d’exceptions ne sont pas reproduits littéralement. La suite Godot effectue **307 vérifications dans 15 suites**. Le test de fumée UI effectue **9 vérifications**.
+Le nombre de contrôles n’est pas identique au nombre de tests Vitest : les boucles et assertions sont regroupées différemment, et les tests d’exceptions ne sont pas reproduits littéralement. La suite Godot effectue **344 vérifications dans 19 suites**. Les smoke tests ajoutent **10 contrôles** pour l’interface et **17** pour le parcours complet du journal.
 
 ## Parité numérique vérifiée
 
@@ -123,6 +121,11 @@ Le nombre de contrôles n’est pas identique au nombre de tests Vitest : les bo
 | Boss 2 | 22,25 PV restants avec le nouveau build | Identique |
 | Armures | 20 pièces, 10 slots, total 405 | Identique |
 
-## Fonctionnalités toujours absentes
+## Fonctionnalités encore absentes ou partielles
 
-Comme dans le TypeScript actuel, les effets spéciaux sont présents comme **définitions de contenu**, mais ne sont pas appliqués par le combat. Le cell shading, les récompenses, la sauvegarde, la méta-progression et la logique des talents/sorts actifs restent à construire.
+- Les effets spéciaux sont présents comme **définitions de contenu**, mais ne sont pas appliqués par le combat.
+- Les récompenses, le loot et la logique des talents/sorts actifs restent à construire.
+- Le carnet de la PR #26 reste en mémoire pendant la run ; sa persistance disque n’est pas encore implémentée.
+- L’API interactive pas à pas reste à construire.
+
+Pour le détail de la source et des adaptations, voir **[docs/references/pr-26-recovery.md](references/pr-26-recovery.md)**.
