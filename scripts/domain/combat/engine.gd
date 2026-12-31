@@ -1,5 +1,6 @@
 extends RefCounted
 
+const Types = preload("res://scripts/domain/shared/types.gd")
 const Stats = preload("res://scripts/domain/shared/stats.gd")
 const Equipment = preload("res://scripts/domain/shared/equipment.gd")
 const Combat = preload("res://scripts/domain/combat/combat.gd")
@@ -94,8 +95,9 @@ static func _create_result(combat_index: int, status: String, rounds: int, playe
 
 static func run_combat(player: Dictionary, enemy: Dictionary, options: Dictionary = {}, combat_index: int = 1) -> Dictionary:
 	assert(float(player["hp"]) > 0.0 and float(enemy["hp"]) > 0.0, "Un combat ne peut pas commencer à 0 PV")
-	var max_rounds: int = int(options.get("max_rounds", 100))
-	assert(max_rounds >= 1, "Le nombre maximum de rounds est invalide")
+	var max_rounds_value: Variant = options.get("max_rounds", 100)
+	assert(Types.is_integer(max_rounds_value) and int(max_rounds_value) >= 1, "Le nombre maximum de rounds est invalide")
+	var max_rounds: int = int(max_rounds_value)
 	var current_player: Dictionary = player.duplicate(true)
 	var current_enemy: Dictionary = enemy.duplicate(true)
 	var events: Array = []
@@ -112,14 +114,15 @@ static func run_combat(player: Dictionary, enemy: Dictionary, options: Dictionar
 			return _create_result(combat_index, "defeat", round_index, current_player, current_enemy, events)
 	if options.get("on_timeout", "error") == "defeat":
 		return _create_result(combat_index, "defeat", max_rounds, current_player, current_enemy, events)
-	assert(false, "Combat non terminé après %d rounds" % max_rounds)
+	push_error("Combat non terminé après %d rounds" % max_rounds)
 	return {}
 
 static func run_encounter(build: Dictionary, encounter: Dictionary, options: Dictionary = {}) -> Dictionary:
 	var enemies: Array = encounter.get("enemies", [])
 	assert(not enemies.is_empty(), "Une rencontre doit contenir au moins 1 adversaire")
-	var healing: float = float(options.get("healing_between_combats", 0.0))
-	assert(is_finite(healing) and healing >= 0.0, "Soin entre les combats invalide")
+	var healing_value: Variant = options.get("healing_between_combats", 0.0)
+	assert(Types.is_number(healing_value) and float(healing_value) >= 0.0, "Soin entre les combats invalide")
+	var healing: float = float(healing_value)
 	var player: Dictionary = create_player_combatant(build, options.get("coefficients", {}))
 	var combats: Array = []
 	var events: Array = []

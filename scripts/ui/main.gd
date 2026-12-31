@@ -45,6 +45,7 @@ func _build_interface() -> void:
 	title.add_theme_color_override("font_color", Color("8ecae6"))
 	layout.add_child(title)
 	layout.add_child(_make_label("Choisis une arme et une gemme, compare les stats, puis lance la rencontre automatique."))
+	layout.add_child(_make_label("80 contenus chargés : 20 armes, 20 armures, 20 gemmes et 20 enchantements."))
 
 	var grid := GridContainer.new()
 	grid.columns = 2
@@ -99,7 +100,7 @@ func _build_interface() -> void:
 	_log.add_theme_font_size_override("normal_font_size", 14)
 	layout.add_child(_log)
 
-	var footer := _make_label("Rendu provisoire — pas de cell shading, de récompense ou de sauvegarde dans cette tranche.", 13)
+	var footer := _make_label("Tous les domaines sont chargés — l’interface utilise le premier socket ; pas de cell shading ni de sauvegarde.", 13)
 	footer.add_theme_color_override("font_color", Color("9ca3af"))
 	layout.add_child(footer)
 
@@ -108,10 +109,18 @@ func _selected_id(option: OptionButton) -> String:
 		return ""
 	return str(option.get_item_metadata(option.selected))
 
+func _selected_weapon() -> Dictionary:
+	return Content.find_by_id(Content.weapons(), _selected_id(_weapon_option))
+
 func _current_build() -> Dictionary:
-	return Scenario.create_build(_selected_id(_weapon_option), _selected_id(_gem_option))
+	var weapon_id: String = _selected_id(_weapon_option)
+	var gem_id: String = _selected_id(_gem_option)
+	if int(_selected_weapon().get("socket_count", 0)) == 0:
+		gem_id = ""
+	return Scenario.create_build(weapon_id, gem_id)
 
 func _refresh_build() -> void:
+	_gem_option.disabled = int(_selected_weapon().get("socket_count", 0)) == 0
 	var build: Dictionary = _current_build()
 	var player: Dictionary = CombatEngine.create_player_combatant(build)
 	var damage: Dictionary = Combat.calculate_damage(float(player["base_damage"]), player["damage_type"], player["stats"])
@@ -156,7 +165,8 @@ func _combatant_max_hp(id: String, combat: Dictionary) -> float:
 
 func _render_result(build: Dictionary, result: Dictionary) -> void:
 	var equipment: Dictionary = build["equipment"][0]
-	var gem = equipment["gems"][0]
+	var gems: Array = equipment.get("gems", [])
+	var gem = gems[0] if not gems.is_empty() else null
 	var gem_name: String = "Aucune" if gem == null else str(gem["name"])
 	_log.clear()
 	_log.append_text("[b]Build[/b]  %s  +  %s\n" % [equipment["definition"]["name"], gem_name])

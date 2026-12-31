@@ -1,0 +1,597 @@
+[
+  {
+    "id": "lame-rouillee",
+    "kind": "equipment",
+    "name": "Lame rouillée",
+    "description": "Une lame simple pour commencer l’aventure.",
+    "rarity": "common",
+    "price": 8,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 2,
+    "category": "weapon",
+    "slot": "main_hand",
+    "base_damage": 1,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  },
+  {
+    "id": "coutelas-chasse",
+    "kind": "equipment",
+    "name": "Coutelas de chasse",
+    "description": "Une lame légère sans emplacement de gemme.",
+    "rarity": "common",
+    "price": 7,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 2,
+    "category": "weapon",
+    "slot": "main_hand",
+    "base_damage": 1,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 1,
+        "unit": "flat"
+      },
+      {
+        "stat": "hit_rating",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 0,
+    "effects": []
+  },
+  {
+    "id": "masse-apprenti",
+    "kind": "equipment",
+    "name": "Masse d’apprenti",
+    "description": "Une masse équilibrée pour les premiers combats.",
+    "rarity": "common",
+    "price": 9,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 2,
+    "category": "weapon",
+    "slot": "main_hand",
+    "base_damage": 2,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  },
+  {
+    "id": "arc-court",
+    "kind": "equipment",
+    "name": "Arc court",
+    "description": "Un arc souple adapté aux cibles proches.",
+    "rarity": "common",
+    "price": 12,
+    "unlock_cost": 1,
+    "min_floor": 1,
+    "storage_size": 3,
+    "category": "weapon",
+    "slot": "ranged",
+    "base_damage": 2,
+    "damage_type": "ranged",
+    "base_stats": [
+      {
+        "stat": "agility",
+        "value": 2,
+        "unit": "flat"
+      },
+      {
+        "stat": "ranged_damage",
+        "value": 1,
+        "unit": "flat"
+      },
+      {
+        "stat": "hit_rating",
+        "value": 3,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  },
+  {
+    "id": "hache-bucheron",
+    "kind": "equipment",
+    "name": "Hache de bûcheron",
+    "description": "Une hache robuste à deux mains.",
+    "rarity": "common",
+    "price": 14,
+    "unlock_cost": 1,
+    "min_floor": 1,
+    "storage_size": 3,
+    "category": "weapon",
+    "slot": "two_hand",
+    "base_damage": 3,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  },
+  {
+    "id": "lame-onde",
+    "kind": "equipment",
+    "name": "Lame d’onde",
+    "description": "Ses vibrations améliorent la précision des frappes.",
+    "rarity": "rare",
+    "price": 18,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 2,
+    "category": "weapon",
+    "slot": "main_hand",
+    "base_damage": 4,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 4,
+        "unit": "flat"
+      },
+      {
+        "stat": "critical_strike_rating",
+        "value": 5,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 2,
+    "effects": []
+  },
+  {
+    "id": "coutelas-void",
+    "kind": "equipment",
+    "name": "Coutelas du vide",
+    "description": "Peu de sockets, mais une puissance brute redoutable.",
+    "rarity": "epic",
+    "price": 34,
+    "unlock_cost": 5,
+    "min_floor": 4,
+    "storage_size": 2,
+    "category": "weapon",
+    "slot": "main_hand",
+    "base_damage": 7,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 7,
+        "unit": "flat"
+      },
+      {
+        "stat": "armor_penetration_rating",
+        "value": 6,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  },
+  {
+    "id": "baton-ancien",
+    "kind": "equipment",
+    "name": "Bâton ancien",
+    "description": "Un bâton qui favorise les sorts et la régénération.",
+    "rarity": "rare",
+    "price": 24,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 3,
+    "category": "weapon",
+    "slot": "two_hand",
+    "base_damage": 4,
+    "damage_type": "magic",
+    "base_stats": [
+      {
+        "stat": "intellect",
+        "value": 4,
+        "unit": "flat"
+      },
+      {
+        "stat": "spell_power",
+        "value": 2,
+        "unit": "flat"
+      },
+      {
+        "stat": "mana_per_5_seconds",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 3,
+    "effects": []
+  },
+  {
+    "id": "dague-ombre",
+    "kind": "equipment",
+    "name": "Dague de l’ombre",
+    "description": "Une dague discrète qui aide à éviter les coups.",
+    "rarity": "rare",
+    "price": 20,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 2,
+    "category": "weapon",
+    "slot": "main_hand",
+    "base_damage": 3,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 3,
+        "unit": "flat"
+      },
+      {
+        "stat": "agility",
+        "value": 2,
+        "unit": "flat"
+      },
+      {
+        "stat": "dodge_rating",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 2,
+    "effects": []
+  },
+  {
+    "id": "marteau-siege",
+    "kind": "equipment",
+    "name": "Marteau de siège",
+    "description": "Une arme lourde pensée pour briser les défenses.",
+    "rarity": "epic",
+    "price": 30,
+    "unlock_cost": 4,
+    "min_floor": 3,
+    "storage_size": 3,
+    "category": "weapon",
+    "slot": "two_hand",
+    "base_damage": 8,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 8,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 6,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  },
+  {
+    "id": "arc-long",
+    "kind": "equipment",
+    "name": "Arc long",
+    "description": "Un arc précis pour les combats à distance.",
+    "rarity": "rare",
+    "price": 24,
+    "unlock_cost": 3,
+    "min_floor": 2,
+    "storage_size": 3,
+    "category": "weapon",
+    "slot": "ranged",
+    "base_damage": 4,
+    "damage_type": "ranged",
+    "base_stats": [
+      {
+        "stat": "agility",
+        "value": 5,
+        "unit": "flat"
+      },
+      {
+        "stat": "ranged_damage",
+        "value": 2,
+        "unit": "flat"
+      },
+      {
+        "stat": "hit_rating",
+        "value": 6,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 2,
+    "effects": []
+  },
+  {
+    "id": "arbalete-lourde",
+    "kind": "equipment",
+    "name": "Arbalète lourde",
+    "description": "Ses projectiles perforent facilement les armures.",
+    "rarity": "epic",
+    "price": 32,
+    "unlock_cost": 4,
+    "min_floor": 4,
+    "storage_size": 3,
+    "category": "weapon",
+    "slot": "ranged",
+    "base_damage": 7,
+    "damage_type": "ranged",
+    "base_stats": [
+      {
+        "stat": "agility",
+        "value": 7,
+        "unit": "flat"
+      },
+      {
+        "stat": "ranged_damage",
+        "value": 3,
+        "unit": "flat"
+      },
+      {
+        "stat": "armor_penetration_rating",
+        "value": 8,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  },
+  {
+    "id": "lame-givre",
+    "kind": "equipment",
+    "name": "Lame de givre",
+    "description": "Une lame froide qui mélange attaque et magie.",
+    "rarity": "epic",
+    "price": 28,
+    "unlock_cost": 3,
+    "min_floor": 3,
+    "storage_size": 2,
+    "category": "weapon",
+    "slot": "main_hand",
+    "base_damage": 6,
+    "damage_type": "magic",
+    "base_stats": [
+      {
+        "stat": "intellect",
+        "value": 6,
+        "unit": "flat"
+      },
+      {
+        "stat": "spell_power",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 2,
+    "effects": []
+  },
+  {
+    "id": "lame-flamme",
+    "kind": "equipment",
+    "name": "Lame de flamme",
+    "description": "Une lame brûlante qui augmente les coups critiques.",
+    "rarity": "epic",
+    "price": 29,
+    "unlock_cost": 3,
+    "min_floor": 3,
+    "storage_size": 2,
+    "category": "weapon",
+    "slot": "main_hand",
+    "base_damage": 7,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 6,
+        "unit": "flat"
+      },
+      {
+        "stat": "critical_strike_rating",
+        "value": 8,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 2,
+    "effects": []
+  },
+  {
+    "id": "lance-gardien",
+    "kind": "equipment",
+    "name": "Lance du gardien",
+    "description": "Une lance qui protège autant qu’elle frappe.",
+    "rarity": "rare",
+    "price": 25,
+    "unlock_cost": 3,
+    "min_floor": 2,
+    "storage_size": 3,
+    "category": "weapon",
+    "slot": "two_hand",
+    "base_damage": 4,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 5,
+        "unit": "flat"
+      },
+      {
+        "stat": "defense_rating",
+        "value": 5,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 2,
+    "effects": []
+  },
+  {
+    "id": "couteau-rapide",
+    "kind": "equipment",
+    "name": "Couteau rapide",
+    "description": "Un couteau léger qui privilégie la vitesse.",
+    "rarity": "rare",
+    "price": 19,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 2,
+    "category": "weapon",
+    "slot": "main_hand",
+    "base_damage": 3,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 2,
+        "unit": "flat"
+      },
+      {
+        "stat": "haste_rating",
+        "value": 10,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 2,
+    "effects": []
+  },
+  {
+    "id": "masse-lourde",
+    "kind": "equipment",
+    "name": "Masse lourde",
+    "description": "Une puissance maximale sans socket pour les gemmes.",
+    "rarity": "epic",
+    "price": 33,
+    "unlock_cost": 5,
+    "min_floor": 4,
+    "storage_size": 3,
+    "category": "weapon",
+    "slot": "two_hand",
+    "base_damage": 9,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 9,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 8,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 0,
+    "effects": []
+  },
+  {
+    "id": "arc-elfique",
+    "kind": "equipment",
+    "name": "Arc elfique",
+    "description": "Un arc d’exception aux trois emplacements.",
+    "rarity": "mythic",
+    "price": 45,
+    "unlock_cost": 7,
+    "min_floor": 5,
+    "storage_size": 3,
+    "category": "weapon",
+    "slot": "ranged",
+    "base_damage": 12,
+    "damage_type": "ranged",
+    "base_stats": [
+      {
+        "stat": "agility",
+        "value": 12,
+        "unit": "flat"
+      },
+      {
+        "stat": "ranged_damage",
+        "value": 4,
+        "unit": "flat"
+      },
+      {
+        "stat": "critical_strike_rating",
+        "value": 10,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 3,
+    "effects": []
+  },
+  {
+    "id": "lame-astrale",
+    "kind": "equipment",
+    "name": "Lame astrale",
+    "description": "Une lame qui renforce toutes les caractéristiques.",
+    "rarity": "mythic",
+    "price": 48,
+    "unlock_cost": 8,
+    "min_floor": 5,
+    "storage_size": 2,
+    "category": "weapon",
+    "slot": "main_hand",
+    "base_damage": 12,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 10,
+        "unit": "flat"
+      },
+      {
+        "stat": "all_stats",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 3,
+    "effects": []
+  },
+  {
+    "id": "coutelas-neant",
+    "kind": "equipment",
+    "name": "Coutelas du néant",
+    "description": "L’ultime arme de perforation du set de base.",
+    "rarity": "mythic",
+    "price": 55,
+    "unlock_cost": 10,
+    "min_floor": 6,
+    "storage_size": 3,
+    "category": "weapon",
+    "slot": "two_hand",
+    "base_damage": 14,
+    "damage_type": "melee",
+    "base_stats": [
+      {
+        "stat": "strength",
+        "value": 14,
+        "unit": "flat"
+      },
+      {
+        "stat": "armor_penetration_rating",
+        "value": 12,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  }
+]
