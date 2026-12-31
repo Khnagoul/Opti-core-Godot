@@ -1,0 +1,468 @@
+[
+  {
+    "id": "force-endurance",
+    "kind": "gem",
+    "name": "Gemme de force et d’endurance",
+    "description": "Un bonus équilibré entre force et survie.",
+    "rarity": "common",
+    "price": 6,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "color": "red",
+    "bonuses": [
+      {
+        "stat": "strength",
+        "value": 6,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 6,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "agilite-esquive",
+    "kind": "gem",
+    "name": "Gemme d’agilité et d’esquive",
+    "description": "Une gemme pour les builds mobiles.",
+    "rarity": "common",
+    "price": 6,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "color": "red",
+    "bonuses": [
+      {
+        "stat": "agility",
+        "value": 6,
+        "unit": "flat"
+      },
+      {
+        "stat": "dodge_rating",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "intelligence-mana",
+    "kind": "gem",
+    "name": "Gemme d’intelligence et de mana",
+    "description": "Elle soutient les sorts et la régénération.",
+    "rarity": "common",
+    "price": 7,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "color": "blue",
+    "bonuses": [
+      {
+        "stat": "intellect",
+        "value": 6,
+        "unit": "flat"
+      },
+      {
+        "stat": "mana_per_5_seconds",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "esprit-sorts",
+    "kind": "gem",
+    "name": "Gemme d’esprit et de sorts",
+    "description": "Un bonus dédié à la magie.",
+    "rarity": "common",
+    "price": 7,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "color": "blue",
+    "bonuses": [
+      {
+        "stat": "spirit",
+        "value": 5,
+        "unit": "flat"
+      },
+      {
+        "stat": "spell_power",
+        "value": 7,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "polyvalente",
+    "kind": "gem",
+    "name": "Gemme polyvalente",
+    "description": "Elle augmente les cinq caractéristiques principales.",
+    "rarity": "rare",
+    "price": 14,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "color": "prismatic",
+    "bonuses": [
+      {
+        "stat": "all_stats",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "attaque-critique",
+    "kind": "gem",
+    "name": "Gemme d’attaque critique",
+    "description": "Un mélange de puissance et de critique.",
+    "rarity": "rare",
+    "price": 12,
+    "unlock_cost": 1,
+    "min_floor": 1,
+    "storage_size": 1,
+    "color": "orange",
+    "bonuses": [
+      {
+        "stat": "strength",
+        "value": 6,
+        "unit": "flat"
+      },
+      {
+        "stat": "critical_strike_rating",
+        "value": 6,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "melee-toucher",
+    "kind": "gem",
+    "name": "Gemme de mêlée précise",
+    "description": "Elle améliore les coups de mêlée et leur précision.",
+    "rarity": "common",
+    "price": 8,
+    "unlock_cost": 0,
+    "min_floor": 1,
+    "storage_size": 1,
+    "color": "orange",
+    "bonuses": [
+      {
+        "stat": "melee_damage",
+        "value": 3,
+        "unit": "flat"
+      },
+      {
+        "stat": "hit_rating",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "hate-expertise",
+    "kind": "gem",
+    "name": "Gemme de hâte et d’expertise",
+    "description": "Une gemme rapide et précise.",
+    "rarity": "rare",
+    "price": 12,
+    "unlock_cost": 1,
+    "min_floor": 1,
+    "storage_size": 1,
+    "color": "yellow",
+    "bonuses": [
+      {
+        "stat": "haste_rating",
+        "value": 8,
+        "unit": "flat"
+      },
+      {
+        "stat": "expertise_rating",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "penetration",
+    "kind": "gem",
+    "name": "Gemme de pénétration",
+    "description": "Elle perce les défenses physiques et magiques.",
+    "rarity": "rare",
+    "price": 13,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "color": "purple",
+    "bonuses": [
+      {
+        "stat": "armor_penetration_rating",
+        "value": 10,
+        "unit": "flat"
+      },
+      {
+        "stat": "spell_penetration",
+        "value": 12,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "defense-parade",
+    "kind": "gem",
+    "name": "Gemme de défense et de parade",
+    "description": "Un bonus défensif pour les builds au corps à corps.",
+    "rarity": "common",
+    "price": 8,
+    "unlock_cost": 0,
+    "min_floor": 1,
+    "storage_size": 1,
+    "color": "green",
+    "bonuses": [
+      {
+        "stat": "defense_rating",
+        "value": 5,
+        "unit": "flat"
+      },
+      {
+        "stat": "parry_rating",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "resilience-blocage",
+    "kind": "gem",
+    "name": "Gemme de résilience et de blocage",
+    "description": "Une gemme méta orientée protection.",
+    "rarity": "rare",
+    "price": 15,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "color": "meta",
+    "bonuses": [
+      {
+        "stat": "resilience_rating",
+        "value": 4,
+        "unit": "flat"
+      },
+      {
+        "stat": "shield_block_value",
+        "value": 3,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "resistances-mana",
+    "kind": "gem",
+    "name": "Gemme de résistances et de mana",
+    "description": "Elle protège contre les éléments et augmente le mana.",
+    "rarity": "rare",
+    "price": 14,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "color": "prismatic",
+    "bonuses": [
+      {
+        "stat": "resist_all",
+        "value": 3,
+        "unit": "flat"
+      },
+      {
+        "stat": "mana",
+        "value": 5,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "rubis-brut",
+    "kind": "gem",
+    "name": "Rubis brut",
+    "description": "Un rubis simple qui augmente la force.",
+    "rarity": "common",
+    "price": 7,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "color": "red",
+    "bonuses": [
+      {
+        "stat": "strength",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "jade-vital",
+    "kind": "gem",
+    "name": "Jade vital",
+    "description": "Un jade qui renforce fortement l’endurance.",
+    "rarity": "common",
+    "price": 7,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "color": "green",
+    "bonuses": [
+      {
+        "stat": "stamina",
+        "value": 20,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "topaze-nerveuse",
+    "kind": "gem",
+    "name": "Topaze nerveuse",
+    "description": "Une topaze qui augmente le score de critique.",
+    "rarity": "rare",
+    "price": 12,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "color": "yellow",
+    "bonuses": [
+      {
+        "stat": "critical_strike_rating",
+        "value": 6,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "saphir-veloce",
+    "kind": "gem",
+    "name": "Saphir véloce",
+    "description": "Un saphir qui accélère les actions.",
+    "rarity": "rare",
+    "price": 12,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "color": "blue",
+    "bonuses": [
+      {
+        "stat": "haste_rating",
+        "value": 12,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "opale-puissance",
+    "kind": "gem",
+    "name": "Opale de puissance",
+    "description": "Une opale épique au bonus global.",
+    "rarity": "epic",
+    "price": 20,
+    "unlock_cost": 5,
+    "min_floor": 4,
+    "storage_size": 1,
+    "color": "prismatic",
+    "bonuses": [
+      {
+        "stat": "all_stats",
+        "value": 3,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "grenat-sang",
+    "kind": "gem",
+    "name": "Grenat de sang",
+    "description": "Un grenat puissant pour les builds de force.",
+    "rarity": "epic",
+    "price": 18,
+    "unlock_cost": 4,
+    "min_floor": 3,
+    "storage_size": 1,
+    "color": "red",
+    "bonuses": [
+      {
+        "stat": "strength",
+        "value": 10,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 8,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "larme-cauchemar",
+    "kind": "gem",
+    "name": "Larme de cauchemar",
+    "description": "Une larme mythique au bonus global exceptionnel.",
+    "rarity": "mythic",
+    "price": 35,
+    "unlock_cost": 8,
+    "min_floor": 5,
+    "storage_size": 1,
+    "color": "prismatic",
+    "bonuses": [
+      {
+        "stat": "all_stats",
+        "value": 6,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "diamant-terre",
+    "kind": "gem",
+    "name": "Diamant de terre",
+    "description": "Un diamant qui renforce l’armure des objets.",
+    "rarity": "epic",
+    "price": 22,
+    "unlock_cost": 4,
+    "min_floor": 3,
+    "storage_size": 1,
+    "color": "meta",
+    "bonuses": [
+      {
+        "stat": "stamina",
+        "value": 20,
+        "unit": "flat"
+      }
+    ],
+    "effects": [
+      {
+        "id": "armor_from_items",
+        "value": 0.02,
+        "unit": "percent"
+      }
+    ]
+  }
+]

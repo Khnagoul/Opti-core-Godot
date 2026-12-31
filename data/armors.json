@@ -1,0 +1,612 @@
+[
+  {
+    "id": "casque-cuir",
+    "kind": "equipment",
+    "name": "Casque de cuir",
+    "description": "Un casque léger pour les premiers étages.",
+    "rarity": "common",
+    "price": 6,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 2,
+    "category": "armor",
+    "slot": "head",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 6,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 0,
+    "effects": []
+  },
+  {
+    "id": "casque-prisme",
+    "kind": "equipment",
+    "name": "Casque prisme",
+    "description": "Un casque cristallin qui soutient les sorts.",
+    "rarity": "rare",
+    "price": 18,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 2,
+    "category": "armor",
+    "slot": "head",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 25,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 20,
+        "unit": "flat"
+      },
+      {
+        "stat": "intellect",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  },
+  {
+    "id": "amulette-cuivre",
+    "kind": "equipment",
+    "name": "Amulette de cuivre",
+    "description": "Une amulette simple avec une légère protection.",
+    "rarity": "common",
+    "price": 5,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "category": "armor",
+    "slot": "neck",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 2,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 3,
+        "unit": "flat"
+      },
+      {
+        "stat": "spirit",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 0,
+    "effects": []
+  },
+  {
+    "id": "amulette-astrale",
+    "kind": "equipment",
+    "name": "Amulette astrale",
+    "description": "Une amulette qui renforce toutes les caractéristiques.",
+    "rarity": "epic",
+    "price": 26,
+    "unlock_cost": 4,
+    "min_floor": 3,
+    "storage_size": 1,
+    "category": "armor",
+    "slot": "neck",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 35,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 50,
+        "unit": "flat"
+      },
+      {
+        "stat": "all_stats",
+        "value": 3,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 2,
+    "effects": []
+  },
+  {
+    "id": "epaulieres-toile",
+    "kind": "equipment",
+    "name": "Épaulières de toile",
+    "description": "Des épaulières souples sans socket.",
+    "rarity": "common",
+    "price": 7,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 2,
+    "category": "armor",
+    "slot": "shoulders",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 6,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 5,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 0,
+    "effects": []
+  },
+  {
+    "id": "epaulieres-gardien",
+    "kind": "equipment",
+    "name": "Épaulières du gardien",
+    "description": "Des épaulières renforcées pour encaisser les coups.",
+    "rarity": "rare",
+    "price": 20,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 2,
+    "category": "armor",
+    "slot": "shoulders",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 30,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 20,
+        "unit": "flat"
+      },
+      {
+        "stat": "defense_rating",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  },
+  {
+    "id": "plastron-cuir",
+    "kind": "equipment",
+    "name": "Plastron de cuir",
+    "description": "Une armure de base avec un emplacement de gemme.",
+    "rarity": "common",
+    "price": 10,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 3,
+    "category": "armor",
+    "slot": "chest",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 10,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 8,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  },
+  {
+    "id": "egide-prisme",
+    "kind": "equipment",
+    "name": "Égide prisme",
+    "description": "Une armure cristalline très résistante.",
+    "rarity": "epic",
+    "price": 32,
+    "unlock_cost": 4,
+    "min_floor": 3,
+    "storage_size": 3,
+    "category": "armor",
+    "slot": "chest",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 70,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 60,
+        "unit": "flat"
+      },
+      {
+        "stat": "resist_all",
+        "value": 5,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 2,
+    "effects": []
+  },
+  {
+    "id": "brassards-cuir",
+    "kind": "equipment",
+    "name": "Brassards de cuir",
+    "description": "Des brassards simples et légers.",
+    "rarity": "common",
+    "price": 5,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "category": "armor",
+    "slot": "wrists",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 4,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 0,
+    "effects": []
+  },
+  {
+    "id": "brassards-ronces",
+    "kind": "equipment",
+    "name": "Brassards de ronces",
+    "description": "Des brassards qui ajoutent un peu de puissance.",
+    "rarity": "rare",
+    "price": 16,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "category": "armor",
+    "slot": "wrists",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 18,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 15,
+        "unit": "flat"
+      },
+      {
+        "stat": "strength",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  },
+  {
+    "id": "gants-toile",
+    "kind": "equipment",
+    "name": "Gants de toile",
+    "description": "Des gants souples qui favorisent la rapidité.",
+    "rarity": "common",
+    "price": 5,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "category": "armor",
+    "slot": "hands",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 3,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 3,
+        "unit": "flat"
+      },
+      {
+        "stat": "haste_rating",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 0,
+    "effects": []
+  },
+  {
+    "id": "gants-forge",
+    "kind": "equipment",
+    "name": "Gants de forge",
+    "description": "Des gants robustes pour augmenter la force.",
+    "rarity": "epic",
+    "price": 24,
+    "unlock_cost": 3,
+    "min_floor": 3,
+    "storage_size": 1,
+    "category": "armor",
+    "slot": "hands",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 40,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 45,
+        "unit": "flat"
+      },
+      {
+        "stat": "strength",
+        "value": 8,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 2,
+    "effects": []
+  },
+  {
+    "id": "ceinture-toile",
+    "kind": "equipment",
+    "name": "Ceinture de toile",
+    "description": "Une ceinture qui améliore légèrement la régénération.",
+    "rarity": "common",
+    "price": 5,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "category": "armor",
+    "slot": "waist",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 3,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 4,
+        "unit": "flat"
+      },
+      {
+        "stat": "mana_per_5_seconds",
+        "value": 1,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 0,
+    "effects": []
+  },
+  {
+    "id": "ceinture-bastion",
+    "kind": "equipment",
+    "name": "Ceinture bastion",
+    "description": "Une ceinture pensée pour la survie.",
+    "rarity": "rare",
+    "price": 19,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "category": "armor",
+    "slot": "waist",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 22,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 25,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 1,
+    "effects": []
+  },
+  {
+    "id": "jambieres-cuir",
+    "kind": "equipment",
+    "name": "Jambières de cuir",
+    "description": "Des jambières solides sans emplacement de gemme.",
+    "rarity": "common",
+    "price": 8,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 3,
+    "category": "armor",
+    "slot": "legs",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 8,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 6,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 0,
+    "effects": []
+  },
+  {
+    "id": "jambieres-givre",
+    "kind": "equipment",
+    "name": "Jambières de givre",
+    "description": "Des jambières froides qui renforcent les résistances.",
+    "rarity": "epic",
+    "price": 27,
+    "unlock_cost": 4,
+    "min_floor": 3,
+    "storage_size": 3,
+    "category": "armor",
+    "slot": "legs",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 55,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 55,
+        "unit": "flat"
+      },
+      {
+        "stat": "resist_all",
+        "value": 6,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 2,
+    "effects": []
+  },
+  {
+    "id": "bottes-cuir",
+    "kind": "equipment",
+    "name": "Bottes de cuir",
+    "description": "Des bottes légères pour rester mobile.",
+    "rarity": "common",
+    "price": 5,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "category": "armor",
+    "slot": "feet",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 4,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 4,
+        "unit": "flat"
+      },
+      {
+        "stat": "agility",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 0,
+    "effects": []
+  },
+  {
+    "id": "bottes-vent",
+    "kind": "equipment",
+    "name": "Bottes du vent",
+    "description": "Des bottes qui augmentent fortement la hâte.",
+    "rarity": "rare",
+    "price": 18,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "category": "armor",
+    "slot": "feet",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 18,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 20,
+        "unit": "flat"
+      },
+      {
+        "stat": "haste_rating",
+        "value": 12,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 2,
+    "effects": []
+  },
+  {
+    "id": "anneau-cuivre",
+    "kind": "equipment",
+    "name": "Anneau de cuivre",
+    "description": "Un anneau simple avec un léger bonus d’attaque.",
+    "rarity": "common",
+    "price": 5,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "category": "armor",
+    "slot": "ring",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 1,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 2,
+        "unit": "flat"
+      },
+      {
+        "stat": "strength",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 0,
+    "effects": []
+  },
+  {
+    "id": "anneau-core",
+    "kind": "equipment",
+    "name": "Anneau du Core",
+    "description": "Un anneau mythique avec trois sockets et un bonus global.",
+    "rarity": "mythic",
+    "price": 40,
+    "unlock_cost": 7,
+    "min_floor": 5,
+    "storage_size": 1,
+    "category": "armor",
+    "slot": "ring",
+    "base_stats": [
+      {
+        "stat": "armor",
+        "value": 45,
+        "unit": "flat"
+      },
+      {
+        "stat": "stamina",
+        "value": 100,
+        "unit": "flat"
+      },
+      {
+        "stat": "all_stats",
+        "value": 5,
+        "unit": "flat"
+      }
+    ],
+    "socket_count": 3,
+    "effects": []
+  }
+]

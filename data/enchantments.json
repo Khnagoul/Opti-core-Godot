@@ -1,0 +1,408 @@
+[
+  {
+    "id": "ronce",
+    "kind": "enchantment",
+    "name": "Ronce",
+    "description": "Inflige 4 dégâts à chaque attaque subie.",
+    "rarity": "common",
+    "price": 10,
+    "unlock_cost": 0,
+    "min_floor": 1,
+    "storage_size": 1,
+    "target": "any",
+    "bonuses": [],
+    "effects": [
+      {
+        "id": "thorns",
+        "value": 4,
+        "unit": "flat"
+      }
+    ]
+  },
+  {
+    "id": "siphon",
+    "kind": "enchantment",
+    "name": "Siphon",
+    "description": "Soigne de 15 % des dégâts infligés.",
+    "rarity": "rare",
+    "price": 15,
+    "unlock_cost": 2,
+    "min_floor": 1,
+    "storage_size": 1,
+    "target": "any",
+    "bonuses": [],
+    "effects": [
+      {
+        "id": "leech",
+        "value": 0.15,
+        "unit": "percent"
+      }
+    ]
+  },
+  {
+    "id": "echo",
+    "kind": "enchantment",
+    "name": "Écho",
+    "description": "Répète parfois un sort à puissance réduite.",
+    "rarity": "epic",
+    "price": 20,
+    "unlock_cost": 4,
+    "min_floor": 2,
+    "storage_size": 1,
+    "target": "focus",
+    "bonuses": [],
+    "effects": [
+      {
+        "id": "echo",
+        "value": 0.25,
+        "unit": "percent"
+      }
+    ]
+  },
+  {
+    "id": "execution",
+    "kind": "enchantment",
+    "name": "Exécution",
+    "description": "Augmente les dégâts contre les ennemis affaiblis.",
+    "rarity": "epic",
+    "price": 22,
+    "unlock_cost": 5,
+    "min_floor": 3,
+    "storage_size": 1,
+    "target": "weapon",
+    "bonuses": [],
+    "effects": [
+      {
+        "id": "execution",
+        "value": 0.3,
+        "unit": "percent"
+      }
+    ]
+  },
+  {
+    "id": "surcharge",
+    "kind": "enchantment",
+    "name": "Surcharge",
+    "description": "Augmente les sorts au prix du mana maximum.",
+    "rarity": "mythic",
+    "price": 24,
+    "unlock_cost": 6,
+    "min_floor": 4,
+    "storage_size": 1,
+    "target": "focus",
+    "bonuses": [
+      {
+        "stat": "mana",
+        "value": -10,
+        "unit": "flat"
+      }
+    ],
+    "effects": [
+      {
+        "id": "overcharge",
+        "value": 0.3,
+        "unit": "percent"
+      }
+    ]
+  },
+  {
+    "id": "affutage",
+    "kind": "enchantment",
+    "name": "Affûtage",
+    "description": "Ajoute 2 dégâts à toutes les attaques.",
+    "rarity": "common",
+    "price": 8,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "target": "weapon",
+    "bonuses": [
+      {
+        "stat": "damage_bonus",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "protection",
+    "kind": "enchantment",
+    "name": "Protection",
+    "description": "Ajoute 10 points d’armure.",
+    "rarity": "common",
+    "price": 8,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "target": "armor",
+    "bonuses": [
+      {
+        "stat": "armor",
+        "value": 10,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "vitalite",
+    "kind": "enchantment",
+    "name": "Vitalité",
+    "description": "Ajoute 15 points d’endurance.",
+    "rarity": "common",
+    "price": 10,
+    "unlock_cost": 0,
+    "min_floor": 0,
+    "storage_size": 1,
+    "target": "any",
+    "bonuses": [
+      {
+        "stat": "stamina",
+        "value": 15,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "precision",
+    "kind": "enchantment",
+    "name": "Précision",
+    "description": "Augmente le score de toucher.",
+    "rarity": "rare",
+    "price": 12,
+    "unlock_cost": 1,
+    "min_floor": 1,
+    "storage_size": 1,
+    "target": "weapon",
+    "bonuses": [
+      {
+        "stat": "hit_rating",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "hate",
+    "kind": "enchantment",
+    "name": "Hâte",
+    "description": "Augmente la hâte de 10 %.",
+    "rarity": "rare",
+    "price": 14,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "target": "weapon",
+    "bonuses": [
+      {
+        "stat": "haste_rating",
+        "value": 0.1,
+        "unit": "percent"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "puissance-sorts",
+    "kind": "enchantment",
+    "name": "Puissance des sorts",
+    "description": "Augmente la puissance des sorts de 10 %.",
+    "rarity": "rare",
+    "price": 14,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "target": "focus",
+    "bonuses": [
+      {
+        "stat": "spell_power",
+        "value": 0.1,
+        "unit": "percent"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "endurance",
+    "kind": "enchantment",
+    "name": "Endurance",
+    "description": "Augmente l’endurance de 20 %.",
+    "rarity": "rare",
+    "price": 12,
+    "unlock_cost": 1,
+    "min_floor": 1,
+    "storage_size": 1,
+    "target": "armor",
+    "bonuses": [
+      {
+        "stat": "stamina",
+        "value": 0.2,
+        "unit": "percent"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "penetration-enchantement",
+    "kind": "enchantment",
+    "name": "Pénétration",
+    "description": "Ajoute 10 points de pénétration d’armure.",
+    "rarity": "epic",
+    "price": 20,
+    "unlock_cost": 4,
+    "min_floor": 3,
+    "storage_size": 1,
+    "target": "weapon",
+    "bonuses": [
+      {
+        "stat": "armor_penetration_rating",
+        "value": 10,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "resistance",
+    "kind": "enchantment",
+    "name": "Résistance",
+    "description": "Augmente toutes les résistances de 8 points.",
+    "rarity": "epic",
+    "price": 18,
+    "unlock_cost": 3,
+    "min_floor": 3,
+    "storage_size": 1,
+    "target": "any",
+    "bonuses": [
+      {
+        "stat": "resist_all",
+        "value": 8,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "critique",
+    "kind": "enchantment",
+    "name": "Critique",
+    "description": "Ajoute 12 points de score de critique.",
+    "rarity": "epic",
+    "price": 22,
+    "unlock_cost": 4,
+    "min_floor": 3,
+    "storage_size": 1,
+    "target": "weapon",
+    "bonuses": [
+      {
+        "stat": "critical_strike_rating",
+        "value": 12,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "expertise",
+    "kind": "enchantment",
+    "name": "Expertise",
+    "description": "Augmente le score d’expertise.",
+    "rarity": "rare",
+    "price": 15,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "target": "any",
+    "bonuses": [
+      {
+        "stat": "expertise_rating",
+        "value": 5,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "mana",
+    "kind": "enchantment",
+    "name": "Mana",
+    "description": "Régénère 3 mana supplémentaires toutes les 5 secondes.",
+    "rarity": "rare",
+    "price": 14,
+    "unlock_cost": 2,
+    "min_floor": 2,
+    "storage_size": 1,
+    "target": "any",
+    "bonuses": [
+      {
+        "stat": "mana_per_5_seconds",
+        "value": 3,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "defense",
+    "kind": "enchantment",
+    "name": "Défense",
+    "description": "Ajoute 10 points de score de défense.",
+    "rarity": "epic",
+    "price": 20,
+    "unlock_cost": 3,
+    "min_floor": 3,
+    "storage_size": 1,
+    "target": "armor",
+    "bonuses": [
+      {
+        "stat": "defense_rating",
+        "value": 10,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "agilite",
+    "kind": "enchantment",
+    "name": "Agilité",
+    "description": "Ajoute 10 points d’agilité.",
+    "rarity": "epic",
+    "price": 20,
+    "unlock_cost": 4,
+    "min_floor": 3,
+    "storage_size": 1,
+    "target": "any",
+    "bonuses": [
+      {
+        "stat": "agility",
+        "value": 10,
+        "unit": "flat"
+      }
+    ],
+    "effects": []
+  },
+  {
+    "id": "benediction",
+    "kind": "enchantment",
+    "name": "Bénédiction",
+    "description": "Augmente les caractéristiques principales de 5 %.",
+    "rarity": "mythic",
+    "price": 35,
+    "unlock_cost": 8,
+    "min_floor": 5,
+    "storage_size": 1,
+    "target": "any",
+    "bonuses": [
+      {
+        "stat": "all_stats",
+        "value": 0.05,
+        "unit": "percent"
+      }
+    ],
+    "effects": []
+  }
+]

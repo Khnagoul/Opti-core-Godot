@@ -1,0 +1,29 @@
+{
+  "default_capacity": 10,
+  "definitions": [
+    {
+      "id": "ratelier-armes",
+      "name": "Râtelier d’armes",
+      "category": "weapon",
+      "capacity": 10
+    },
+    {
+      "id": "coffre-armures",
+      "name": "Coffre d’armures",
+      "category": "armor",
+      "capacity": 10
+    },
+    {
+      "id": "bibliotheque-parchemins",
+      "name": "Bibliothèque de parchemins",
+      "category": "enchantment",
+      "capacity": 10
+    },
+    {
+      "id": "sac-gemmes",
+      "name": "Sac de gemmes",
+      "category": "gem",
+      "capacity": 10
+    }
+  ]
+}
