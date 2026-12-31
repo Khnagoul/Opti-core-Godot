@@ -1,0 +1,498 @@
+itemId,name,kind,color,quality,itemLevel,phase,socketMatches,stats,effects,requirements,craftingProfession,requiredSkill,acquisition,url
+23121,Lustrous Azure Moonstone,cut,blue,uncommon,60,1,blue,mana_per_5_seconds=3,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=23121
+23118,Solid Azure Moonstone,cut,blue,uncommon,60,1,blue,stamina=9,,,Jewelcrafting,300,Jewelcrafting,https://www.wowhead.com/wotlk/item=23118
+23119,Sparkling Azure Moonstone,cut,blue,uncommon,60,1,blue,spirit=6,,,Jewelcrafting,305,Jewelcrafting,https://www.wowhead.com/wotlk/item=23119
+23120,Stormy Azure Moonstone,cut,blue,uncommon,60,1,blue,spell_penetration=8,,,Jewelcrafting,315,Jewelcrafting,https://www.wowhead.com/wotlk/item=23120
+23106,Dazzling Deep Peridot,cut,green,uncommon,60,1,blue|yellow,intellect=3 | mana_per_5_seconds=2,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=23106
+23105,Enduring Deep Peridot,cut,green,uncommon,60,1,blue|yellow,defense_rating=3 | stamina=4,,,Jewelcrafting,315,Jewelcrafting,https://www.wowhead.com/wotlk/item=23105
+23104,Jagged Deep Peridot,cut,green,uncommon,60,1,blue|yellow,critical_strike_rating=3 | stamina=4,,,Jewelcrafting,305,Jewelcrafting,https://www.wowhead.com/wotlk/item=23104
+23103,Radiant Deep Peridot,cut,green,uncommon,60,1,blue|yellow,critical_strike_rating=3 | spell_penetration=4,,,Jewelcrafting,300,Jewelcrafting,https://www.wowhead.com/wotlk/item=23103
+23100,Glinting Flame Spessarite,cut,orange,uncommon,60,1,red|yellow,hit_rating=3 | agility=3,,,Jewelcrafting,315,Jewelcrafting,https://www.wowhead.com/wotlk/item=23100
+23098,Inscribed Flame Spessarite,cut,orange,uncommon,60,1,red|yellow,critical_strike_rating=3 | strength=3,,,Jewelcrafting,300,Jewelcrafting,https://www.wowhead.com/wotlk/item=23098
+38547,Inscribed Ornate Topaz,cut,orange,epic,60,,red|yellow,attack_power=10 | critical_strike_rating=5,,,,,Honor Points,https://www.wowhead.com/wotlk/item=38547
+23099,Luminous Flame Spessarite,cut,orange,uncommon,60,1,red|yellow,spell_power=4 | intellect=3,,,Jewelcrafting,305,Jewelcrafting,https://www.wowhead.com/wotlk/item=23099
+23101,Potent Flame Spessarite,cut,orange,uncommon,60,1,red|yellow,critical_strike_rating=3 | spell_power=4,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=23101
+38548,Potent Ornate Topaz,cut,orange,epic,60,,red|yellow,spell_power=6 | critical_strike_rating=5,,,,,Honor Points,https://www.wowhead.com/wotlk/item=38548
+31866,Veiled Flame Spessarite,cut,orange,uncommon,60,1,red|yellow,hit_rating=3 | spell_power=4,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=31866
+31869,Wicked Flame Spessarite,cut,orange,uncommon,60,1,red|yellow,critical_strike_rating=3 | attack_power=6,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=31869
+45054,Prismatic Black Diamond,special,prismatic,uncommon,60,,,,"""The properties of this gem are unknown until it is cut.""",,Jewelcrafting,300,Jewelcrafting,https://www.wowhead.com/wotlk/item=45054
+31862,Balanced Shadow Draenite,cut,purple,uncommon,60,1,red|blue,attack_power=6 | stamina=4,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=31862
+23108,Glowing Shadow Draenite,cut,purple,uncommon,60,1,red|blue,spell_power=4 | stamina=4,,,Jewelcrafting,300,Jewelcrafting,https://www.wowhead.com/wotlk/item=23108
+31864,Infused Shadow Draenite,cut,purple,uncommon,60,1,red|blue,attack_power=6 | mana_per_5_seconds=1,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=31864
+32833,Purified Jaggal Pearl,cut,purple,uncommon,60,1,red|blue,spell_power=4 | spirit=3,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=32833
+32836,Purified Shadow Pearl,cut,purple,rare,60,1,red|blue,spell_power=5 | spirit=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=32836
+23109,Royal Shadow Draenite,cut,purple,uncommon,60,1,red|blue,spell_power=4 | mana_per_5_seconds=2,,,Jewelcrafting,305,Jewelcrafting,https://www.wowhead.com/wotlk/item=23109
+23110,Shifting Shadow Draenite,cut,purple,uncommon,60,1,red|blue,agility=3 | stamina=4,,,Jewelcrafting,315,Jewelcrafting,https://www.wowhead.com/wotlk/item=23110
+23111,Sovereign Shadow Draenite,cut,purple,uncommon,60,1,red|blue,strength=3 | stamina=4,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=23111
+23095,Bold Blood Garnet,cut,red,uncommon,60,1,red,strength=6,,,Jewelcrafting,305,Jewelcrafting,https://www.wowhead.com/wotlk/item=23095
+38545,Bold Ornate Ruby,cut,red,epic,60,,red,attack_power=20,,,,,Honor Points,https://www.wowhead.com/wotlk/item=38545
+28595,Bright Blood Garnet,cut,red,uncommon,60,1,red,attack_power=12,,,Jewelcrafting,305,Jewelcrafting,https://www.wowhead.com/wotlk/item=28595
+23097,Delicate Blood Garnet,cut,red,uncommon,60,1,red,agility=6,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=23097
+23096,Runed Blood Garnet,cut,red,uncommon,60,1,red,spell_power=7,,,Jewelcrafting,315,Jewelcrafting,https://www.wowhead.com/wotlk/item=23096
+38549,Runed Ornate Ruby,cut,red,epic,60,,red,spell_power=12,,,,,Honor Points,https://www.wowhead.com/wotlk/item=38549
+23094,Teardrop Blood Garnet,cut,red,uncommon,60,1,red,spell_power=7,,,Jewelcrafting,300,Jewelcrafting,https://www.wowhead.com/wotlk/item=23094
+23113,Brilliant Golden Draenite,cut,yellow,uncommon,60,1,yellow,intellect=6,,,Jewelcrafting,300,Jewelcrafting,https://www.wowhead.com/wotlk/item=23113
+23114,Gleaming Golden Draenite,cut,yellow,uncommon,60,1,yellow,critical_strike_rating=6,,,Jewelcrafting,305,Jewelcrafting,https://www.wowhead.com/wotlk/item=23114
+38546,Gleaming Ornate Dawnstone,cut,yellow,epic,60,,yellow,critical_strike_rating=10,,,,,Honor Points,https://www.wowhead.com/wotlk/item=38546
+31860,Great Golden Draenite,cut,yellow,uncommon,60,1,yellow,hit_rating=6,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=31860
+23116,Rigid Golden Draenite,cut,yellow,uncommon,60,1,yellow,hit_rating=6,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=23116
+28290,Smooth Golden Draenite,cut,yellow,uncommon,60,1,yellow,critical_strike_rating=6,,,Jewelcrafting,325,Jewelcrafting,https://www.wowhead.com/wotlk/item=28290
+38550,Smooth Ornate Dawnstone,cut,yellow,epic,60,,yellow,critical_strike_rating=10,,,,,Honor Points,https://www.wowhead.com/wotlk/item=38550
+27679,Sublime Mystic Dawnstone,cut,yellow,epic,60,,yellow,resilience_rating=10,,,,,Other PvP,https://www.wowhead.com/wotlk/item=27679
+23115,Thick Golden Draenite,cut,yellow,uncommon,60,1,yellow,defense_rating=6,,,Jewelcrafting,315,Jewelcrafting,https://www.wowhead.com/wotlk/item=23115
+33135,Falling Star,cut,blue,epic,70,1,blue,stamina=18,,Requires Jewelcrafting (360),Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=33135
+39927,Lustrous Chalcedony,cut,blue,uncommon,70,1,blue,mana_per_5_seconds=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39927
+32202,Lustrous Empyrean Sapphire,cut,blue,epic,70,1,blue,mana_per_5_seconds=5,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32202
+24037,Lustrous Star of Elune,cut,blue,rare,70,1,blue,mana_per_5_seconds=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24037
+41440,Perfect Lustrous Chalcedony,cut,blue,uncommon,70,1,blue,mana_per_5_seconds=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41440
+41441,Perfect Solid Chalcedony,cut,blue,uncommon,70,1,blue,stamina=21,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41441
+41442,Perfect Sparkling Chalcedony,cut,blue,uncommon,70,1,blue,spirit=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41442
+41443,Perfect Stormy Chalcedony,cut,blue,uncommon,70,1,blue,spell_penetration=18,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41443
+39919,Solid Chalcedony,cut,blue,uncommon,70,1,blue,stamina=18,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39919
+32200,Solid Empyrean Sapphire,cut,blue,epic,70,1,blue,stamina=15,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32200
+24033,Solid Star of Elune,cut,blue,rare,70,1,blue,stamina=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24033
+39920,Sparkling Chalcedony,cut,blue,uncommon,70,1,blue,spirit=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39920
+32201,Sparkling Empyrean Sapphire,cut,blue,epic,70,1,blue,spirit=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32201
+24035,Sparkling Star of Elune,cut,blue,rare,70,1,blue,spirit=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24035
+39932,Stormy Chalcedony,cut,blue,uncommon,70,1,blue,spell_penetration=15,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39932
+32203,Stormy Empyrean Sapphire,cut,blue,epic,70,1,blue,spell_penetration=13,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32203
+24039,Stormy Star of Elune,cut,blue,rare,70,1,blue,spell_penetration=10,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24039
+39984,Dazzling Dark Jade,cut,green,uncommon,70,1,blue|yellow,intellect=6 | mana_per_5_seconds=3,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39984
+32225,Dazzling Seaspray Emerald,cut,green,epic,70,1,blue|yellow,intellect=5 | mana_per_5_seconds=3,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32225
+24065,Dazzling Talasite,cut,green,rare,70,1,blue|yellow,intellect=4 | mana_per_5_seconds=2,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24065
+39976,Enduring Dark Jade,cut,green,uncommon,70,1,blue|yellow,defense_rating=6 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39976
+32223,Enduring Seaspray Emerald,cut,green,epic,70,1,blue|yellow,defense_rating=5 | stamina=7,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32223
+24062,Enduring Talasite,cut,green,rare,70,1,blue|yellow,defense_rating=4 | stamina=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24062
+39989,Energized Dark Jade,cut,green,uncommon,70,1,blue|yellow,haste_rating=6 | mana_per_5_seconds=3,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39989
+39978,Forceful Dark Jade,cut,green,uncommon,70,1,blue|yellow,haste_rating=6 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39978
+35759,Forceful Seaspray Emerald,cut,green,epic,70,1,blue|yellow,haste_rating=5 | stamina=7,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=35759
+35318,Forceful Talasite,cut,green,rare,70,1,blue|yellow,haste_rating=4 | stamina=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=35318
+39983,Intricate Dark Jade,cut,green,uncommon,70,1,blue|yellow,haste_rating=6 | spirit=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39983
+39974,Jagged Dark Jade,cut,green,uncommon,70,1,blue|yellow,critical_strike_rating=6 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39974
+32226,Jagged Seaspray Emerald,cut,green,epic,70,1,blue|yellow,critical_strike_rating=5 | stamina=7,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32226
+24067,Jagged Talasite,cut,green,rare,70,1,blue|yellow,critical_strike_rating=4 | stamina=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24067
+39986,Lambent Dark Jade,cut,green,uncommon,70,1,blue|yellow,hit_rating=6 | mana_per_5_seconds=3,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39986
+39980,Misty Dark Jade,cut,green,uncommon,70,1,blue|yellow,critical_strike_rating=6 | spirit=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39980
+39988,Opaque Dark Jade,cut,green,uncommon,70,1,blue|yellow,resilience_rating=6 | mana_per_5_seconds=3,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39988
+41463,Perfect Dazzling Dark Jade,cut,green,uncommon,70,1,blue|yellow,intellect=7 | mana_per_5_seconds=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41463
+41464,Perfect Enduring Dark Jade,cut,green,uncommon,70,1,blue|yellow,defense_rating=7 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41464
+41465,Perfect Energized Dark Jade,cut,green,uncommon,70,1,blue|yellow,haste_rating=7 | mana_per_5_seconds=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41465
+41466,Perfect Forceful Dark Jade,cut,green,uncommon,70,1,blue|yellow,haste_rating=7 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41466
+41467,Perfect Intricate Dark Jade,cut,green,uncommon,70,1,blue|yellow,haste_rating=7 | spirit=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41467
+41468,Perfect Jagged Dark Jade,cut,green,uncommon,70,1,blue|yellow,critical_strike_rating=7 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41468
+41469,Perfect Lambent Dark Jade,cut,green,uncommon,70,1,blue|yellow,hit_rating=7 | mana_per_5_seconds=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41469
+41470,Perfect Misty Dark Jade,cut,green,uncommon,70,1,blue|yellow,critical_strike_rating=7 | spirit=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41470
+41471,Perfect Opaque Dark Jade,cut,green,uncommon,70,1,blue|yellow,resilience_rating=7 | mana_per_5_seconds=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41471
+41472,Perfect Radiant Dark Jade,cut,green,uncommon,70,1,blue|yellow,critical_strike_rating=7 | spell_penetration=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41472
+41473,Perfect Seer's Dark Jade,cut,green,uncommon,70,1,blue|yellow,intellect=7 | spirit=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41473
+41474,Perfect Shattered Dark Jade,cut,green,uncommon,70,1,blue|yellow,haste_rating=7 | spell_penetration=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41474
+41475,Perfect Shining Dark Jade,cut,green,uncommon,70,1,blue|yellow,hit_rating=7 | spirit=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41475
+41476,Perfect Steady Dark Jade,cut,green,uncommon,70,1,blue|yellow,resilience_rating=7 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41476
+41477,Perfect Sundered Dark Jade,cut,green,uncommon,70,1,blue|yellow,critical_strike_rating=7 | mana_per_5_seconds=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41477
+41478,Perfect Tense Dark Jade,cut,green,uncommon,70,1,blue|yellow,hit_rating=7 | spell_penetration=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41478
+41479,Perfect Timeless Dark Jade,cut,green,uncommon,70,1,blue|yellow,intellect=7 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41479
+41480,Perfect Turbid Dark Jade,cut,green,uncommon,70,1,blue|yellow,resilience_rating=7 | spirit=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41480
+41481,Perfect Vivid Dark Jade,cut,green,uncommon,70,1,blue|yellow,hit_rating=7 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41481
+39990,Radiant Dark Jade,cut,green,uncommon,70,1,blue|yellow,critical_strike_rating=6 | spell_penetration=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39990
+32224,Radiant Seaspray Emerald,cut,green,epic,70,1,blue|yellow,critical_strike_rating=5 | spell_penetration=6,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32224
+24066,Radiant Talasite,cut,green,rare,70,1,blue|yellow,critical_strike_rating=4 | spell_penetration=5,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24066
+39979,Seer's Dark Jade,cut,green,uncommon,70,1,blue|yellow,intellect=6 | spirit=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39979
+39992,Shattered Dark Jade,cut,green,uncommon,70,1,blue|yellow,haste_rating=6 | spell_penetration=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39992
+39981,Shining Dark Jade,cut,green,uncommon,70,1,blue|yellow,hit_rating=6 | spirit=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39981
+39977,Steady Dark Jade,cut,green,uncommon,70,1,blue|yellow,resilience_rating=6 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39977
+35758,Steady Seaspray Emerald,cut,green,epic,70,1,blue|yellow,resilience_rating=5 | stamina=7,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=35758
+33782,Steady Talasite,cut,green,rare,70,1,blue|yellow,resilience_rating=4 | stamina=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=33782
+39985,Sundered Dark Jade,cut,green,uncommon,70,1,blue|yellow,critical_strike_rating=6 | mana_per_5_seconds=3,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39985
+39991,Tense Dark Jade,cut,green,uncommon,70,1,blue|yellow,hit_rating=6 | spell_penetration=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39991
+39968,Timeless Dark Jade,cut,green,uncommon,70,1,blue|yellow,intellect=6 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39968
+39982,Turbid Dark Jade,cut,green,uncommon,70,1,blue|yellow,resilience_rating=6 | spirit=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39982
+39975,Vivid Dark Jade,cut,green,uncommon,70,1,blue|yellow,hit_rating=6 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39975
+25897,Bracing Earthstorm Diamond,cut,meta,rare,70,1,meta,spell_power=14,2% Reduced Threat,Requires more Red gems than Blue gems,Jewelcrafting,365,Jewelcrafting,https://www.wowhead.com/wotlk/item=25897
+25899,Brutal Earthstorm Diamond,cut,meta,rare,70,1,meta,melee_damage=3,Chance to Stun Target,Requires at least 2 Red Gems | Requires at least 2 Yellow Gems | Requires at least 2 Blue Gems,Jewelcrafting,365,Jewelcrafting,https://www.wowhead.com/wotlk/item=25899
+34220,Chaotic Skyfire Diamond,cut,meta,rare,70,1,meta,critical_strike_rating=12,3% Increased Critical Damage,Requires at least 2 Blue Gems,Jewelcrafting,365,Jewelcrafting,https://www.wowhead.com/wotlk/item=34220
+25890,Destructive Skyfire Diamond,cut,meta,rare,70,1,meta,critical_strike_rating=14,1% Spell Reflect,Requires at least 2 Red Gems | Requires at least 2 Blue Gems | Requires at least 2 Yellow Gems,Jewelcrafting,365,Jewelcrafting,https://www.wowhead.com/wotlk/item=25890
+25867,Earthstorm Diamond,raw,meta,rare,70,,,,,,Alchemy,350,Alchemy,https://www.wowhead.com/wotlk/item=25867
+35503,Ember Skyfire Diamond,cut,meta,rare,70,1,meta,spell_power=14 | intellect=2%,,Requires at least 3 Red Gems,Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=35503
+25895,Enigmatic Skyfire Diamond,cut,meta,rare,70,1,meta,critical_strike_rating=12,Reduces Snare/Root Duration by 10%,Requires more Red gems than Yellow gems,Jewelcrafting,365,Jewelcrafting,https://www.wowhead.com/wotlk/item=25895
+35501,Eternal Earthstorm Diamond,cut,meta,rare,70,1,meta,defense_rating=12 | shield_block_value=5%,,Requires at least 2 Blue Gems | Requires at least 1 Yellow Gem,Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=35501
+25901,Insightful Earthstorm Diamond,cut,meta,rare,70,1,meta,intellect=12,Chance to restore mana on spellcast,Requires at least 2 Red Gems | Requires at least 2 Yellow Gems | Requires at least 2 Blue Gems,Jewelcrafting,365,Jewelcrafting,https://www.wowhead.com/wotlk/item=25901
+25893,Mystical Skyfire Diamond,cut,meta,rare,70,1,meta,,Chance to Increase Spell Cast Speed,Requires more Blue gems than Yellow gems,Jewelcrafting,365,Jewelcrafting,https://www.wowhead.com/wotlk/item=25893
+25896,Powerful Earthstorm Diamond,cut,meta,rare,70,1,meta,stamina=18,Stun Duration Reduced by 15%,Requires at least 3 Blue Gems,Jewelcrafting,365,Jewelcrafting,https://www.wowhead.com/wotlk/item=25896
+32409,Relentless Earthstorm Diamond,cut,meta,rare,70,1,meta,agility=12,3% Increased Critical Damage,Requires at least 2 Red Gems | Requires at least 2 Yellow Gems | Requires at least 2 Blue Gems,Jewelcrafting,365,Jewelcrafting,https://www.wowhead.com/wotlk/item=32409
+25868,Skyfire Diamond,raw,meta,rare,70,,,,,,Alchemy,350,Alchemy,https://www.wowhead.com/wotlk/item=25868
+25894,Swift Skyfire Diamond,cut,meta,rare,70,1,meta,attack_power=24,Minor Run Speed Increase,Requires at least 2 Yellow Gems | Requires at least 1 Red Gem,Jewelcrafting,365,Jewelcrafting,https://www.wowhead.com/wotlk/item=25894
+25898,Tenacious Earthstorm Diamond,cut,meta,rare,70,1,meta,defense_rating=12,Chance to Restore Health on hit,Requires at least 5 Blue Gems,Jewelcrafting,365,Jewelcrafting,https://www.wowhead.com/wotlk/item=25898
+32410,Thundering Skyfire Diamond,cut,meta,rare,70,1,meta,,Chance to Increase Melee/Ranged Attack Speed,Requires at least 2 Red Gems | Requires at least 2 Blue Gems | Requires at least 2 Yellow Gems,Jewelcrafting,365,Jewelcrafting,https://www.wowhead.com/wotlk/item=32410
+39966,Accurate Huge Citrine,cut,orange,uncommon,70,1,red|yellow,expertise_rating=6 | hit_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39966
+39949,Champion's Huge Citrine,cut,orange,uncommon,70,1,red|yellow,strength=6 | defense_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39949
+39952,Deadly Huge Citrine,cut,orange,uncommon,70,1,red|yellow,agility=6 | critical_strike_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39952
+39955,Deft Huge Citrine,cut,orange,uncommon,70,1,red|yellow,agility=6 | haste_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39955
+39958,Durable Huge Citrine,cut,orange,uncommon,70,1,red|yellow,spell_power=7 | resilience_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39958
+39962,Empowered Huge Citrine,cut,orange,uncommon,70,1,red|yellow,attack_power=12 | resilience_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39962
+39948,Etched Huge Citrine,cut,orange,uncommon,70,1,red|yellow,strength=6 | hit_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39948
+39951,Fierce Huge Citrine,cut,orange,uncommon,70,1,red|yellow,strength=6 | haste_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39951
+39965,Glimmering Huge Citrine,cut,orange,uncommon,70,1,red|yellow,parry_rating=6 | defense_rating=6,,,Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=39965
+39953,Glinting Huge Citrine,cut,orange,uncommon,70,1,red|yellow,agility=6 | hit_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39953
+24061,Glinting Noble Topaz,cut,orange,rare,70,1,red|yellow,hit_rating=4 | agility=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24061
+32220,Glinting Pyrestone,cut,orange,epic,70,1,red|yellow,hit_rating=5 | agility=5,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32220
+39947,Inscribed Huge Citrine,cut,orange,uncommon,70,1,red|yellow,strength=6 | critical_strike_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39947
+24058,Inscribed Noble Topaz,cut,orange,rare,70,1,red|yellow,critical_strike_rating=4 | strength=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24058
+32217,Inscribed Pyrestone,cut,orange,epic,70,1,red|yellow,critical_strike_rating=5 | strength=5,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32217
+39954,Lucent Huge Citrine,cut,orange,uncommon,70,1,red|yellow,agility=6 | resilience_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39954
+39946,Luminous Huge Citrine,cut,orange,uncommon,70,1,red|yellow,spell_power=7 | intellect=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39946
+24060,Luminous Noble Topaz,cut,orange,rare,70,1,red|yellow,spell_power=5 | intellect=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24060
+32219,Luminous Pyrestone,cut,orange,epic,70,1,red|yellow,spell_power=6 | intellect=5,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32219
+41482,Perfect Accurate Huge Citrine,cut,orange,uncommon,70,1,red|yellow,expertise_rating=7 | hit_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41482
+41483,Perfect Champion's Huge Citrine,cut,orange,uncommon,70,1,red|yellow,strength=7 | defense_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41483
+41484,Perfect Deadly Huge Citrine,cut,orange,uncommon,70,1,red|yellow,agility=7 | critical_strike_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41484
+41485,Perfect Deft Huge Citrine,cut,orange,uncommon,70,1,red|yellow,agility=7 | haste_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41485
+41486,Perfect Durable Huge Citrine,cut,orange,uncommon,70,1,red|yellow,spell_power=8 | resilience_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41486
+41487,Perfect Empowered Huge Citrine,cut,orange,uncommon,70,1,red|yellow,attack_power=14 | resilience_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41487
+41488,Perfect Etched Huge Citrine,cut,orange,uncommon,70,1,red|yellow,strength=7 | hit_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41488
+41489,Perfect Fierce Huge Citrine,cut,orange,uncommon,70,1,red|yellow,strength=7 | haste_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41489
+41490,Perfect Glimmering Huge Citrine,cut,orange,uncommon,70,1,red|yellow,parry_rating=7 | defense_rating=7,,,Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=41490
+41491,Perfect Glinting Huge Citrine,cut,orange,uncommon,70,1,red|yellow,agility=7 | hit_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41491
+41492,Perfect Inscribed Huge Citrine,cut,orange,uncommon,70,1,red|yellow,strength=7 | critical_strike_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41492
+41493,Perfect Lucent Huge Citrine,cut,orange,uncommon,70,1,red|yellow,agility=7 | resilience_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41493
+41494,Perfect Luminous Huge Citrine,cut,orange,uncommon,70,1,red|yellow,spell_power=8 | intellect=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41494
+41495,Perfect Potent Huge Citrine,cut,orange,uncommon,70,1,red|yellow,spell_power=8 | critical_strike_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41495
+41496,Perfect Pristine Huge Citrine,cut,orange,uncommon,70,1,red|yellow,attack_power=14 | hit_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41496
+41497,Perfect Reckless Huge Citrine,cut,orange,uncommon,70,1,red|yellow,spell_power=8 | haste_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41497
+41498,Perfect Resolute Huge Citrine,cut,orange,uncommon,70,1,red|yellow,expertise_rating=7 | defense_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41498
+41499,Perfect Resplendent Huge Citrine,cut,orange,uncommon,70,1,red|yellow,strength=7 | resilience_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41499
+41500,Perfect Stalwart Huge Citrine,cut,orange,uncommon,70,1,red|yellow,dodge_rating=7 | defense_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41500
+41501,Perfect Stark Huge Citrine,cut,orange,uncommon,70,1,red|yellow,attack_power=14 | haste_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41501
+41502,Perfect Veiled Huge Citrine,cut,orange,uncommon,70,1,red|yellow,spell_power=8 | hit_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41502
+41429,Perfect Wicked Huge Citrine,cut,orange,uncommon,70,1,red|yellow,attack_power=14 | critical_strike_rating=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41429
+39956,Potent Huge Citrine,cut,orange,uncommon,70,1,red|yellow,spell_power=7 | critical_strike_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39956
+24059,Potent Noble Topaz,cut,orange,rare,70,1,red|yellow,critical_strike_rating=4 | spell_power=5,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24059
+32218,Potent Pyrestone,cut,orange,epic,70,1,red|yellow,critical_strike_rating=5 | spell_power=6,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32218
+39961,Pristine Huge Citrine,cut,orange,uncommon,70,1,red|yellow,attack_power=12 | hit_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39961
+39959,Reckless Huge Citrine,cut,orange,uncommon,70,1,red|yellow,spell_power=7 | haste_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39959
+35316,Reckless Noble Topaz,cut,orange,rare,70,1,red|yellow,haste_rating=4 | spell_power=5,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=35316
+35760,Reckless Pyrestone,cut,orange,epic,70,1,red|yellow,haste_rating=5 | spell_power=6,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=35760
+39967,Resolute Huge Citrine,cut,orange,uncommon,70,1,red|yellow,expertise_rating=6 | defense_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39967
+39950,Resplendent Huge Citrine,cut,orange,uncommon,70,1,red|yellow,strength=6 | resilience_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39950
+39964,Stalwart Huge Citrine,cut,orange,uncommon,70,1,red|yellow,dodge_rating=6 | defense_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39964
+39963,Stark Huge Citrine,cut,orange,uncommon,70,1,red|yellow,attack_power=12 | haste_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39963
+39957,Veiled Huge Citrine,cut,orange,uncommon,70,1,red|yellow,spell_power=7 | hit_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39957
+31867,Veiled Noble Topaz,cut,orange,rare,70,1,red|yellow,hit_rating=4 | spell_power=5,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=31867
+32221,Veiled Pyrestone,cut,orange,epic,70,1,red|yellow,hit_rating=5 | spell_power=6,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32221
+39960,Wicked Huge Citrine,cut,orange,uncommon,70,1,red|yellow,attack_power=12 | critical_strike_rating=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39960
+31868,Wicked Noble Topaz,cut,orange,rare,70,1,red|yellow,critical_strike_rating=4 | attack_power=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=31868
+32222,Wicked Pyrestone,cut,orange,epic,70,1,red|yellow,critical_strike_rating=5 | attack_power=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32222
+42701,Enchanted Pearl,cut,prismatic,uncommon,70,1,any,all_stats=4,,,Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=42701
+22460,Prismatic Sphere,cut,prismatic,rare,70,1,red|blue|yellow,resist_all=3,,,Enchanting,325,Enchanting,https://www.wowhead.com/wotlk/item=22460
+22459,Void Sphere,cut,prismatic,epic,70,1,red|blue|yellow,resist_all=4,,,Enchanting,350,Enchanting,https://www.wowhead.com/wotlk/item=22459
+31863,Balanced Nightseye,cut,purple,rare,70,1,red|blue,attack_power=8 | stamina=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=31863
+39937,Balanced Shadow Crystal,cut,purple,uncommon,70,1,red|blue,attack_power=12 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39937
+32213,Balanced Shadowsong Amethyst,cut,purple,epic,70,1,red|blue,attack_power=10 | stamina=7,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32213
+39939,Defender's Shadow Crystal,cut,purple,uncommon,70,1,red|blue,parry_rating=6 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39939
+24056,Glowing Nightseye,cut,purple,rare,70,1,red|blue,spell_power=5 | stamina=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24056
+39936,Glowing Shadow Crystal,cut,purple,uncommon,70,1,red|blue,spell_power=7 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39936
+32215,Glowing Shadowsong Amethyst,cut,purple,epic,70,1,red|blue,spell_power=6 | stamina=7,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32215
+39940,Guardian's Shadow Crystal,cut,purple,uncommon,70,1,red|blue,expertise_rating=6 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39940
+31865,Infused Nightseye,cut,purple,rare,70,1,red|blue,attack_power=8 | mana_per_5_seconds=2,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=31865
+39944,Infused Shadow Crystal,cut,purple,uncommon,70,1,red|blue,attack_power=12 | mana_per_5_seconds=3,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39944
+32214,Infused Shadowsong Amethyst,cut,purple,epic,70,1,red|blue,attack_power=10 | mana_per_5_seconds=3,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32214
+39945,Mysterious Shadow Crystal,cut,purple,uncommon,70,1,red|blue,spell_power=7 | spell_penetration=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39945
+41450,Perfect Balanced Shadow Crystal,cut,purple,uncommon,70,1,red|blue,attack_power=14 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41450
+41451,Perfect Defender's Shadow Crystal,cut,purple,uncommon,70,1,red|blue,parry_rating=7 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41451
+41452,Perfect Glowing Shadow Crystal,cut,purple,uncommon,70,1,red|blue,spell_power=8 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41452
+41453,Perfect Guardian's Shadow Crystal,cut,purple,uncommon,70,1,red|blue,expertise_rating=7 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41453
+41454,Perfect Infused Shadow Crystal,cut,purple,uncommon,70,1,red|blue,attack_power=14 | mana_per_5_seconds=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41454
+41455,Perfect Mysterious Shadow Crystal,cut,purple,uncommon,70,1,red|blue,spell_power=8 | spell_penetration=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41455
+41456,Perfect Puissant Shadow Crystal,cut,purple,uncommon,70,1,red|blue,armor_penetration_rating=7 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41456
+41457,Perfect Purified Shadow Crystal,cut,purple,uncommon,70,1,red|blue,spell_power=8 | spirit=7,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41457
+41458,Perfect Regal Shadow Crystal,cut,purple,uncommon,70,1,red|blue,dodge_rating=7 | stamina=11,,,Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=41458
+41459,Perfect Royal Shadow Crystal,cut,purple,uncommon,70,1,red|blue,spell_power=8 | mana_per_5_seconds=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41459
+41460,Perfect Shifting Shadow Crystal,cut,purple,uncommon,70,1,red|blue,agility=7 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41460
+41461,Perfect Sovereign Shadow Crystal,cut,purple,uncommon,70,1,red|blue,strength=7 | stamina=11,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41461
+41462,Perfect Tenuous Shadow Crystal,cut,purple,uncommon,70,1,red|blue,agility=7 | mana_per_5_seconds=4,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41462
+39933,Puissant Shadow Crystal,cut,purple,uncommon,70,1,red|blue,armor_penetration_rating=6 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39933
+39941,Purified Shadow Crystal,cut,purple,uncommon,70,1,red|blue,spell_power=7 | spirit=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39941
+37503,Purified Shadowsong Amethyst,cut,purple,epic,70,1,red|blue,spell_power=6 | spirit=5,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=37503
+35707,Regal Nightseye,cut,purple,rare,70,1,red|blue,dodge_rating=4 | stamina=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=35707
+39938,Regal Shadow Crystal,cut,purple,uncommon,70,1,red|blue,dodge_rating=6 | stamina=9,,,Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=39938
+24057,Royal Nightseye,cut,purple,rare,70,1,red|blue,spell_power=5 | mana_per_5_seconds=2,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24057
+39943,Royal Shadow Crystal,cut,purple,uncommon,70,1,red|blue,spell_power=7 | mana_per_5_seconds=3,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39943
+32216,Royal Shadowsong Amethyst,cut,purple,epic,70,1,red|blue,spell_power=6 | mana_per_5_seconds=3,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32216
+24055,Shifting Nightseye,cut,purple,rare,70,1,red|blue,agility=4 | stamina=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24055
+39935,Shifting Shadow Crystal,cut,purple,uncommon,70,1,red|blue,agility=6 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39935
+32212,Shifting Shadowsong Amethyst,cut,purple,epic,70,1,red|blue,agility=5 | stamina=7,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32212
+24054,Sovereign Nightseye,cut,purple,rare,70,1,red|blue,strength=4 | stamina=6,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24054
+39934,Sovereign Shadow Crystal,cut,purple,uncommon,70,1,red|blue,strength=6 | stamina=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39934
+32211,Sovereign Shadowsong Amethyst,cut,purple,epic,70,1,red|blue,strength=5 | stamina=7,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32211
+39942,Tenuous Shadow Crystal,cut,purple,uncommon,70,1,red|blue,agility=6 | mana_per_5_seconds=3,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39942
+39900,Bold Bloodstone,cut,red,uncommon,70,1,red,strength=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39900
+32193,Bold Crimson Spinel,cut,red,epic,70,1,red,strength=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32193
+24027,Bold Living Ruby,cut,red,rare,70,1,red,strength=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24027
+39906,Bright Bloodstone,cut,red,uncommon,70,1,red,attack_power=24,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39906
+32197,Bright Crimson Spinel,cut,red,epic,70,1,red,attack_power=20,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32197
+24031,Bright Living Ruby,cut,red,rare,70,1,red,attack_power=16,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24031
+33131,Crimson Sun,cut,red,epic,70,1,red,attack_power=24,,Requires Jewelcrafting (360),Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=33131
+39905,Delicate Bloodstone,cut,red,uncommon,70,1,red,agility=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39905
+32194,Delicate Crimson Spinel,cut,red,epic,70,1,red,agility=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32194
+24028,Delicate Living Ruby,cut,red,rare,70,1,red,agility=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24028
+33133,Don Julio's Heart,cut,red,epic,70,1,red,spell_power=14,,Requires Jewelcrafting (360),Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=33133
+39908,Flashing Bloodstone,cut,red,uncommon,70,1,red,parry_rating=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39908
+32199,Flashing Crimson Spinel,cut,red,epic,70,1,red,parry_rating=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32199
+24036,Flashing Living Ruby,cut,red,rare,70,1,red,parry_rating=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24036
+39909,Fractured Bloodstone,cut,red,uncommon,70,1,red,armor_penetration_rating=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39909
+33134,Kailee's Rose,cut,red,epic,70,1,red,spell_power=14,,Requires Jewelcrafting (360),Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=33134
+41432,Perfect Bold Bloodstone,cut,red,uncommon,70,1,red,strength=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41432
+41433,Perfect Bright Bloodstone,cut,red,uncommon,70,1,red,attack_power=28,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41433
+41434,Perfect Delicate Bloodstone,cut,red,uncommon,70,1,red,agility=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41434
+41435,Perfect Flashing Bloodstone,cut,red,uncommon,70,1,red,parry_rating=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41435
+41436,Perfect Fractured Bloodstone,cut,red,uncommon,70,1,red,armor_penetration_rating=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41436
+41437,Perfect Precise Bloodstone,cut,red,uncommon,70,1,red,expertise_rating=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41437
+41438,Perfect Runed Bloodstone,cut,red,uncommon,70,1,red,spell_power=16,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41438
+41439,Perfect Subtle Bloodstone,cut,red,uncommon,70,1,red,dodge_rating=14,,,Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=41439
+39910,Precise Bloodstone,cut,red,uncommon,70,1,red,expertise_rating=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39910
+39911,Runed Bloodstone,cut,red,uncommon,70,1,red,spell_power=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39911
+32196,Runed Crimson Spinel,cut,red,epic,70,1,red,spell_power=12,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32196
+24030,Runed Living Ruby,cut,red,rare,70,1,red,spell_power=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24030
+39907,Subtle Bloodstone,cut,red,uncommon,70,1,red,dodge_rating=12,,,Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=39907
+32198,Subtle Crimson Spinel,cut,red,epic,70,1,red,dodge_rating=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32198
+24032,Subtle Living Ruby,cut,red,rare,70,1,red,dodge_rating=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24032
+32195,Teardrop Crimson Spinel,cut,red,epic,70,1,red,spell_power=12,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32195
+24029,Teardrop Living Ruby,cut,red,rare,70,1,red,spell_power=9,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24029
+33140,Blood of Amber,cut,yellow,epic,70,1,yellow,critical_strike_rating=12,,Requires Jewelcrafting (360),Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=33140
+24047,Brilliant Dawnstone,cut,yellow,rare,70,1,yellow,intellect=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24047
+32204,Brilliant Lionseye,cut,yellow,epic,70,1,yellow,intellect=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32204
+39912,Brilliant Sun Crystal,cut,yellow,uncommon,70,1,yellow,intellect=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39912
+33144,Facet of Eternity,cut,yellow,epic,70,1,yellow,defense_rating=12,,Requires Jewelcrafting (360),Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=33144
+24050,Gleaming Dawnstone,cut,yellow,rare,70,1,yellow,critical_strike_rating=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24050
+32207,Gleaming Lionseye,cut,yellow,epic,70,1,yellow,critical_strike_rating=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32207
+31861,Great Dawnstone,cut,yellow,rare,70,1,yellow,hit_rating=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=31861
+32210,Great Lionseye,cut,yellow,epic,70,1,yellow,hit_rating=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32210
+24053,Mystic Dawnstone,cut,yellow,rare,70,1,yellow,resilience_rating=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24053
+32209,Mystic Lionseye,cut,yellow,epic,70,1,yellow,resilience_rating=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32209
+39917,Mystic Sun Crystal,cut,yellow,uncommon,70,1,yellow,resilience_rating=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39917
+41444,Perfect Brilliant Sun Crystal,cut,yellow,uncommon,70,1,yellow,intellect=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41444
+41445,Perfect Mystic Sun Crystal,cut,yellow,uncommon,70,1,yellow,resilience_rating=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41445
+41446,Perfect Quick Sun Crystal,cut,yellow,uncommon,70,1,yellow,haste_rating=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41446
+41447,Perfect Rigid Sun Crystal,cut,yellow,uncommon,70,1,yellow,hit_rating=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41447
+41448,Perfect Smooth Sun Crystal,cut,yellow,uncommon,70,1,yellow,critical_strike_rating=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41448
+41449,Perfect Thick Sun Crystal,cut,yellow,uncommon,70,1,yellow,defense_rating=14,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=41449
+35315,Quick Dawnstone,cut,yellow,rare,70,1,yellow,haste_rating=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=35315
+35761,Quick Lionseye,cut,yellow,epic,70,1,yellow,haste_rating=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=35761
+39918,Quick Sun Crystal,cut,yellow,uncommon,70,1,yellow,haste_rating=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39918
+24051,Rigid Dawnstone,cut,yellow,rare,70,1,yellow,hit_rating=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24051
+32206,Rigid Lionseye,cut,yellow,epic,70,1,yellow,hit_rating=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32206
+39915,Rigid Sun Crystal,cut,yellow,uncommon,70,1,yellow,hit_rating=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39915
+24048,Smooth Dawnstone,cut,yellow,rare,70,1,yellow,critical_strike_rating=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24048
+32205,Smooth Lionseye,cut,yellow,epic,70,1,yellow,critical_strike_rating=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32205
+39914,Smooth Sun Crystal,cut,yellow,uncommon,70,1,yellow,critical_strike_rating=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39914
+33143,Stone of Blades,cut,yellow,epic,70,1,yellow,critical_strike_rating=12,,Requires Jewelcrafting (360),Jewelcrafting,360,Jewelcrafting,https://www.wowhead.com/wotlk/item=33143
+24052,Thick Dawnstone,cut,yellow,rare,70,1,yellow,defense_rating=8,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=24052
+32208,Thick Lionseye,cut,yellow,epic,70,1,yellow,defense_rating=10,,,Jewelcrafting,375,Jewelcrafting,https://www.wowhead.com/wotlk/item=32208
+39916,Thick Sun Crystal,cut,yellow,uncommon,70,1,yellow,defense_rating=12,,,Jewelcrafting,350,Jewelcrafting,https://www.wowhead.com/wotlk/item=39916
+42146,Lustrous Dragon's Eye,cut,blue,epic,80,,blue,mana_per_5_seconds=17,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42146
+40121,Lustrous Majestic Zircon,cut,blue,epic,80,3,blue,mana_per_5_seconds=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40121
+40010,Lustrous Sky Sapphire,cut,blue,rare,80,1,blue,mana_per_5_seconds=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40010
+36925,Majestic Zircon,raw,blue,epic,80,,,,,,Alchemy,450,Alchemy | Emblem of Heroism | Kirin Tor rings,https://www.wowhead.com/wotlk/item=36925
+36924,Sky Sapphire,raw,blue,rare,80,,,,,,,,Emblem of Heroism | Kirin Tor rings,https://www.wowhead.com/wotlk/item=36924
+36767,Solid Dragon's Eye,cut,blue,epic,80,,blue,stamina=51,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=36767
+40119,Solid Majestic Zircon,cut,blue,epic,80,3,blue,stamina=30,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40119
+40008,Solid Sky Sapphire,cut,blue,rare,80,1,blue,stamina=24,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40008
+42145,Sparkling Dragon's Eye,cut,blue,epic,80,,blue,spirit=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42145
+40120,Sparkling Majestic Zircon,cut,blue,epic,80,3,blue,spirit=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40120
+40009,Sparkling Sky Sapphire,cut,blue,rare,80,1,blue,spirit=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40009
+42155,Stormy Dragon's Eye,cut,blue,epic,80,,blue,spell_penetration=43,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42155
+40122,Stormy Majestic Zircon,cut,blue,epic,80,3,blue,spell_penetration=25,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40122
+40011,Stormy Sky Sapphire,cut,blue,rare,80,1,blue,spell_penetration=20,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40011
+40175,Dazzling Eye of Zul,cut,green,epic,80,3,blue|yellow,intellect=10 | mana_per_5_seconds=5,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40175
+40094,Dazzling Forest Emerald,cut,green,rare,80,1,blue|yellow,intellect=8 | mana_per_5_seconds=4,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40094
+40167,Enduring Eye of Zul,cut,green,epic,80,3,blue|yellow,defense_rating=10 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40167
+40089,Enduring Forest Emerald,cut,green,rare,80,1,blue|yellow,defense_rating=8 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40089
+40179,Energized Eye of Zul,cut,green,epic,80,3,blue|yellow,haste_rating=10 | mana_per_5_seconds=5,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40179
+40105,Energized Forest Emerald,cut,green,rare,80,1,blue|yellow,haste_rating=8 | mana_per_5_seconds=4,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40105
+36934,Eye of Zul,raw,green,epic,80,,,,,,Alchemy,450,Alchemy | Emblem of Heroism | Kirin Tor rings,https://www.wowhead.com/wotlk/item=36934
+40169,Forceful Eye of Zul,cut,green,epic,80,3,blue|yellow,haste_rating=10 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40169
+40091,Forceful Forest Emerald,cut,green,rare,80,1,blue|yellow,haste_rating=8 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40091
+36933,Forest Emerald,raw,green,rare,80,,,,,,,,Emblem of Heroism | Kirin Tor rings,https://www.wowhead.com/wotlk/item=36933
+40174,Intricate Eye of Zul,cut,green,epic,80,3,blue|yellow,haste_rating=10 | spirit=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40174
+40104,Intricate Forest Emerald,cut,green,rare,80,1,blue|yellow,haste_rating=8 | spirit=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40104
+40165,Jagged Eye of Zul,cut,green,epic,80,3,blue|yellow,critical_strike_rating=10 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40165
+40086,Jagged Forest Emerald,cut,green,rare,80,1,blue|yellow,critical_strike_rating=8 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40086
+40177,Lambent Eye of Zul,cut,green,epic,80,3,blue|yellow,hit_rating=10 | mana_per_5_seconds=5,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40177
+40100,Lambent Forest Emerald,cut,green,rare,80,1,blue|yellow,hit_rating=8 | mana_per_5_seconds=4,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40100
+40171,Misty Eye of Zul,cut,green,epic,80,3,blue|yellow,critical_strike_rating=10 | spirit=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40171
+40095,Misty Forest Emerald,cut,green,rare,80,1,blue|yellow,critical_strike_rating=8 | spirit=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40095
+40178,Opaque Eye of Zul,cut,green,epic,80,3,blue|yellow,resilience_rating=10 | mana_per_5_seconds=5,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40178
+40103,Opaque Forest Emerald,cut,green,rare,80,1,blue|yellow,resilience_rating=8 | mana_per_5_seconds=4,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40103
+40180,Radiant Eye of Zul,cut,green,epic,80,3,blue|yellow,critical_strike_rating=10 | spell_penetration=13,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40180
+40098,Radiant Forest Emerald,cut,green,rare,80,1,blue|yellow,critical_strike_rating=8 | spell_penetration=10,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40098
+40170,Seer's Eye of Zul,cut,green,epic,80,3,blue|yellow,intellect=10 | spirit=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40170
+40092,Seer's Forest Emerald,cut,green,rare,80,1,blue|yellow,intellect=8 | spirit=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40092
+40182,Shattered Eye of Zul,cut,green,epic,80,3,blue|yellow,haste_rating=10 | spell_penetration=13,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40182
+40106,Shattered Forest Emerald,cut,green,rare,80,1,blue|yellow,haste_rating=8 | spell_penetration=10,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40106
+40172,Shining Eye of Zul,cut,green,epic,80,3,blue|yellow,hit_rating=10 | spirit=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40172
+40099,Shining Forest Emerald,cut,green,rare,80,1,blue|yellow,hit_rating=8 | spirit=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40099
+40168,Steady Eye of Zul,cut,green,epic,80,3,blue|yellow,resilience_rating=10 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40168
+40090,Steady Forest Emerald,cut,green,rare,80,1,blue|yellow,resilience_rating=8 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40090
+40176,Sundered Eye of Zul,cut,green,epic,80,3,blue|yellow,critical_strike_rating=10 | mana_per_5_seconds=5,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40176
+40096,Sundered Forest Emerald,cut,green,rare,80,1,blue|yellow,critical_strike_rating=8 | mana_per_5_seconds=4,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40096
+40181,Tense Eye of Zul,cut,green,epic,80,3,blue|yellow,hit_rating=10 | spell_penetration=13,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40181
+40101,Tense Forest Emerald,cut,green,rare,80,1,blue|yellow,hit_rating=8 | spell_penetration=10,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40101
+40164,Timeless Eye of Zul,cut,green,epic,80,3,blue|yellow,intellect=10 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40164
+40085,Timeless Forest Emerald,cut,green,rare,80,1,blue|yellow,intellect=8 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40085
+40173,Turbid Eye of Zul,cut,green,epic,80,3,blue|yellow,resilience_rating=10 | spirit=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40173
+40102,Turbid Forest Emerald,cut,green,rare,80,1,blue|yellow,resilience_rating=8 | spirit=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40102
+40166,Vivid Eye of Zul,cut,green,epic,80,3,blue|yellow,hit_rating=10 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40166
+40088,Vivid Forest Emerald,cut,green,rare,80,1,blue|yellow,hit_rating=8 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40088
+41380,Austere Earthsiege Diamond,cut,meta,rare,80,1,meta,stamina=32,2% Increased Armor Value from Items,Requires at least 2 Blue Gems | Requires at least 1 Red Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41380
+41389,Beaming Earthsiege Diamond,cut,meta,rare,80,1,meta,critical_strike_rating=21 | mana=2%,,Requires at least 2 Red Gems | Requires at least 1 Yellow Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41389
+41395,Bracing Earthsiege Diamond,cut,meta,rare,80,1,meta,spell_power=25,2% Reduced Threat,Requires at least 2 Red Gems | Requires at least 1 Blue Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41395
+41285,Chaotic Skyflare Diamond,cut,meta,rare,80,1,meta,critical_strike_rating=21,3% Increased Critical Damage,Requires at least 2 Blue Gems,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41285
+41307,Destructive Skyflare Diamond,cut,meta,rare,80,1,meta,critical_strike_rating=25,1% Spell Reflect,Requires at least 1 Red Gem | Requires at least 1 Yellow Gem | Requires at least 1 Blue Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41307
+41334,Earthsiege Diamond,raw,meta,rare,80,,,,,,Alchemy,425,Alchemy,https://www.wowhead.com/wotlk/item=41334
+41377,Effulgent Skyflare Diamond,cut,meta,rare,80,1,meta,stamina=32,Reduce Spell Damage Taken by 2%,Requires at least 2 Blue Gems | Requires at least 1 Red Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41377
+41333,Ember Skyflare Diamond,cut,meta,rare,80,1,meta,spell_power=25 | intellect=2%,,Requires at least 3 Red Gems,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41333
+41335,Enigmatic Skyflare Diamond,cut,meta,rare,80,1,meta,critical_strike_rating=21,Reduces Snare/Root Duration by 10%,Requires at least 2 Red Gems | Requires at least 1 Yellow Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41335
+44081,Enigmatic Starflare Diamond,cut,meta,rare,80,,meta,critical_strike_rating=17,Reduces Snare/Root Duration by 10%,Requires at least 2 Red Gems | Requires at least 1 Blue Gem,,,Stone Keeper's Shard,https://www.wowhead.com/wotlk/item=44081
+41396,Eternal Earthsiege Diamond,cut,meta,rare,80,1,meta,defense_rating=21 | shield_block_value=5%,,Requires at least 2 Red Gems | Requires at least 1 Blue Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41396
+41378,Forlorn Skyflare Diamond,cut,meta,rare,80,1,meta,spell_power=25,Silence Duration Reduced by 10%,Requires at least 2 Yellow Gems | Requires at least 1 Blue Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41378
+44084,Forlorn Starflare Diamond,cut,meta,rare,80,,meta,spell_power=20,Silence Duration Reduced by 10%,Requires at least 2 Yellow Gems | Requires at least 1 Blue Gem,,,Stone Keeper's Shard,https://www.wowhead.com/wotlk/item=44084
+41379,Impassive Skyflare Diamond,cut,meta,rare,80,1,meta,critical_strike_rating=21,Fear Duration Reduced by 10%,Requires at least 2 Red Gems | Requires at least 1 Blue Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41379
+44082,Impassive Starflare Diamond,cut,meta,rare,80,,meta,critical_strike_rating=17,Fear Duration Reduced by 10%,Requires at least 2 Blue Gems | Requires at least 1 Red Gem,,,Stone Keeper's Shard,https://www.wowhead.com/wotlk/item=44082
+41401,Insightful Earthsiege Diamond,cut,meta,rare,80,1,meta,intellect=21,Chance to restore mana on spellcast,Requires at least 1 Red Gem | Requires at least 1 Yellow Gem | Requires at least 1 Blue Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41401
+41385,Invigorating Earthsiege Diamond,cut,meta,rare,80,1,meta,attack_power=42,Sometimes Heal on Your Crits,Requires at least 2 Blue Gems | Requires at least 1 Red Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41385
+44087,Persistent Earthshatter Diamond,cut,meta,rare,80,,meta,attack_power=34,Stun Duration Reduced by 10%,Requires at least 3 Blue Gems,,,Stone Keeper's Shard,https://www.wowhead.com/wotlk/item=44087
+41381,Persistent Earthsiege Diamond,cut,meta,rare,80,1,meta,attack_power=42,Stun Duration Reduced by 10%,Requires at least 2 Yellow Gems | Requires at least 1 Blue Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41381
+44088,Powerful Earthshatter Diamond,cut,meta,rare,80,,meta,stamina=26,Stun Duration Reduced by 10%,Requires at least 2 Blue Gems | Requires at least 1 Yellow Gem,,,Stone Keeper's Shard,https://www.wowhead.com/wotlk/item=44088
+41397,Powerful Earthsiege Diamond,cut,meta,rare,80,1,meta,stamina=32,Stun Duration Reduced by 10%,Requires at least 3 Blue Gems,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41397
+41398,Relentless Earthsiege Diamond,cut,meta,rare,80,1,meta,agility=21,3% Increased Critical Damage,Requires at least 1 Red Gem | Requires at least 1 Yellow Gem | Requires at least 1 Blue Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41398
+41376,Revitalizing Skyflare Diamond,cut,meta,rare,80,1,meta,mana_per_5_seconds=11,3% Increased Critical Healing Effect,Requires at least 2 Red Gems,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41376
+41266,Skyflare Diamond,raw,meta,rare,80,,,,,,Alchemy,430,Alchemy,https://www.wowhead.com/wotlk/item=41266
+41339,Swift Skyflare Diamond,cut,meta,rare,80,1,meta,attack_power=42,Minor Run Speed Increase,Requires at least 2 Yellow Gems | Requires at least 1 Red Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41339
+44076,Swift Starflare Diamond,cut,meta,rare,80,,meta,attack_power=34,Minor Run Speed Increase,Requires at least 2 Yellow Gems | Requires at least 1 Red Gem,,,Stone Keeper's Shard,https://www.wowhead.com/wotlk/item=44076
+41400,Thundering Skyflare Diamond,cut,meta,rare,80,1,meta,,Chance to Increase Melee/Ranged Attack Speed,Requires at least 1 Red Gem | Requires at least 1 Yellow Gem | Requires at least 1 Blue Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41400
+41375,Tireless Skyflare Diamond,cut,meta,rare,80,1,meta,spell_power=25,Minor Run Speed Increase,Requires at least 1 Red Gem | Requires at least 1 Blue Gem | Requires at least 1 Yellow Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41375
+44078,Tireless Starflare Diamond,cut,meta,rare,80,,meta,spell_power=20,Minor Run Speed Increase,Requires at least 1 Red Gem | Requires at least 1 Blue Gem | Requires at least 1 Yellow Gem,,,Stone Keeper's Shard,https://www.wowhead.com/wotlk/item=44078
+44089,Trenchant Earthshatter Diamond,cut,meta,rare,80,,meta,spell_power=20,Stun Duration Reduced by 10%,Requires at least 1 Red Gem | Requires at least 1 Yellow Gem | Requires at least 1 Blue Gem,,,Stone Keeper's Shard,https://www.wowhead.com/wotlk/item=44089
+41382,Trenchant Earthsiege Diamond,cut,meta,rare,80,1,meta,spell_power=25,Stun Duration Reduced by 10%,Requires at least 1 Red Gem | Requires at least 1 Yellow Gem | Requires at least 1 Blue Gem,Jewelcrafting,420,Jewelcrafting,https://www.wowhead.com/wotlk/item=41382
+40162,Accurate Ametrine,cut,orange,epic,80,3,red|yellow,expertise_rating=10 | hit_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40162
+40058,Accurate Monarch Topaz,cut,orange,rare,80,1,red|yellow,expertise_rating=8 | hit_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40058
+36931,Ametrine,raw,orange,epic,80,,,,,,Alchemy,450,Alchemy | Emblem of Heroism | Kirin Tor rings,https://www.wowhead.com/wotlk/item=36931
+40144,Champion's Ametrine,cut,orange,epic,80,3,red|yellow,strength=10 | defense_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40144
+40039,Champion's Monarch Topaz,cut,orange,rare,80,1,red|yellow,strength=8 | defense_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40039
+40147,Deadly Ametrine,cut,orange,epic,80,3,red|yellow,agility=10 | critical_strike_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40147
+40043,Deadly Monarch Topaz,cut,orange,rare,80,1,red|yellow,agility=8 | critical_strike_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40043
+40150,Deft Ametrine,cut,orange,epic,80,3,red|yellow,agility=10 | haste_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40150
+40046,Deft Monarch Topaz,cut,orange,rare,80,1,red|yellow,agility=8 | haste_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40046
+40154,Durable Ametrine,cut,orange,epic,80,3,red|yellow,spell_power=12 | resilience_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40154
+40050,Durable Monarch Topaz,cut,orange,rare,80,1,red|yellow,spell_power=9 | resilience_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40050
+40158,Empowered Ametrine,cut,orange,epic,80,3,red|yellow,attack_power=20 | resilience_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40158
+40054,Empowered Monarch Topaz,cut,orange,rare,80,1,red|yellow,attack_power=16 | resilience_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40054
+40143,Etched Ametrine,cut,orange,epic,80,3,red|yellow,strength=10 | hit_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40143
+40038,Etched Monarch Topaz,cut,orange,rare,80,1,red|yellow,strength=8 | hit_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40038
+40146,Fierce Ametrine,cut,orange,epic,80,3,red|yellow,strength=10 | haste_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40146
+40041,Fierce Monarch Topaz,cut,orange,rare,80,1,red|yellow,strength=8 | haste_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40041
+40161,Glimmering Ametrine,cut,orange,epic,80,3,red|yellow,parry_rating=10 | defense_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40161
+40057,Glimmering Monarch Topaz,cut,orange,rare,80,1,red|yellow,parry_rating=8 | defense_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40057
+40148,Glinting Ametrine,cut,orange,epic,80,3,red|yellow,agility=10 | hit_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40148
+40044,Glinting Monarch Topaz,cut,orange,rare,80,1,red|yellow,agility=8 | hit_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40044
+40142,Inscribed Ametrine,cut,orange,epic,80,3,red|yellow,strength=10 | critical_strike_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40142
+40037,Inscribed Monarch Topaz,cut,orange,rare,80,1,red|yellow,strength=8 | critical_strike_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40037
+40149,Lucent Ametrine,cut,orange,epic,80,3,red|yellow,agility=10 | resilience_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40149
+40045,Lucent Monarch Topaz,cut,orange,rare,80,1,red|yellow,agility=8 | resilience_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40045
+40151,Luminous Ametrine,cut,orange,epic,80,3,red|yellow,spell_power=12 | intellect=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40151
+40047,Luminous Monarch Topaz,cut,orange,rare,80,1,red|yellow,spell_power=9 | intellect=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40047
+36930,Monarch Topaz,raw,orange,rare,80,,,,,,,,Emblem of Heroism | Kirin Tor rings,https://www.wowhead.com/wotlk/item=36930
+40152,Potent Ametrine,cut,orange,epic,80,3,red|yellow,spell_power=12 | critical_strike_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40152
+40048,Potent Monarch Topaz,cut,orange,rare,80,1,red|yellow,spell_power=9 | critical_strike_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40048
+40157,Pristine Ametrine,cut,orange,epic,80,3,red|yellow,attack_power=20 | hit_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40157
+40053,Pristine Monarch Topaz,cut,orange,rare,80,1,red|yellow,attack_power=16 | hit_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40053
+40155,Reckless Ametrine,cut,orange,epic,80,3,red|yellow,spell_power=12 | haste_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40155
+40051,Reckless Monarch Topaz,cut,orange,rare,80,1,red|yellow,spell_power=9 | haste_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40051
+40163,Resolute Ametrine,cut,orange,epic,80,3,red|yellow,expertise_rating=10 | defense_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40163
+40059,Resolute Monarch Topaz,cut,orange,rare,80,1,red|yellow,expertise_rating=8 | defense_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40059
+40145,Resplendent Ametrine,cut,orange,epic,80,3,red|yellow,strength=10 | resilience_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40145
+40040,Resplendent Monarch Topaz,cut,orange,rare,80,1,red|yellow,strength=8 | resilience_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40040
+40160,Stalwart Ametrine,cut,orange,epic,80,3,red|yellow,dodge_rating=10 | defense_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40160
+40056,Stalwart Monarch Topaz,cut,orange,rare,80,1,red|yellow,dodge_rating=8 | defense_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40056
+40159,Stark Ametrine,cut,orange,epic,80,3,red|yellow,attack_power=20 | haste_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40159
+40055,Stark Monarch Topaz,cut,orange,rare,80,1,red|yellow,attack_power=16 | haste_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40055
+40153,Veiled Ametrine,cut,orange,epic,80,3,red|yellow,spell_power=12 | hit_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40153
+40049,Veiled Monarch Topaz,cut,orange,rare,80,1,red|yellow,spell_power=9 | hit_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40049
+40156,Wicked Ametrine,cut,orange,epic,80,3,red|yellow,attack_power=20 | critical_strike_rating=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40156
+40052,Wicked Monarch Topaz,cut,orange,rare,80,1,red|yellow,attack_power=16 | critical_strike_rating=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40052
+42702,Enchanted Tear,cut,prismatic,rare,80,1,any,all_stats=6,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=42702
+49110,Nightmare Tear,cut,prismatic,epic,80,,any,all_stats=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=49110
+40136,Balanced Dreadstone,cut,purple,epic,80,3,red|blue,attack_power=20 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40136
+40029,Balanced Twilight Opal,cut,purple,rare,80,1,red|blue,attack_power=16 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40029
+40139,Defender's Dreadstone,cut,purple,epic,80,3,red|blue,parry_rating=10 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40139
+40032,Defender's Twilight Opal,cut,purple,rare,80,1,red|blue,parry_rating=8 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40032
+36928,Dreadstone,raw,purple,epic,80,,,,,,Alchemy,450,Alchemy | Emblem of Heroism | Kirin Tor rings,https://www.wowhead.com/wotlk/item=36928
+40132,Glowing Dreadstone,cut,purple,epic,80,3,red|blue,spell_power=12 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40132
+40025,Glowing Twilight Opal,cut,purple,rare,80,1,red|blue,spell_power=9 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40025
+40141,Guardian's Dreadstone,cut,purple,epic,80,3,red|blue,expertise_rating=10 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40141
+40034,Guardian's Twilight Opal,cut,purple,rare,80,1,red|blue,expertise_rating=8 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40034
+40137,Infused Dreadstone,cut,purple,epic,80,3,red|blue,attack_power=20 | mana_per_5_seconds=5,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40137
+40030,Infused Twilight Opal,cut,purple,rare,80,1,red|blue,attack_power=16 | mana_per_5_seconds=4,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40030
+40135,Mysterious Dreadstone,cut,purple,epic,80,3,red|blue,spell_power=12 | spell_penetration=13,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40135
+40028,Mysterious Twilight Opal,cut,purple,rare,80,1,red|blue,spell_power=9 | spell_penetration=10,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40028
+40140,Puissant Dreadstone,cut,purple,epic,80,3,red|blue,armor_penetration_rating=10 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40140
+40033,Puissant Twilight Opal,cut,purple,rare,80,1,red|blue,armor_penetration_rating=8 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40033
+40133,Purified Dreadstone,cut,purple,epic,80,3,red|blue,spell_power=12 | spirit=10,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40133
+40026,Purified Twilight Opal,cut,purple,rare,80,1,red|blue,spell_power=9 | spirit=8,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40026
+40138,Regal Dreadstone,cut,purple,epic,80,3,red|blue,dodge_rating=10 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40138
+40031,Regal Twilight Opal,cut,purple,rare,80,1,red|blue,dodge_rating=8 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40031
+40134,Royal Dreadstone,cut,purple,epic,80,3,red|blue,spell_power=12 | mana_per_5_seconds=5,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40134
+40027,Royal Twilight Opal,cut,purple,rare,80,1,red|blue,spell_power=9 | mana_per_5_seconds=4,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40027
+40130,Shifting Dreadstone,cut,purple,epic,80,3,red|blue,agility=10 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40130
+40023,Shifting Twilight Opal,cut,purple,rare,80,1,red|blue,agility=8 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40023
+40129,Sovereign Dreadstone,cut,purple,epic,80,3,red|blue,strength=10 | stamina=15,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40129
+40022,Sovereign Twilight Opal,cut,purple,rare,80,1,red|blue,strength=8 | stamina=12,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40022
+40131,Tenuous Dreadstone,cut,purple,epic,80,3,red|blue,agility=10 | mana_per_5_seconds=5,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40131
+40024,Tenuous Twilight Opal,cut,purple,rare,80,1,red|blue,agility=8 | mana_per_5_seconds=4,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40024
+36927,Twilight Opal,raw,purple,rare,80,,,,,,,,Emblem of Heroism | Kirin Tor rings,https://www.wowhead.com/wotlk/item=36927
+40111,Bold Cardinal Ruby,cut,red,epic,80,3,red,strength=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40111
+42142,Bold Dragon's Eye,cut,red,epic,80,1,red,strength=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42142
+39996,Bold Scarlet Ruby,cut,red,rare,80,1,red,strength=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=39996
+40114,Bright Cardinal Ruby,cut,red,epic,80,3,red,attack_power=40,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40114
+36766,Bright Dragon's Eye,cut,red,epic,80,1,red,attack_power=68,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=36766
+39999,Bright Scarlet Ruby,cut,red,rare,80,1,red,attack_power=32,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=39999
+36919,Cardinal Ruby,raw,red,epic,80,,,,,,Alchemy,440,Alchemy | Emblem of Heroism | Kirin Tor rings,https://www.wowhead.com/wotlk/item=36919
+40112,Delicate Cardinal Ruby,cut,red,epic,80,3,red,agility=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40112
+42143,Delicate Dragon's Eye,cut,red,epic,80,1,red,agility=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42143
+39997,Delicate Scarlet Ruby,cut,red,rare,80,1,red,agility=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=39997
+40116,Flashing Cardinal Ruby,cut,red,epic,80,3,red,parry_rating=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40116
+42152,Flashing Dragon's Eye,cut,red,epic,80,1,red,parry_rating=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42152
+40001,Flashing Scarlet Ruby,cut,red,rare,80,1,red,parry_rating=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40001
+40117,Fractured Cardinal Ruby,cut,red,epic,80,3,red,armor_penetration_rating=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40117
+42153,Fractured Dragon's Eye,cut,red,epic,80,1,red,armor_penetration_rating=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42153
+40002,Fractured Scarlet Ruby,cut,red,rare,80,1,red,armor_penetration_rating=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40002
+40118,Precise Cardinal Ruby,cut,red,epic,80,3,red,expertise_rating=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40118
+42154,Precise Dragon's Eye,cut,red,epic,80,1,red,expertise_rating=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42154
+40003,Precise Scarlet Ruby,cut,red,rare,80,1,red,expertise_rating=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40003
+40113,Runed Cardinal Ruby,cut,red,epic,80,3,red,spell_power=23,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40113
+42144,Runed Dragon's Eye,cut,red,epic,80,1,red,spell_power=39,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42144
+39998,Runed Scarlet Ruby,cut,red,rare,80,1,red,spell_power=19,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=39998
+36918,Scarlet Ruby,raw,red,rare,80,,,,,,,,Emblem of Heroism | Kirin Tor rings,https://www.wowhead.com/wotlk/item=36918
+40115,Subtle Cardinal Ruby,cut,red,epic,80,3,red,dodge_rating=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40115
+42151,Subtle Dragon's Eye,cut,red,epic,80,1,red,dodge_rating=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42151
+40000,Subtle Scarlet Ruby,cut,red,rare,80,1,red,dodge_rating=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40000
+36921,Autumn's Glow,raw,yellow,rare,80,,,,,,,,Emblem of Heroism | Kirin Tor rings,https://www.wowhead.com/wotlk/item=36921
+40012,Brilliant Autumn's Glow,cut,yellow,rare,80,1,yellow,intellect=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40012
+42148,Brilliant Dragon's Eye,cut,yellow,epic,80,1,yellow,intellect=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42148
+40123,Brilliant King's Amber,cut,yellow,epic,80,3,yellow,intellect=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40123
+44066,Kharmaa's Grace,cut,yellow,epic,80,,yellow,resilience_rating=20,,,,,Stone Keeper's Shard,https://www.wowhead.com/wotlk/item=44066
+36922,King's Amber,raw,yellow,epic,80,,,,,,Alchemy,450,Alchemy | Emblem of Heroism | Kirin Tor rings,https://www.wowhead.com/wotlk/item=36922
+40016,Mystic Autumn's Glow,cut,yellow,rare,80,1,yellow,resilience_rating=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40016
+42158,Mystic Dragon's Eye,cut,yellow,epic,80,1,yellow,resilience_rating=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42158
+40127,Mystic King's Amber,cut,yellow,epic,80,3,yellow,resilience_rating=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40127
+40017,Quick Autumn's Glow,cut,yellow,rare,80,1,yellow,haste_rating=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40017
+42150,Quick Dragon's Eye,cut,yellow,epic,80,1,yellow,haste_rating=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42150
+40128,Quick King's Amber,cut,yellow,epic,80,3,yellow,haste_rating=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40128
+40014,Rigid Autumn's Glow,cut,yellow,rare,80,1,yellow,hit_rating=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40014
+42156,Rigid Dragon's Eye,cut,yellow,epic,80,1,yellow,hit_rating=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42156
+40125,Rigid King's Amber,cut,yellow,epic,80,3,yellow,hit_rating=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40125
+40013,Smooth Autumn's Glow,cut,yellow,rare,80,1,yellow,critical_strike_rating=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40013
+42149,Smooth Dragon's Eye,cut,yellow,epic,80,1,yellow,critical_strike_rating=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42149
+40124,Smooth King's Amber,cut,yellow,epic,80,3,yellow,critical_strike_rating=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40124
+40015,Thick Autumn's Glow,cut,yellow,rare,80,1,yellow,defense_rating=16,,,Jewelcrafting,390,Jewelcrafting,https://www.wowhead.com/wotlk/item=40015
+42157,Thick Dragon's Eye,cut,yellow,epic,80,1,yellow,defense_rating=34,,Requires Jewelcrafting (350),Jewelcrafting,370,Jewelcrafting,https://www.wowhead.com/wotlk/item=42157
+40126,Thick King's Amber,cut,yellow,epic,80,3,yellow,defense_rating=20,,,Jewelcrafting,450,Jewelcrafting,https://www.wowhead.com/wotlk/item=40126
