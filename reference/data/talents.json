@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "category": "talents",
+    "status": "à-définir",
+    "count": 0,
+    "note": "Contenu volontairement vide. Les arbres, rangs, coûts et effets seront définis avec le propriétaire du jeu."
+  },
+  "talents": [],
+  "fieldsToDefine": [
+    "id",
+    "name",
+    "tree",
+    "tier",
+    "maxRank",
+    "prerequisites",
+    "effects",
+    "resourceCost",
+    "unlockConditions"
+  ]
+}

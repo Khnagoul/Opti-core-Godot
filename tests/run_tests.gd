@@ -16,6 +16,12 @@ const ModificationsTest = preload("res://tests/domain/equipment/modifications.te
 const StorageTest = preload("res://tests/domain/storage/storage.test.gd")
 const FloorsTest = preload("res://tests/domain/progression/floors.test.gd")
 const RunFloorTest = preload("res://tests/domain/progression/run-floor.test.gd")
+const RunJournalTest = preload("res://tests/domain/progression/run-journal.test.gd")
+const RunScenarioTest = preload("res://tests/domain/progression/run-scenario.test.gd")
+const JournalTest = preload("res://tests/ui/journal.test.gd")
+const NotebookTest = preload("res://tests/ui/notebook.test.gd")
+const ReferenceDataTest = preload("res://tests/reference/data.test.gd")
+const SaveTest = preload("res://tests/domain/save/save.test.gd")
 
 func _initialize() -> void:
 	var context = TestContext.new()
@@ -34,8 +40,14 @@ func _initialize() -> void:
 	StorageTest.run(context)
 	FloorsTest.run(context)
 	RunFloorTest.run(context)
+	RunJournalTest.run(context)
+	RunScenarioTest.run(context)
+	JournalTest.run(context)
+	NotebookTest.run(context)
+	ReferenceDataTest.run(context)
+	SaveTest.run(context)
 	if context.failures == 0:
-		print("OK — %d vérifications GDScript réussies dans 15 suites" % context.checks)
+		print("OK — %d vérifications GDScript réussies dans 21 suites" % context.checks)
 		quit(0)
 	else:
 		printerr("ÉCHEC — %d échec(s) sur %d vérifications" % [context.failures, context.checks])

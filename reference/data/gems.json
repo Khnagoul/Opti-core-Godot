@@ -1,0 +1,1587 @@
+{
+  "metadata": {
+    "category": "gems",
+    "status": "starter-set",
+    "count": 20,
+    "contentOrigin": "World of Warcraft — WotLK Classic",
+    "selectionRule": "Vingt gemmes de travail : deux par couleur quand possible, puis des gemmes brutes et à effets spéciaux. Ce n'est pas encore le contenu final original d'Opti Core.",
+    "fullReference": "../../reference/wow/wotlk-classic-gems.json",
+    "fullReferenceCount": 497
+  },
+  "gems": [
+    {
+      "itemId": 23095,
+      "name": "Bold Blood Garnet",
+      "slug": "bold-blood-garnet",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "red",
+      "quality": "uncommon",
+      "itemLevel": 60,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_misc_gem_bloodgem_02",
+      "sellPriceCopper": 2500,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "red"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Matches a Red Socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "strength",
+          "value": 6,
+          "unit": "flat",
+          "raw": "+6 Strength"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 305,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 23077,
+              "name": "Blood Garnet",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 23131,
+              "name": "Design: Bold Blood Garnet"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Vendor",
+        "name": "Dealer Senzik",
+        "faction": "Both",
+        "cost": 10000
+      },
+      "rawStatLines": [
+        "+6 Strength"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=23095"
+    },
+    {
+      "itemId": 40000,
+      "name": "Subtle Scarlet Ruby",
+      "slug": "subtle-scarlet-ruby",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "red",
+      "quality": "rare",
+      "itemLevel": 80,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_jewelcrafting_gem_28",
+      "sellPriceCopper": 45000,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "red"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Matches a Red Socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "dodge_rating",
+          "value": 16,
+          "unit": "flat",
+          "raw": "+16 Dodge Rating"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 390,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 36918,
+              "name": "Scarlet Ruby",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 41719,
+              "name": "Design: Subtle Scarlet Ruby"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [
+        "+16 Dodge Rating"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=40000"
+    },
+    {
+      "itemId": 23121,
+      "name": "Lustrous Azure Moonstone",
+      "slug": "lustrous-azure-moonstone",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "blue",
+      "quality": "uncommon",
+      "itemLevel": 60,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_misc_gem_azuredraenite_02",
+      "sellPriceCopper": 2500,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "blue"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Matches a Blue Socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "mana_per_5_seconds",
+          "value": 3,
+          "unit": "flat",
+          "raw": "+3 Mana every 5 seconds"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 325,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 23117,
+              "name": "Azure Moonstone",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 23155,
+              "name": "Design: Lustrous Azure Moonstone"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Vendor",
+        "name": "Dealer Senzik",
+        "faction": "Both",
+        "cost": 10000
+      },
+      "rawStatLines": [
+        "+3 Mana every 5 seconds"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=23121"
+    },
+    {
+      "itemId": 40011,
+      "name": "Stormy Sky Sapphire",
+      "slug": "stormy-sky-sapphire",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "blue",
+      "quality": "rare",
+      "itemLevel": 80,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_jewelcrafting_gem_27",
+      "sellPriceCopper": 45000,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "blue"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Matches a Blue Socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "spell_penetration",
+          "value": 20,
+          "unit": "flat",
+          "raw": "+20 Spell Penetration"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 390,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 36924,
+              "name": "Sky Sapphire",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 41728,
+              "name": "Design: Stormy Sky Sapphire"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [
+        "+20 Spell Penetration"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=40011"
+    },
+    {
+      "itemId": 23113,
+      "name": "Brilliant Golden Draenite",
+      "slug": "brilliant-golden-draenite",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "yellow",
+      "quality": "uncommon",
+      "itemLevel": 60,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_misc_gem_goldendraenite_02",
+      "sellPriceCopper": 2500,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "yellow"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Matches a Yellow Socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "intellect",
+          "value": 6,
+          "unit": "flat",
+          "raw": "+6 Intellect"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 300,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 23112,
+              "name": "Golden Draenite",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 23148,
+              "name": "Design: Brilliant Golden Draenite"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Vendor",
+        "name": "Dealer Senzik",
+        "faction": "Both",
+        "cost": 10000
+      },
+      "rawStatLines": [
+        "+6 Intellect"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=23113"
+    },
+    {
+      "itemId": 40126,
+      "name": "Thick King's Amber",
+      "slug": "thick-kings-amber",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "yellow",
+      "quality": "epic",
+      "itemLevel": 80,
+      "requiredLevel": 0,
+      "phase": 3,
+      "icon": "inv_jewelcrafting_gem_38",
+      "sellPriceCopper": 90000,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "yellow"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Matches a Yellow Socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "defense_rating",
+          "value": 20,
+          "unit": "flat",
+          "raw": "+20 Defense Rating"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 450,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 36922,
+              "name": "King's Amber",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 46931,
+              "name": "Design: Thick King's Amber"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [
+        "+20 Defense Rating"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=40126"
+    },
+    {
+      "itemId": 23106,
+      "name": "Dazzling Deep Peridot",
+      "slug": "dazzling-deep-peridot",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "green",
+      "quality": "uncommon",
+      "itemLevel": 60,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_misc_gem_deepperidot_02",
+      "sellPriceCopper": 2500,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "blue",
+          "yellow"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Matches a Yellow or Blue Socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "intellect",
+          "value": 3,
+          "unit": "flat",
+          "raw": "+3 Intellect"
+        },
+        {
+          "stat": "mana_per_5_seconds",
+          "value": 2,
+          "unit": "flat",
+          "raw": "+2 Mana every 5 Sec"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 325,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 23079,
+              "name": "Deep Peridot",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 23143,
+              "name": "Design: Dazzling Deep Peridot"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Vendor",
+        "name": "Dealer Senzik",
+        "faction": "Both",
+        "cost": 9000
+      },
+      "rawStatLines": [
+        "+3 Intellect and +2 Mana every 5 Sec"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=23106"
+    },
+    {
+      "itemId": 40088,
+      "name": "Vivid Forest Emerald",
+      "slug": "vivid-forest-emerald",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "green",
+      "quality": "rare",
+      "itemLevel": 80,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_jewelcrafting_gem_25",
+      "sellPriceCopper": 45000,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "blue",
+          "yellow"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Matches a Yellow or Blue Socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "hit_rating",
+          "value": 8,
+          "unit": "flat",
+          "raw": "+8 Hit Rating"
+        },
+        {
+          "stat": "stamina",
+          "value": 12,
+          "unit": "flat",
+          "raw": "+12 Stamina"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 390,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 36933,
+              "name": "Forest Emerald",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 41698,
+              "name": "Design: Vivid Forest Emerald"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [
+        "+8 Hit Rating and +12 Stamina"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=40088"
+    },
+    {
+      "itemId": 31862,
+      "name": "Balanced Shadow Draenite",
+      "slug": "balanced-shadow-draenite",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "purple",
+      "quality": "uncommon",
+      "itemLevel": 60,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_misc_gem_ebondraenite_02",
+      "sellPriceCopper": 2500,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "red",
+          "blue"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Matches a Red or Blue Socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "attack_power",
+          "value": 6,
+          "unit": "flat",
+          "raw": "+6 Attack Power"
+        },
+        {
+          "stat": "stamina",
+          "value": 4,
+          "unit": "flat",
+          "raw": "+4 Stamina"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 325,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 23107,
+              "name": "Shadow Draenite",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 31871,
+              "name": "Design: Balanced Shadow Draenite"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [
+        "+6 Attack Power and +4 Stamina"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=31862"
+    },
+    {
+      "itemId": 40024,
+      "name": "Tenuous Twilight Opal",
+      "slug": "tenuous-twilight-opal",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "purple",
+      "quality": "rare",
+      "itemLevel": 80,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_jewelcrafting_gem_29",
+      "sellPriceCopper": 45000,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "red",
+          "blue"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Matches a Red or Blue Socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "agility",
+          "value": 8,
+          "unit": "flat",
+          "raw": "+8 Agility"
+        },
+        {
+          "stat": "mana_per_5_seconds",
+          "value": 4,
+          "unit": "flat",
+          "raw": "+4 Mana every 5 seconds"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 390,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 36927,
+              "name": "Twilight Opal",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 41785,
+              "name": "Design: Tenuous Twilight Opal"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [
+        "+8 Agility and +4 Mana every 5 seconds"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=40024"
+    },
+    {
+      "itemId": 36927,
+      "name": "Twilight Opal",
+      "slug": "twilight-opal",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "raw",
+      "color": "purple",
+      "quality": "rare",
+      "itemLevel": 80,
+      "requiredLevel": 0,
+      "phase": null,
+      "icon": "inv_jewelcrafting_gem_06",
+      "sellPriceCopper": 30000,
+      "socket": {
+        "socketable": false,
+        "matches": [],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": []
+      },
+      "stats": [],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::vendor::emblem of heroism",
+          "type": "Vendor",
+          "label": "Emblem of Heroism",
+          "phase": 1
+        },
+        {
+          "key": "wrath classic::vendor::kirin tor rings",
+          "type": "Vendor",
+          "label": "Kirin Tor rings",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=36927"
+    },
+    {
+      "itemId": 23100,
+      "name": "Glinting Flame Spessarite",
+      "slug": "glinting-flame-spessarite",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "orange",
+      "quality": "uncommon",
+      "itemLevel": 60,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_misc_gem_flamespessarite_02",
+      "sellPriceCopper": 2500,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "red",
+          "yellow"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Matches a Yellow or Red Socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "hit_rating",
+          "value": 3,
+          "unit": "flat",
+          "raw": "+3 Hit Rating"
+        },
+        {
+          "stat": "agility",
+          "value": 3,
+          "unit": "flat",
+          "raw": "+3 Agility"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 315,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 21929,
+              "name": "Flame Spessarite",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 23137,
+              "name": "Design: Glinting Flame Spessarite"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Vendor",
+        "name": "Dealer Senzik",
+        "faction": "Both",
+        "cost": 10000
+      },
+      "rawStatLines": [
+        "+3 Hit Rating and +3 Agility"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=23100"
+    },
+    {
+      "itemId": 40052,
+      "name": "Wicked Monarch Topaz",
+      "slug": "wicked-monarch-topaz",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "orange",
+      "quality": "rare",
+      "itemLevel": 80,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_jewelcrafting_gem_30",
+      "sellPriceCopper": 45000,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "red",
+          "yellow"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Matches a Red or Yellow Socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "attack_power",
+          "value": 16,
+          "unit": "flat",
+          "raw": "+16 Attack Power"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 8,
+          "unit": "flat",
+          "raw": "+8 Critical Strike Rating"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 390,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 36930,
+              "name": "Monarch Topaz",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 41721,
+              "name": "Design: Wicked Monarch Topaz"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [
+        "+16 Attack Power and +8 Critical Strike Rating"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=40052"
+    },
+    {
+      "itemId": 25897,
+      "name": "Bracing Earthstorm Diamond",
+      "slug": "bracing-earthstorm-diamond",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "meta",
+      "quality": "rare",
+      "itemLevel": 70,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_misc_gem_diamond_06",
+      "sellPriceCopper": 30000,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "meta"
+        ],
+        "meta": true,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Only fits in a meta gem slot.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "spell_power",
+          "value": 14,
+          "unit": "flat",
+          "raw": "+14 Spell Power"
+        }
+      ],
+      "effects": [
+        "2% Reduced Threat"
+      ],
+      "requirements": [
+        "Requires more Red gems than Blue gems"
+      ],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 365,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 25867,
+              "name": "Earthstorm Diamond",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 25903,
+              "name": "Design: Bracing Earthstorm Diamond"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [
+        "+14 Spell Power and 2% Reduced Threat"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=25897"
+    },
+    {
+      "itemId": 25899,
+      "name": "Brutal Earthstorm Diamond",
+      "slug": "brutal-earthstorm-diamond",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "meta",
+      "quality": "rare",
+      "itemLevel": 70,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_misc_gem_diamond_06",
+      "sellPriceCopper": 30000,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "meta"
+        ],
+        "meta": true,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Only fits in a meta gem slot.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "melee_damage",
+          "value": 3,
+          "unit": "flat",
+          "raw": "+3 Melee Damage"
+        }
+      ],
+      "effects": [
+        "Chance to Stun Target"
+      ],
+      "requirements": [
+        "Requires at least 2 Red Gems",
+        "Requires at least 2 Yellow Gems",
+        "Requires at least 2 Blue Gems"
+      ],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 365,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 25867,
+              "name": "Earthstorm Diamond",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 25906,
+              "name": "Design: Brutal Earthstorm Diamond"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [
+        "+3 Melee Damage and Chance to Stun Target"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=25899"
+    },
+    {
+      "itemId": 25867,
+      "name": "Earthstorm Diamond",
+      "slug": "earthstorm-diamond",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "raw",
+      "color": "meta",
+      "quality": "rare",
+      "itemLevel": 70,
+      "requiredLevel": 0,
+      "phase": null,
+      "icon": "inv_misc_gem_diamond_04",
+      "sellPriceCopper": 30000,
+      "socket": {
+        "socketable": false,
+        "matches": [],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": []
+      },
+      "stats": [],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Alchemy",
+          "requiredSkill": 350,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 23079,
+              "name": "Deep Peridot",
+              "quantity": 3
+            },
+            {
+              "itemId": 23107,
+              "name": "Shadow Draenite",
+              "quantity": 3
+            },
+            {
+              "itemId": 23112,
+              "name": "Golden Draenite",
+              "quantity": 3
+            },
+            {
+              "itemId": 22452,
+              "name": "Primal Earth",
+              "quantity": 2
+            },
+            {
+              "itemId": 21885,
+              "name": "Primal Water",
+              "quantity": 2
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 25869,
+              "name": "Recipe: Transmute Earthstorm Diamond"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::alchemy",
+          "type": "Crafted",
+          "label": "Alchemy",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=25867"
+    },
+    {
+      "itemId": 41382,
+      "name": "Trenchant Earthsiege Diamond",
+      "slug": "trenchant-earthsiege-diamond",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "meta",
+      "quality": "rare",
+      "itemLevel": 80,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_jewelcrafting_shadowspirit_02",
+      "sellPriceCopper": 60000,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "meta"
+        ],
+        "meta": true,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": [
+          "\"Only fits in a meta gem slot.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "spell_power",
+          "value": 25,
+          "unit": "flat",
+          "raw": "+25 Spell Power"
+        }
+      ],
+      "effects": [
+        "Stun Duration Reduced by 10%"
+      ],
+      "requirements": [
+        "Requires at least 1 Red Gem",
+        "Requires at least 1 Yellow Gem",
+        "Requires at least 1 Blue Gem"
+      ],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 420,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 41334,
+              "name": "Earthsiege Diamond",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 41711,
+              "name": "Design: Trenchant Earthsiege Diamond"
+            },
+            {
+              "itemId": 41410,
+              "name": "ZZOLD Design: Trenchant Earthsiege Diamond"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [
+        "+25 Spell Power and Stun Duration Reduced by 10%"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=41382"
+    },
+    {
+      "itemId": 45054,
+      "name": "Prismatic Black Diamond",
+      "slug": "prismatic-black-diamond",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "special",
+      "color": "prismatic",
+      "quality": "uncommon",
+      "itemLevel": 60,
+      "requiredLevel": 0,
+      "phase": null,
+      "icon": "inv_misc_gem_01",
+      "sellPriceCopper": 0,
+      "socket": {
+        "socketable": false,
+        "matches": [],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": false,
+        "uniqueLimit": null,
+        "rawLines": []
+      },
+      "stats": [],
+      "effects": [
+        "\"The properties of this gem are unknown until it is cut.\""
+      ],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 300,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 11754,
+              "name": "Black Diamond",
+              "quantity": 1
+            }
+          ],
+          "recipes": []
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=45054"
+    },
+    {
+      "itemId": 42701,
+      "name": "Enchanted Pearl",
+      "slug": "enchanted-pearl",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "prismatic",
+      "quality": "uncommon",
+      "itemLevel": 70,
+      "requiredLevel": 0,
+      "phase": 1,
+      "icon": "inv_misc_gem_pearl_10",
+      "sellPriceCopper": 0,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "any"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": true,
+        "uniqueLimit": 1,
+        "rawLines": [
+          "\"Matches any Socket. Maximum of one socketed in your equipment\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "all_stats",
+          "value": 4,
+          "unit": "flat",
+          "raw": "+4 to All Stats"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 360,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 36783,
+              "name": "Northsea Pearl",
+              "quantity": 1
+            },
+            {
+              "itemId": 34054,
+              "name": "Infinite Dust",
+              "quantity": 1
+            }
+          ],
+          "recipes": []
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [
+        "+4 to All Stats"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=42701"
+    },
+    {
+      "itemId": 49110,
+      "name": "Nightmare Tear",
+      "slug": "nightmare-tear",
+      "gameVersion": "wotlk-classic",
+      "type": "gem",
+      "kind": "cut",
+      "color": "prismatic",
+      "quality": "epic",
+      "itemLevel": 80,
+      "requiredLevel": 0,
+      "phase": null,
+      "icon": "inv_misc_gem_pearl_12",
+      "sellPriceCopper": 0,
+      "socket": {
+        "socketable": true,
+        "matches": [
+          "any"
+        ],
+        "meta": false,
+        "soulboundOnSocket": false,
+        "uniqueEquipped": true,
+        "uniqueLimit": 1,
+        "rawLines": [
+          "\"Matches any socket.\""
+        ]
+      },
+      "stats": [
+        {
+          "stat": "all_stats",
+          "value": 10,
+          "unit": "flat",
+          "raw": "+10 All Stats"
+        }
+      ],
+      "effects": [],
+      "requirements": [],
+      "notes": [],
+      "crafting": [
+        {
+          "profession": "Jewelcrafting",
+          "requiredSkill": 450,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 42225,
+              "name": "Dragon's Eye",
+              "quantity": 1
+            },
+            {
+              "itemId": 34054,
+              "name": "Infinite Dust",
+              "quantity": 5
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 49112,
+              "name": "Design: Nightmare Tear"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::jewelcrafting",
+          "type": "Crafted",
+          "label": "Jewelcrafting",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "rawStatLines": [
+        "+10 All Stats"
+      ],
+      "unparsedStatLines": [],
+      "url": "https://www.wowhead.com/wotlk/item=49110"
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "metadata": {
+    "category": "stats",
+    "status": "extrait-des-gemmes",
+    "count": 23,
+    "sourceGemCount": 497,
+    "scope": "Uniquement les statistiques structurées trouvées dans les gemmes WotLK; les effets spéciaux restent dans les fiches de gemmes.",
+    "fullGemReference": "../../reference/wow/wotlk-classic-gems.json"
+  },
+  "stats": [
+    {
+      "id": "agility",
+      "name": "Agility",
+      "nameFr": "Agilité",
+      "category": "primary",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 40,
+      "occurrences": 40,
+      "examples": [
+        {
+          "itemId": 23100,
+          "name": "Glinting Flame Spessarite"
+        },
+        {
+          "itemId": 23110,
+          "name": "Shifting Shadow Draenite"
+        },
+        {
+          "itemId": 23097,
+          "name": "Delicate Blood Garnet"
+        }
+      ]
+    },
+    {
+      "id": "all_stats",
+      "name": "All Stats",
+      "nameFr": "Toutes les caractéristiques",
+      "category": "primary",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 3,
+      "occurrences": 3,
+      "examples": [
+        {
+          "itemId": 42701,
+          "name": "Enchanted Pearl"
+        },
+        {
+          "itemId": 42702,
+          "name": "Enchanted Tear"
+        },
+        {
+          "itemId": 49110,
+          "name": "Nightmare Tear"
+        }
+      ]
+    },
+    {
+      "id": "armor_penetration_rating",
+      "name": "Armor Penetration Rating",
+      "nameFr": "Score de pénétration d'armure",
+      "category": "rating",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 9,
+      "occurrences": 9,
+      "examples": [
+        {
+          "itemId": 41456,
+          "name": "Perfect Puissant Shadow Crystal"
+        },
+        {
+          "itemId": 39933,
+          "name": "Puissant Shadow Crystal"
+        },
+        {
+          "itemId": 39909,
+          "name": "Fractured Bloodstone"
+        }
+      ]
+    },
+    {
+      "id": "attack_power",
+      "name": "Attack Power",
+      "nameFr": "Puissance d'attaque",
+      "category": "power",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 50,
+      "occurrences": 50,
+      "examples": [
+        {
+          "itemId": 38547,
+          "name": "Inscribed Ornate Topaz"
+        },
+        {
+          "itemId": 31869,
+          "name": "Wicked Flame Spessarite"
+        },
+        {
+          "itemId": 31862,
+          "name": "Balanced Shadow Draenite"
+        }
+      ]
+    },
+    {
+      "id": "critical_strike_rating",
+      "name": "Critical Strike Rating",
+      "nameFr": "Score de critique",
+      "category": "rating",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 74,
+      "occurrences": 74,
+      "examples": [
+        {
+          "itemId": 23104,
+          "name": "Jagged Deep Peridot"
+        },
+        {
+          "itemId": 23103,
+          "name": "Radiant Deep Peridot"
+        },
+        {
+          "itemId": 23098,
+          "name": "Inscribed Flame Spessarite"
+        }
+      ]
+    },
+    {
+      "id": "defense_rating",
+      "name": "Defense Rating",
+      "nameFr": "Score de défense",
+      "category": "rating",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 35,
+      "occurrences": 35,
+      "examples": [
+        {
+          "itemId": 23105,
+          "name": "Enduring Deep Peridot"
+        },
+        {
+          "itemId": 23115,
+          "name": "Thick Golden Draenite"
+        },
+        {
+          "itemId": 39976,
+          "name": "Enduring Dark Jade"
+        }
+      ]
+    },
+    {
+      "id": "dodge_rating",
+      "name": "Dodge Rating",
+      "nameFr": "Score d'esquive",
+      "category": "rating",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 16,
+      "occurrences": 16,
+      "examples": [
+        {
+          "itemId": 41500,
+          "name": "Perfect Stalwart Huge Citrine"
+        },
+        {
+          "itemId": 39964,
+          "name": "Stalwart Huge Citrine"
+        },
+        {
+          "itemId": 41458,
+          "name": "Perfect Regal Shadow Crystal"
+        }
+      ]
+    },
+    {
+      "id": "expertise_rating",
+      "name": "Expertise Rating",
+      "nameFr": "Score d'expertise",
+      "category": "rating",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 17,
+      "occurrences": 17,
+      "examples": [
+        {
+          "itemId": 39966,
+          "name": "Accurate Huge Citrine"
+        },
+        {
+          "itemId": 41482,
+          "name": "Perfect Accurate Huge Citrine"
+        },
+        {
+          "itemId": 41498,
+          "name": "Perfect Resolute Huge Citrine"
+        }
+      ]
+    },
+    {
+      "id": "haste_rating",
+      "name": "Haste Rating",
+      "nameFr": "Score de hâte",
+      "category": "rating",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 43,
+      "occurrences": 43,
+      "examples": [
+        {
+          "itemId": 39989,
+          "name": "Energized Dark Jade"
+        },
+        {
+          "itemId": 39978,
+          "name": "Forceful Dark Jade"
+        },
+        {
+          "itemId": 35759,
+          "name": "Forceful Seaspray Emerald"
+        }
+      ]
+    },
+    {
+      "id": "hit_rating",
+      "name": "Hit Rating",
+      "nameFr": "Score de toucher",
+      "category": "rating",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 53,
+      "occurrences": 53,
+      "examples": [
+        {
+          "itemId": 23100,
+          "name": "Glinting Flame Spessarite"
+        },
+        {
+          "itemId": 31866,
+          "name": "Veiled Flame Spessarite"
+        },
+        {
+          "itemId": 31860,
+          "name": "Great Golden Draenite"
+        }
+      ]
+    },
+    {
+      "id": "intellect",
+      "name": "Intellect",
+      "nameFr": "Intelligence",
+      "category": "primary",
+      "units": [
+        "flat",
+        "percent"
+      ],
+      "gemCount": 34,
+      "occurrences": 34,
+      "examples": [
+        {
+          "itemId": 23106,
+          "name": "Dazzling Deep Peridot"
+        },
+        {
+          "itemId": 23099,
+          "name": "Luminous Flame Spessarite"
+        },
+        {
+          "itemId": 23113,
+          "name": "Brilliant Golden Draenite"
+        }
+      ]
+    },
+    {
+      "id": "mana",
+      "name": "Mana",
+      "nameFr": "Mana",
+      "category": "resource",
+      "units": [
+        "percent"
+      ],
+      "gemCount": 1,
+      "occurrences": 1,
+      "examples": [
+        {
+          "itemId": 41389,
+          "name": "Beaming Earthsiege Diamond"
+        }
+      ]
+    },
+    {
+      "id": "mana_per_5_seconds",
+      "name": "Mana every 5 seconds",
+      "nameFr": "Mana tous les 5 secondes",
+      "category": "resource",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 50,
+      "occurrences": 50,
+      "examples": [
+        {
+          "itemId": 23121,
+          "name": "Lustrous Azure Moonstone"
+        },
+        {
+          "itemId": 23106,
+          "name": "Dazzling Deep Peridot"
+        },
+        {
+          "itemId": 31864,
+          "name": "Infused Shadow Draenite"
+        }
+      ]
+    },
+    {
+      "id": "melee_damage",
+      "name": "Melee Damage",
+      "nameFr": "Dégâts de mêlée",
+      "category": "power",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 1,
+      "occurrences": 1,
+      "examples": [
+        {
+          "itemId": 25899,
+          "name": "Brutal Earthstorm Diamond"
+        }
+      ]
+    },
+    {
+      "id": "parry_rating",
+      "name": "Parry Rating",
+      "nameFr": "Score de parade",
+      "category": "rating",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 15,
+      "occurrences": 15,
+      "examples": [
+        {
+          "itemId": 39965,
+          "name": "Glimmering Huge Citrine"
+        },
+        {
+          "itemId": 41490,
+          "name": "Perfect Glimmering Huge Citrine"
+        },
+        {
+          "itemId": 39939,
+          "name": "Defender's Shadow Crystal"
+        }
+      ]
+    },
+    {
+      "id": "resilience_rating",
+      "name": "Resilience Rating",
+      "nameFr": "Score de résilience",
+      "category": "rating",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 39,
+      "occurrences": 39,
+      "examples": [
+        {
+          "itemId": 27679,
+          "name": "Sublime Mystic Dawnstone"
+        },
+        {
+          "itemId": 39988,
+          "name": "Opaque Dark Jade"
+        },
+        {
+          "itemId": 41471,
+          "name": "Perfect Opaque Dark Jade"
+        }
+      ]
+    },
+    {
+      "id": "resist_all",
+      "name": "Resist All",
+      "nameFr": "Toutes les résistances",
+      "category": "defense",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 2,
+      "occurrences": 2,
+      "examples": [
+        {
+          "itemId": 22460,
+          "name": "Prismatic Sphere"
+        },
+        {
+          "itemId": 22459,
+          "name": "Void Sphere"
+        }
+      ]
+    },
+    {
+      "id": "shield_block_value",
+      "name": "Shield Block Value",
+      "nameFr": "Valeur de blocage",
+      "category": "defense",
+      "units": [
+        "percent"
+      ],
+      "gemCount": 2,
+      "occurrences": 2,
+      "examples": [
+        {
+          "itemId": 35501,
+          "name": "Eternal Earthstorm Diamond"
+        },
+        {
+          "itemId": 41396,
+          "name": "Eternal Earthsiege Diamond"
+        }
+      ]
+    },
+    {
+      "id": "spell_penetration",
+      "name": "Spell Penetration",
+      "nameFr": "Pénétration des sorts",
+      "category": "rating",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 27,
+      "occurrences": 27,
+      "examples": [
+        {
+          "itemId": 23120,
+          "name": "Stormy Azure Moonstone"
+        },
+        {
+          "itemId": 23103,
+          "name": "Radiant Deep Peridot"
+        },
+        {
+          "itemId": 41443,
+          "name": "Perfect Stormy Chalcedony"
+        }
+      ]
+    },
+    {
+      "id": "spell_power",
+      "name": "Spell Power",
+      "nameFr": "Puissance des sorts",
+      "category": "power",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 81,
+      "occurrences": 81,
+      "examples": [
+        {
+          "itemId": 23099,
+          "name": "Luminous Flame Spessarite"
+        },
+        {
+          "itemId": 23101,
+          "name": "Potent Flame Spessarite"
+        },
+        {
+          "itemId": 38548,
+          "name": "Potent Ornate Topaz"
+        }
+      ]
+    },
+    {
+      "id": "spirit",
+      "name": "Spirit",
+      "nameFr": "Esprit",
+      "category": "primary",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 35,
+      "occurrences": 35,
+      "examples": [
+        {
+          "itemId": 23119,
+          "name": "Sparkling Azure Moonstone"
+        },
+        {
+          "itemId": 32833,
+          "name": "Purified Jaggal Pearl"
+        },
+        {
+          "itemId": 32836,
+          "name": "Purified Shadow Pearl"
+        }
+      ]
+    },
+    {
+      "id": "stamina",
+      "name": "Stamina",
+      "nameFr": "Endurance",
+      "category": "primary",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 93,
+      "occurrences": 93,
+      "examples": [
+        {
+          "itemId": 23118,
+          "name": "Solid Azure Moonstone"
+        },
+        {
+          "itemId": 23105,
+          "name": "Enduring Deep Peridot"
+        },
+        {
+          "itemId": 23104,
+          "name": "Jagged Deep Peridot"
+        }
+      ]
+    },
+    {
+      "id": "strength",
+      "name": "Strength",
+      "nameFr": "Force",
+      "category": "primary",
+      "units": [
+        "flat"
+      ],
+      "gemCount": 38,
+      "occurrences": 38,
+      "examples": [
+        {
+          "itemId": 23098,
+          "name": "Inscribed Flame Spessarite"
+        },
+        {
+          "itemId": 23111,
+          "name": "Sovereign Shadow Draenite"
+        },
+        {
+          "itemId": 23095,
+          "name": "Bold Blood Garnet"
+        }
+      ]
+    }
+  ]
+}

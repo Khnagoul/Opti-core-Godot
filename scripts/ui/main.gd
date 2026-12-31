@@ -5,6 +5,7 @@ const Stats = preload("res://scripts/domain/shared/stats.gd")
 const Combat = preload("res://scripts/domain/combat/combat.gd")
 const CombatEngine = preload("res://scripts/domain/combat/engine.gd")
 const Scenario = preload("res://scripts/domain/combat/scenario.gd")
+const RunJournalPanel = preload("res://scripts/ui/run-journal.gd")
 
 var _weapon_option: OptionButton
 var _gem_option: OptionButton
@@ -47,11 +48,24 @@ func _build_interface() -> void:
 	layout.add_child(_make_label("Choisis une arme et une gemme, compare les stats, puis lance la rencontre automatique."))
 	layout.add_child(_make_label("80 contenus chargés : 20 armes, 20 armures, 20 gemmes et 20 enchantements."))
 
+	var tabs := TabContainer.new()
+	tabs.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	layout.add_child(tabs)
+	var quick_scroll := ScrollContainer.new()
+	quick_scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	quick_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	tabs.add_child(quick_scroll)
+	tabs.set_tab_title(0, "Combat rapide")
+	var quick_layout := VBoxContainer.new()
+	quick_layout.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	quick_layout.add_theme_constant_override("separation", 12)
+	quick_scroll.add_child(quick_layout)
+
 	var grid := GridContainer.new()
 	grid.columns = 2
 	grid.add_theme_constant_override("h_separation", 16)
 	grid.add_theme_constant_override("v_separation", 10)
-	layout.add_child(grid)
+	quick_layout.add_child(grid)
 
 	grid.add_child(_make_label("Arme"))
 	_weapon_option = OptionButton.new()
@@ -80,16 +94,16 @@ func _build_interface() -> void:
 	_stats_label = _make_label("", 17)
 	_stats_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_stats_label.add_theme_color_override("font_color", Color("ffd166"))
-	layout.add_child(_stats_label)
+	quick_layout.add_child(_stats_label)
 
 	var run_button := Button.new()
 	run_button.text = "Lancer la rencontre"
 	run_button.custom_minimum_size = Vector2(0, 44)
 	run_button.pressed.connect(_on_run_pressed)
-	layout.add_child(run_button)
+	quick_layout.add_child(run_button)
 
 	_result_label = _make_label("Prêt.", 20)
-	layout.add_child(_result_label)
+	quick_layout.add_child(_result_label)
 
 	_log = RichTextLabel.new()
 	_log.bbcode_enabled = true
@@ -98,11 +112,24 @@ func _build_interface() -> void:
 	_log.custom_minimum_size = Vector2(0, 300)
 	_log.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	_log.add_theme_font_size_override("normal_font_size", 14)
-	layout.add_child(_log)
+	quick_layout.add_child(_log)
 
-	var footer := _make_label("Tous les domaines sont chargés — l’interface utilise le premier socket ; pas de cell shading ni de sauvegarde.", 13)
+	var footer := _make_label("Tous les domaines sont chargés — l’interface rapide utilise le premier socket.", 13)
 	footer.add_theme_color_override("font_color", Color("9ca3af"))
-	layout.add_child(footer)
+	quick_layout.add_child(footer)
+
+	var journal_panel := RunJournalPanel.new()
+	journal_panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	journal_panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	tabs.add_child(journal_panel)
+	tabs.set_tab_title(1, "Journal de run")
+	var arena_button := Button.new()
+	arena_button.text = "Ouvrir l’arène cell shading"
+	arena_button.pressed.connect(_open_arena)
+	layout.add_child(arena_button)
+
+func _open_arena() -> void:
+	get_tree().change_scene_to_file("res://scenes/arena.tscn")
 
 func _selected_id(option: OptionButton) -> String:
 	if option.selected < 0:

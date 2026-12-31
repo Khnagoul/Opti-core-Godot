@@ -2,9 +2,9 @@
 
 ## Périmètre
 
-La référence est le commit `3e5f778` de [Khnagoul/Opti-core](https://github.com/Khnagoul/Opti-core), contenant 40 fichiers TypeScript. Chaque fichier source a un équivalent dans ce projet : domaines, données, point d’entrée, feuille de style, version et 15 fichiers de tests.
+La première vague de migration porte le commit `3e5f778` de [Khnagoul/Opti-core](https://github.com/Khnagoul/Opti-core), contenant 40 fichiers TypeScript. Chaque fichier source de ce socle a un équivalent dans ce projet : domaines, données, point d’entrée, feuille de style, version et 15 fichiers de tests.
 
-Cette migration porte les éléments **existants** dans le TypeScript. Elle n’invente pas les fonctionnalités seulement présentes dans le backlog : récompenses, sauvegarde, talents, sorts actifs ou cell shading.
+Un second volet récupère les PR ouvertes #21, #24 et #26, ainsi que les éléments utiles des anciennes PR fermées #1 et #2. Leur inventaire et les choix d’inclusion sont documentés dans **[docs/references/README.md](references/README.md)**. Les fonctionnalités seulement proposées dans ces documents ne sont pas présentées comme implémentées.
 
 ## Correspondance des fichiers
 
@@ -96,20 +96,19 @@ Les imports/exports ES sont remplacés par `preload`. Les réexports TypeScript 
 
 ### 8. Interface
 
-L’interface TypeScript actuelle ne contenait qu’un écran d’initialisation. Godot contient une tranche verticale supplémentaire : sélection d’une arme et d’une gemme, stats, DPS, combat automatique et journal.
+L’interface initiale TypeScript ne contenait qu’un écran d’initialisation. Godot propose maintenant deux onglets et une arène séparée :
 
-Limites de cette interface :
+- **Combat rapide** : les **20 armes** et **20 gemmes** sont sélectionnables, avec stats, DPS et rencontre automatique. Seule la première gemme socketée est exposée et la sélection est désactivée pour les armes sans socket.
+- **Journal de run** : port de la PR #26 avec soins configurables, pause, reprise, rejeu, barres de PV, journal chronologique, clôture d’étage, pages de carnet, citations, lore, EXP, navigation et nouvelle run. Le carnet reste en mémoire pendant la run, comme dans la PR source.
+- **Arène cell shading** : les `MeshToonMaterial` et la gradient map Three.js sont remplacés par des shaders spatiaux `diffuse_toon`/`specular_toon` ; les contours BackSide deviennent une seconde coque avec `cull_front` et expansion des normales. Cette arène est une référence visuelle, pas encore une animation synchronisée avec le combat.
 
-- les **20 armes** et **20 gemmes** sont sélectionnables ;
-- seule la **première gemme socketée** est exposée dans l’interface ;
-- la sélection de gemme est désactivée pour les armes sans socket ;
-- les armures, enchantements, contenants et étages sont disponibles dans les données, domaines et tests, mais n’ont pas encore leur interface complète de build ou de progression.
+Les armures, enchantements et contenants restent disponibles dans les données, domaines et tests, mais n’ont pas encore leur interface complète. Le rendu HTML du carnet est remplacé par du texte Godot brut, ce qui supprime le besoin d’échappement HTML.
 
 ### 9. Tests
 
-Les 15 fichiers `*.test.ts` ont chacun une suite `*.test.gd`. `tests/run_tests.gd` les exécute avec `tests/test_context.gd`.
+Les 15 fichiers `*.test.ts` du socle ont chacun une suite `*.test.gd`. Les quatre suites de la PR #26, une suite de sauvegarde et une suite des bases de référence ont été ajoutées. `tests/run_tests.gd` exécute maintenant **21 suites** avec `tests/test_context.gd`.
 
-Le nombre de contrôles n’est pas identique au nombre de tests Vitest : les boucles et assertions sont regroupées différemment, et les tests d’exceptions ne sont pas reproduits littéralement. La suite Godot effectue **307 vérifications dans 15 suites**. Le test de fumée UI effectue **9 vérifications**.
+Le nombre de contrôles n’est pas identique au nombre de tests Vitest : les boucles et assertions sont regroupées différemment, et les tests d’exceptions ne sont pas reproduits littéralement. La suite Godot effectue **361 vérifications dans 21 suites**. Les smoke tests ajoutent **10 contrôles** pour l’interface rapide, **17** pour le parcours complet du journal et **4** pour la structure de l’arène. Le renderer dummy headless émet des avertissements de mesh même pour une boîte minimale ; le rendu visuel réel reste à contrôler dans Godot avec un affichage.
 
 ## Parité numérique vérifiée
 
@@ -123,6 +122,13 @@ Le nombre de contrôles n’est pas identique au nombre de tests Vitest : les bo
 | Boss 2 | 22,25 PV restants avec le nouveau build | Identique |
 | Armures | 20 pièces, 10 slots, total 405 | Identique |
 
-## Fonctionnalités toujours absentes
+## Fonctionnalités encore absentes ou partielles
 
-Comme dans le TypeScript actuel, les effets spéciaux sont présents comme **définitions de contenu**, mais ne sont pas appliqués par le combat. Le cell shading, les récompenses, la sauvegarde, la méta-progression et la logique des talents/sorts actifs restent à construire.
+- Les effets spéciaux sont présents comme **définitions de contenu**, mais ne sont pas appliqués par le combat.
+- Les récompenses, le loot et la logique des talents/sorts actifs restent à construire ; les documents des PR #21/#24 sont des conceptions, pas des implémentations.
+- Le module de méta-sauvegarde adapte le `localStorage` de l’ancienne PR #1 vers `user://opti-core-meta-v1.json`, avec les IDs du registre actuel et la compatibilité `bestFloor`. Il est testé mais pas encore branché à l’interface.
+- Le carnet de la PR #26 reste en mémoire pendant la run ; sa persistance disque n’est pas encore implémentée.
+- L’API interactive pas à pas, la Fatigue et la Folie restent des pistes documentées.
+- Les bases de l’ancienne PR #2 sont conservées dans `reference/`, sans mapping automatique vers le registre principal et avec un avertissement de licence.
+
+Pour le détail des sources et des exclusions, voir **[docs/references/README.md](references/README.md)**.
