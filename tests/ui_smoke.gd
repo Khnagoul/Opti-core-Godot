@@ -1,0 +1,36 @@
+extends SceneTree
+
+var _failures: int = 0
+
+func _initialize() -> void:
+	call_deferred("_run")
+
+func _check(condition: bool, message: String) -> void:
+	if condition:
+		print("PASS — " + message)
+	else:
+		_failures += 1
+		printerr("FAIL — " + message)
+
+func _run() -> void:
+	var scene: Control = load("res://scenes/main.tscn").instantiate()
+	root.add_child(scene)
+	await process_frame
+	_check(scene._stats_label.text.contains("PV max 60"), "L’interface affiche les 60 PV du build initial")
+	_check(scene._stats_label.text.contains("DPS moyen 5.145"), "L’interface affiche le DPS de référence")
+	scene._on_run_pressed()
+	await process_frame
+	_check(not scene._result_label.text.is_empty(), "Le bouton produit un résultat")
+	_check(scene._log.get_parsed_text().contains("Combat 1"), "Le journal affiche le premier combat")
+	_check(scene._log.get_parsed_text().contains("Joueur test"), "Le journal identifie le joueur")
+	scene._weapon_option.select(1)
+	scene._on_build_changed(1)
+	_check(scene._result_label.text.contains("Build modifié"), "Changer d’arme actualise l’interface")
+	scene.queue_free()
+	await process_frame
+	if _failures == 0:
+		print("OK — test de fumée de l’interface réussi")
+		quit(0)
+	else:
+		printerr("ÉCHEC — %d erreur(s) dans le test de fumée" % _failures)
+		quit(1)
