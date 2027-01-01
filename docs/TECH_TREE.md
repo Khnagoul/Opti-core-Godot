@@ -1,23 +1,23 @@
 # Tech Tree — équipement et contenants
 
-Document de conception propre au projet Godot. Il complète les Tech Trees de référence des PR TypeScript sans modifier leurs copies sources.
+Document de conception et de suivi d’implémentation propre au projet Godot. Il complète les Tech Trees de référence des PR TypeScript sans modifier leurs copies sources.
 
 ## Règles fonctionnelles confirmées
 
-Les armes, armures, gemmes et enchantements ne sont pas quatre variantes d’un même objet générique. Chaque exemplaire doit être suivi comme une **instance distincte**, avec son propre état et son propre système, même lorsque deux exemplaires partagent la même définition.
+Les armes, armures, gemmes et enchantements ne sont pas quatre variantes d’un même objet générique. Chaque exemplaire est suivi comme une **instance distincte**, avec son propre état et son propre système, même lorsque deux exemplaires partagent la même définition.
 
 | Élément | Occupation d’espace | Déplacement et retrait | Contenant spécialisé |
 |---|---|---|---|
-| **Arme** | Occupe sa `storage_size` | Ne peut pas être déplacée | `ratelier-armes` |
-| **Armure** | Occupe sa `storage_size` | Ne peut pas être déplacée | `coffre-armures` |
-| **Gemme** | Occupe sa `storage_size` | Peut être retirée **sans être détruite** ; la même instance doit pouvoir être récupérée et réutilisée | `sac-gemmes` |
-| **Enchantement** | Occupe sa `storage_size` | Peut être retiré, mais **l’instance est détruite** par le retrait et ne retourne pas dans son contenant | `bibliotheque-parchemins` |
+| **Arme** | Occupe sa `storage_size` | Retrait et déplacement interdits dans le domaine de stockage | `ratelier-armes` |
+| **Armure** | Occupe sa `storage_size` | Retrait et déplacement interdits dans le domaine de stockage | `coffre-armures` |
+| **Gemme** | Occupe sa `storage_size` | Retrait sans destruction ; la même instance retourne au sac et peut être réutilisée | `sac-gemmes` |
+| **Enchantement** | Occupe sa `storage_size` | Retrait destructeur ; l’instance ne retourne pas dans la bibliothèque | `bibliotheque-parchemins` |
 
-Ces règles sont des critères d’acceptation pour la future interface d’équipement. Un retrait de gemme ne doit ni la dupliquer ni la perdre. Un retrait d’enchantement doit être présenté comme une action destructive.
+Un retrait de gemme ne doit ni la dupliquer ni la perdre. Un retrait d’enchantement est une action destructive et devra demander une confirmation dans l’interface.
 
-## Contenants déjà définis
+## Contenants et capacité
 
-Le socle Godot contient déjà quatre définitions de contenants dans `data/storages.json`, avec une capacité initiale de **10** chacune.
+Les quatre contenants sont définis dans `data/storages.json`, avec une capacité initiale de **10** chacun.
 
 | Contenant | Catégorie acceptée | Taille actuellement définie |
 |---|---|---|
@@ -26,48 +26,38 @@ Le socle Godot contient déjà quatre définitions de contenants dans `data/stor
 | Sac de gemmes — `sac-gemmes` | `gem` | 1 pour les 20 gemmes actuelles |
 | Bibliothèque de parchemins — `bibliotheque-parchemins` | `enchantment` | 1 pour les 20 enchantements actuels |
 
-La capacité utilisée d’un contenant est calculée avec `storage_size × quantité`. Les gemmes et les enchantements prennent donc bien de la place, comme les armes et les armures. Le refus d’une catégorie étrangère et le refus d’un dépassement de capacité doivent être conservés.
+`Storage.get_used_capacity` additionne la `storage_size` de chaque entrée. Les ajouts groupés sont refusés : chaque entrée représente une instance avec une quantité de 1. Les catégories étrangères, les doublons d’`instance_id` et les dépassements de capacité sont refusés sans modifier le contenant initial.
 
-## Liaison équipement ↔ contenants à implémenter
+## Domaine implémenté
 
-Cette section décrit la **cible proposée**, pas un comportement déjà terminé.
+- `scripts/domain/shared/instances.gd` génère des identifiants uniques et conserve les identifiants explicites destinés à une future persistance.
+- `Equipment.create_equipment_instance` expose un `instance_id`. Les builds de combat et d’étage créent aussi des instances pour leurs gemmes et enchantements, sans changer les calculs de stats.
+- `Storage.add_to_storage` stocke une entrée par instance au lieu de grouper les définitions par quantité.
+- `Storage.take_from_storage` et `Storage.remove_from_storage` refusent les armes et armures, ce qui empêche de contourner l’interdiction de déplacement.
+- `Storage.move_to_storage` transfère atomiquement une gemme entre deux sacs. Les autres catégories sont refusées et une destination pleine laisse la source inchangée.
+- `Modifications.socket_gem` retire la même instance du sac pour l’installer dans un socket.
+- `Modifications.unsocket_gem` restitue cette instance au sac sans la recréer. Si le sac est plein, la gemme reste sertie.
+- `Modifications.apply_enchantment` transfère l’instance depuis la bibliothèque vers un équipement compatible.
+- `Modifications.remove_enchantment` libère l’équipement, retourne `destroyed_instance_id` et laisse la bibliothèque inchangée : aucun stock ni aucune capacité n’est restauré.
 
-1. **Instance unique** : chaque exemplaire possède un identifiant d’instance distinct de l’identifiant de sa définition. Le stockage ne doit pas confondre deux exemplaires sous une simple quantité groupée.
-2. **Entrée dans un contenant** : une instance ne peut rejoindre que son contenant spécialisé, si sa catégorie et la capacité restante le permettent.
-3. **Armes et armures** : aucun déplacement libre ne doit être proposé. Leur présence et leur `storage_size` doivent rester comptabilisées selon leur état de stockage ou d’équipement.
-4. **Sertissage d’une gemme** : la même instance quitte le sac de gemmes et occupe un socket. La capacité du sac et le socket doivent être mis à jour dans une seule opération.
-5. **Retrait d’une gemme** : la même instance retourne au sac de gemmes si la capacité le permet. Elle n’est ni détruite ni recréée.
-6. **Application d’un enchantement** : l’instance quitte la bibliothèque de parchemins et occupe l’emplacement d’enchantement de l’équipement compatible.
-7. **Retrait d’un enchantement** : l’emplacement de l’équipement est libéré, mais l’instance est détruite. Elle ne retourne pas à la bibliothèque et ne rend pas de place dans celle-ci.
-8. **Atomicité** : un transfert entre équipement et contenant ne doit jamais dupliquer ou perdre une instance, même lorsque la capacité est insuffisante.
+Les opérations dupliquent les états au lieu de modifier leurs entrées. Un échec de validation ou de capacité ne perd donc aucun objet.
 
-L’état « stocké » et l’état « installé sur un équipement » devront rester explicites afin de savoir où la place de l’instance est comptabilisée.
+## Travail restant
 
-## Écarts du code actuel à corriger
-
-| État actuel | Écart avec les règles confirmées |
+| Domaine | Reste à construire |
 |---|---|
-| `Storage.add_to_storage` groupe les entrées par identifiant de définition et quantité | Ne suffit pas à suivre chaque exemplaire comme une instance distincte |
-| `socket_gem`, `unsocket_gem` et `apply_enchantment` utilisent un dictionnaire d’inventaire générique | Les transferts ne sont pas encore reliés aux quatre contenants spécialisés |
-| `remove_enchantment` augmente le stock de l’enchantement retiré | Contredit la destruction obligatoire ; le stock ne doit pas être restauré |
-| Aucun écran ne présente les quatre contenants et leurs jauges de capacité | L’interface d’équipement et de stockage reste à construire |
+| Interface d’équipement | Sélecteurs, sockets, interdiction de déplacement dans l’UI et confirmation avant destruction |
+| Interface des contenants | Quatre vues avec capacité utilisée et restante |
+| Inventaire agrégé | Coordination des quatre contenants et vérification globale des identifiants dans un état de run complet |
+| Persistance | Sérialisation des `instance_id` et des états stocké/équipé entre les étages |
 
-Ces constats décrivent le socle actuel ; ils ne remettent pas en cause les règles fonctionnelles ci-dessus.
+Le domaine ne prétend pas encore fournir ces interfaces ni une sauvegarde complète. Les identifiants explicites sont prévus pour permettre cette persistance sans régénérer l’identité des objets.
 
-## Ordre de construction proposé
+## Vérifications du domaine
 
-1. **Domaine des instances** : identifiants uniques, destruction des enchantements et tests de non-duplication.
-2. **Liaison aux contenants** : transferts atomiques, catégories spécialisées et capacité pour les quatre familles.
-3. **Interface d’équipement** : armes, armures, gemmes et enchantements, avec interdiction de déplacement et confirmation avant destruction.
-4. **Interface des contenants** : capacité utilisée et restante pour chaque famille.
-5. **Persistance** : conservation des instances et de leurs états entre les étages.
-
-## Critères de validation de la future implémentation
-
-- Deux exemplaires de la même définition restent distinguables.
-- Une arme ou une armure ne peut pas être déplacée par l’interface ou le domaine.
-- Chaque famille occupe la place définie par sa `storage_size` dans le contenant approprié.
-- Un contenant refuse une catégorie étrangère ou un dépassement de capacité.
-- Le retrait d’une gemme restitue la même instance, une seule fois.
-- Le retrait d’un enchantement le détruit et n’augmente jamais son stock.
-- Aucun transfert échoué ne modifie l’équipement, le contenant ou les instances.
+- **342 vérifications GDScript dans 15 suites** avec `tests/run_tests.gd`.
+- `tests/domain/shared/equipment.test.gd` couvre l’unicité et les identifiants explicites.
+- `tests/domain/storage/storage.test.gd` couvre les instances distinctes, les capacités, les catégories, les doublons, l’immobilité et l’atomicité des transferts.
+- `tests/domain/equipment/modifications.test.gd` couvre le sertissage, la restitution de la même gemme, un sac plein, les incompatibilités et la destruction des enchantements.
+- Les suites de combat, d’équipement et de progression existantes restent incluses dans les 342 contrôles.
+- **9 contrôles** du smoke test de l’interface et démarrage headless de la scène principale réussis.

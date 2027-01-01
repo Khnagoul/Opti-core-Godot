@@ -1,15 +1,13 @@
 extends RefCounted
 
 const Equipment = preload("res://scripts/domain/shared/equipment.gd")
+const Storage = preload("res://scripts/domain/storage/storage.gd")
 
-static func create_equipment_instance(definition: Dictionary) -> Dictionary:
-	return Equipment.create_equipment_instance(definition)
+static func create_equipment_instance(definition: Dictionary, instance_id: String = "") -> Dictionary:
+	return Equipment.create_equipment_instance(definition, instance_id)
 
 static func get_equipment_stats(instance: Dictionary) -> Dictionary:
 	return Equipment.get_equipment_stats(instance)
-
-static func _available(inventory: Dictionary, id: String) -> int:
-	return int(inventory.get(id, 0))
 
 static func _socket_error(equipment: Dictionary, socket_index: Variant) -> String:
 	var gems: Array = equipment.get("gems", [])
@@ -17,7 +15,13 @@ static func _socket_error(equipment: Dictionary, socket_index: Variant) -> Strin
 		return "Emplacement de gemme invalide"
 	return ""
 
-static func socket_gem(equipment: Dictionary, gem: Dictionary, socket_index: int, inventory: Dictionary) -> Dictionary:
+static func _has_gem_instance(equipment: Dictionary, instance_id: String) -> bool:
+	for gem in equipment.get("gems", []):
+		if gem != null and str(gem.get("instance_id", "")) == instance_id:
+			return true
+	return false
+
+static func socket_gem(equipment: Dictionary, storage: Dictionary, instance_id: String, socket_index: int) -> Dictionary:
 	var error: String = _socket_error(equipment, socket_index)
 	if not error.is_empty():
 		push_error(error)
@@ -25,18 +29,20 @@ static func socket_gem(equipment: Dictionary, gem: Dictionary, socket_index: int
 	if equipment["gems"][socket_index] != null:
 		push_error("Emplacement de gemme déjà occupé")
 		return {}
-	var gem_id: String = str(gem.get("id", ""))
-	var available: int = _available(inventory, gem_id)
-	if available <= 0:
-		push_error("Gemme indisponible : " + str(gem.get("name", gem_id)))
+	if storage.get("category", "") != "gem":
+		push_error("Le sertissage nécessite un sac de gemmes")
+		return {}
+	if _has_gem_instance(equipment, instance_id):
+		push_error("Instance de gemme déjà sertie : " + instance_id)
+		return {}
+	var taken: Dictionary = Storage.take_from_storage(storage, instance_id)
+	if taken.is_empty():
 		return {}
 	var next_equipment: Dictionary = equipment.duplicate(true)
-	next_equipment["gems"][socket_index] = gem.duplicate(true)
-	var next_inventory: Dictionary = inventory.duplicate(true)
-	next_inventory[gem_id] = available - 1
-	return {"equipment": next_equipment, "inventory": next_inventory}
+	next_equipment["gems"][socket_index] = taken["item"]
+	return {"equipment": next_equipment, "storage": taken["storage"]}
 
-static func unsocket_gem(equipment: Dictionary, socket_index: int, inventory: Dictionary) -> Dictionary:
+static func unsocket_gem(equipment: Dictionary, storage: Dictionary, socket_index: int) -> Dictionary:
 	var error: String = _socket_error(equipment, socket_index)
 	if not error.is_empty():
 		push_error(error)
@@ -45,14 +51,27 @@ static func unsocket_gem(equipment: Dictionary, socket_index: int, inventory: Di
 	if gem == null:
 		push_error("Emplacement de gemme vide")
 		return {}
-	var gem_id: String = str(gem.get("id", ""))
+	if storage.get("category", "") != "gem":
+		push_error("Le retrait nécessite un sac de gemmes")
+		return {}
+	if str(gem.get("instance_id", "")).is_empty():
+		push_error("Instance de gemme invalide")
+		return {}
+	var next_storage: Dictionary = Storage.add_to_storage(storage, gem)
+	if next_storage.is_empty():
+		return {}
 	var next_equipment: Dictionary = equipment.duplicate(true)
 	next_equipment["gems"][socket_index] = null
-	var next_inventory: Dictionary = inventory.duplicate(true)
-	next_inventory[gem_id] = _available(inventory, gem_id) + 1
-	return {"equipment": next_equipment, "inventory": next_inventory}
+	return {"equipment": next_equipment, "storage": next_storage}
 
-static func apply_enchantment(equipment: Dictionary, enchantment: Dictionary, inventory: Dictionary) -> Dictionary:
+static func apply_enchantment(equipment: Dictionary, storage: Dictionary, instance_id: String) -> Dictionary:
+	if storage.get("category", "") != "enchantment":
+		push_error("L’enchantement nécessite une bibliothèque de parchemins")
+		return {}
+	var enchantment: Dictionary = Storage.find_instance(storage, instance_id)
+	if enchantment.is_empty():
+		push_error("Enchantement introuvable : " + instance_id)
+		return {}
 	var target: String = str(enchantment.get("target", "any"))
 	var category: String = str(equipment.get("definition", {}).get("category", ""))
 	if target != "any" and target != category:
@@ -61,25 +80,29 @@ static func apply_enchantment(equipment: Dictionary, enchantment: Dictionary, in
 	if equipment.get("enchantment", null) != null:
 		push_error("Objet déjà enchanté")
 		return {}
-	var enchantment_id: String = str(enchantment.get("id", ""))
-	var available: int = _available(inventory, enchantment_id)
-	if available <= 0:
-		push_error("Enchantement indisponible : " + str(enchantment.get("name", enchantment_id)))
+	var taken: Dictionary = Storage.take_from_storage(storage, instance_id)
+	if taken.is_empty():
 		return {}
 	var next_equipment: Dictionary = equipment.duplicate(true)
-	next_equipment["enchantment"] = enchantment.duplicate(true)
-	var next_inventory: Dictionary = inventory.duplicate(true)
-	next_inventory[enchantment_id] = available - 1
-	return {"equipment": next_equipment, "inventory": next_inventory}
+	next_equipment["enchantment"] = taken["item"]
+	return {"equipment": next_equipment, "storage": taken["storage"]}
 
-static func remove_enchantment(equipment: Dictionary, inventory: Dictionary) -> Dictionary:
+static func remove_enchantment(equipment: Dictionary, storage: Dictionary) -> Dictionary:
 	var enchantment = equipment.get("enchantment", null)
 	if enchantment == null:
 		push_error("Aucun enchantement à retirer")
 		return {}
-	var enchantment_id: String = str(enchantment.get("id", ""))
+	if storage.get("category", "") != "enchantment":
+		push_error("Le retrait nécessite une bibliothèque de parchemins")
+		return {}
+	var instance_id: String = str(enchantment.get("instance_id", ""))
+	if instance_id.is_empty():
+		push_error("Instance d’enchantement invalide")
+		return {}
 	var next_equipment: Dictionary = equipment.duplicate(true)
 	next_equipment["enchantment"] = null
-	var next_inventory: Dictionary = inventory.duplicate(true)
-	next_inventory[enchantment_id] = _available(inventory, enchantment_id) + 1
-	return {"equipment": next_equipment, "inventory": next_inventory}
+	return {
+		"equipment": next_equipment,
+		"storage": storage.duplicate(true),
+		"destroyed_instance_id": instance_id,
+	}
