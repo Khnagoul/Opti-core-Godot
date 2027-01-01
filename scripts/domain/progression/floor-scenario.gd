@@ -2,6 +2,7 @@ extends RefCounted
 
 const Content = preload("res://data/content.gd")
 const Equipment = preload("res://scripts/domain/shared/equipment.gd")
+const Instances = preload("res://scripts/domain/shared/instances.gd")
 
 static func _create_equipment(definition: Dictionary, gem_ids: Array, enchantment_id: String = "") -> Dictionary:
 	if definition.is_empty():
@@ -14,14 +15,14 @@ static func _create_equipment(definition: Dictionary, gem_ids: Array, enchantmen
 		if gem.is_empty():
 			push_error("Gemme de build introuvable : " + str(gem_id))
 			return {}
-		gems.append(gem)
+		gems.append(Instances.create(gem))
 	instance["gems"] = gems
 	if not enchantment_id.is_empty():
 		var enchantment: Dictionary = Content.find_by_id(Content.enchantments(), enchantment_id)
 		if enchantment.is_empty():
 			push_error("Enchantement de build introuvable : " + enchantment_id)
 			return {}
-		instance["enchantment"] = enchantment
+		instance["enchantment"] = Instances.create(enchantment)
 	return instance
 
 static func _create_weapon(id: String, gem_ids: Array, enchantment_id: String = "") -> Dictionary:

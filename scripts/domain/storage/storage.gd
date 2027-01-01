@@ -1,10 +1,11 @@
 extends RefCounted
 
 const Types = preload("res://scripts/domain/shared/types.gd")
+const Instances = preload("res://scripts/domain/shared/instances.gd")
 
 const STORAGE_CATEGORIES = Types.STORAGE_CATEGORIES
 
-static func to_stored_item(definition: Dictionary) -> Dictionary:
+static func to_stored_item(definition: Dictionary, instance_id: String = "") -> Dictionary:
 	var category: String = ""
 	if definition.get("kind", "") in ["gem", "enchantment"]:
 		category = str(definition["kind"])
@@ -13,12 +14,11 @@ static func to_stored_item(definition: Dictionary) -> Dictionary:
 		return {}
 	else:
 		category = str(definition.get("category", ""))
-	return {
-		"id": definition.get("id", ""),
-		"name": definition.get("name", ""),
-		"category": category,
-		"storage_size": int(definition.get("storage_size", 0)),
-	}
+	var instance: Dictionary = Instances.create(definition, instance_id)
+	if instance.is_empty():
+		return {}
+	instance["category"] = category
+	return instance
 
 static func create_storage(definition: Dictionary) -> Dictionary:
 	var capacity: Variant = definition.get("capacity", null)
@@ -45,9 +45,15 @@ static func get_used_capacity(storage: Dictionary) -> float:
 static func get_remaining_capacity(storage: Dictionary) -> float:
 	return float(storage.get("capacity", 0)) - get_used_capacity(storage)
 
+static func find_instance(storage: Dictionary, instance_id: String) -> Dictionary:
+	for entry in storage.get("entries", []):
+		if str(entry["item"].get("instance_id", "")) == instance_id:
+			return entry["item"].duplicate(true)
+	return {}
+
 static func add_to_storage(storage: Dictionary, item: Dictionary, quantity: Variant = 1) -> Dictionary:
-	if not Types.is_integer(quantity) or int(quantity) <= 0:
-		push_error("La quantité doit être un entier positif")
+	if not Types.is_integer(quantity) or int(quantity) != 1:
+		push_error("Les instances sont stockées une par une")
 		return {}
 	var storage_size: Variant = item.get("storage_size", null)
 	if not Types.is_integer(storage_size) or int(storage_size) <= 0:
@@ -56,45 +62,59 @@ static func add_to_storage(storage: Dictionary, item: Dictionary, quantity: Vari
 	if item.get("category", "") != storage.get("category", ""):
 		push_error("Catégorie refusée : " + str(item.get("category", "")))
 		return {}
-	var amount: int = int(quantity)
-	if get_remaining_capacity(storage) < float(storage_size) * amount:
+	if get_remaining_capacity(storage) < float(storage_size):
 		push_error("Capacité maximale atteinte")
 		return {}
+	var instance: Dictionary = item.duplicate(true)
+	if str(instance.get("instance_id", "")).is_empty():
+		instance = Instances.create(instance)
+	var instance_id: String = str(instance.get("instance_id", ""))
+	if instance_id.is_empty():
+		push_error("Identifiant d’instance invalide")
+		return {}
+	instance["instance_id"] = instance_id
+	if not find_instance(storage, instance_id).is_empty():
+		push_error("Instance déjà présente dans le contenant : " + instance_id)
+		return {}
 	var next: Dictionary = storage.duplicate(true)
-	var entries: Array = next.get("entries", [])
-	for entry in entries:
-		if entry["item"].get("id", "") == item.get("id", ""):
-			entry["quantity"] = int(entry["quantity"]) + amount
-			next["entries"] = entries
-			return next
-	entries.append({"item": item.duplicate(true), "quantity": amount})
-	next["entries"] = entries
+	next["entries"].append({"item": instance, "quantity": 1})
 	return next
 
-static func remove_from_storage(storage: Dictionary, item_id: String, quantity: Variant = 1) -> Dictionary:
-	if not Types.is_integer(quantity) or int(quantity) <= 0:
-		push_error("La quantité doit être un entier positif")
-		return {}
-	var amount: int = int(quantity)
+static func take_from_storage(storage: Dictionary, instance_id: String) -> Dictionary:
 	var entries: Array = storage.get("entries", [])
-	var found: bool = false
-	for entry in entries:
-		if entry["item"].get("id", "") == item_id:
-			found = true
-			if int(entry["quantity"]) < amount:
-				push_error("Quantité insuffisante")
-				return {}
-			break
-	if not found:
-		push_error("Objet absent du contenant")
+	for index in range(entries.size()):
+		if str(entries[index]["item"].get("instance_id", "")) != instance_id:
+			continue
+		var category: String = str(entries[index]["item"].get("category", ""))
+		if category in ["weapon", "armor"]:
+			push_error("Retrait et déplacement interdits pour la catégorie : " + category)
+			return {}
+		var next: Dictionary = storage.duplicate(true)
+		var item: Dictionary = next["entries"][index]["item"].duplicate(true)
+		next["entries"].remove_at(index)
+		return {"storage": next, "item": item}
+	push_error("Instance absente du contenant : " + instance_id)
+	return {}
+
+static func remove_from_storage(storage: Dictionary, instance_id: String) -> Dictionary:
+	var taken: Dictionary = take_from_storage(storage, instance_id)
+	return taken.get("storage", {})
+
+static func move_to_storage(source: Dictionary, destination: Dictionary, instance_id: String) -> Dictionary:
+	var item: Dictionary = find_instance(source, instance_id)
+	if item.is_empty():
 		return {}
-	var next: Dictionary = storage.duplicate(true)
-	var next_entries: Array = []
-	for entry in next["entries"]:
-		if entry["item"].get("id", "") != item_id:
-			next_entries.append(entry)
-		elif int(entry["quantity"]) > amount:
-			entry["quantity"] = int(entry["quantity"]) - amount
-			next_entries.append(entry)
-	next["entries"] = next_entries
-	return next
+	if str(source.get("id", "")) == str(destination.get("id", "")):
+		push_error("Le contenant source et la destination sont identiques")
+		return {}
+	if item.get("category", "") != "gem":
+		push_error("Déplacement interdit pour la catégorie : " + str(item.get("category", "")))
+		return {}
+	var taken: Dictionary = take_from_storage(source, instance_id)
+	if taken.is_empty():
+		return {}
+	var added: Dictionary = add_to_storage(destination, taken["item"])
+	if added.is_empty():
+		push_error("Transfert annulé sans modifier le contenant source")
+		return {}
+	return {"source": taken["storage"], "destination": added}

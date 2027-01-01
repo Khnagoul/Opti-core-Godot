@@ -2,6 +2,7 @@ extends RefCounted
 
 const Content = preload("res://data/content.gd")
 const Equipment = preload("res://scripts/domain/shared/equipment.gd")
+const Instances = preload("res://scripts/domain/shared/instances.gd")
 const Combat = preload("res://scripts/domain/combat/combat.gd")
 const CombatEngine = preload("res://scripts/domain/combat/engine.gd")
 
@@ -15,7 +16,7 @@ static func create_build(weapon_id: String = "lame-rouillee", gem_id: String = "
 		var gem: Dictionary = Content.find_by_id(Content.gems(), gem_id)
 		assert(not gem.is_empty(), "Gemme introuvable : " + gem_id)
 		assert(not instance["gems"].is_empty(), "Cette arme n’a aucun emplacement de gemme")
-		instance["gems"][0] = gem
+		instance["gems"][0] = Instances.create(gem)
 	return {
 		"id": "joueur-test",
 		"name": "Joueur test",

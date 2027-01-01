@@ -2,6 +2,7 @@ extends RefCounted
 
 const Stats = preload("res://scripts/domain/shared/stats.gd")
 const Equipment = preload("res://scripts/domain/shared/equipment.gd")
+const Instances = preload("res://scripts/domain/shared/instances.gd")
 const Content = preload("res://data/content.gd")
 
 static func _equipment() -> Dictionary:
@@ -65,3 +66,14 @@ static func run(t) -> void:
 	t.check(Stats.get_flat_stat(loadout, "damage_bonus") == 0.0, "Part plate des bonus de dégâts")
 	t.near(float(loadout["damage_bonus"]["percent"]), 0.3, 0.0001, "Cumul des pourcentages de dégâts")
 	t.check(not loadout.has("all_stats"), "all_stats absent du loadout final")
+
+	var identity_definition: Dictionary = {"id": "ruby", "kind": "gem", "name": "Rubis", "storage_size": 1, "bonuses": []}
+	var first_identity: Dictionary = Instances.create(identity_definition)
+	var second_identity: Dictionary = Instances.create(identity_definition)
+	t.check(not str(first_identity.get("instance_id", "")).is_empty() and not str(second_identity.get("instance_id", "")).is_empty() and first_identity["instance_id"] != second_identity["instance_id"], "Identifiants générés uniques pour une même définition")
+	t.check(first_identity["id"] == "ruby" and first_identity["storage_size"] == 1 and not identity_definition.has("instance_id"), "Création sans mutation de la définition")
+	var explicit_identity: Dictionary = Instances.create(identity_definition, "gem-save-42")
+	t.check(explicit_identity["instance_id"] == "gem-save-42", "Identifiant explicite conservé pour la persistance")
+	var first_equipment_identity: Dictionary = Equipment.create_equipment_instance(_equipment())
+	var second_equipment_identity: Dictionary = Equipment.create_equipment_instance(_equipment())
+	t.check(first_equipment_identity["instance_id"] != second_equipment_identity["instance_id"], "Instances d’équipement générées distinctes")
