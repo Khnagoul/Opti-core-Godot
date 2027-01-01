@@ -32,7 +32,7 @@ L’inventaire de ce port est dans **[docs/references/pr-26-recovery.md](docs/re
 ### Onglet « Journal de run »
 
 - préparation d’étages successifs avec `runFloor` ;
-- réglage des soins entre les combats ;
+- soins optionnels : les trois premiers étages sont franchissables avec `0` soin ;
 - rejeu image par image avec **Pause**, **Reprendre** et **Rejouer** ;
 - barres de PV et journal chronologique des actions ;
 - bouton **Clore dans le carnet** après le rejeu ;
@@ -60,9 +60,9 @@ godot --headless --path . --quit-after 3
 
 Résultats de la branche :
 
-- **344 vérifications dans 19 suites métier** ;
+- **347 vérifications dans 19 suites métier** ;
 - **10 contrôles** de l’interface avec ses deux onglets ;
-- **17 contrôles** du parcours complet du journal de run ;
+- **18 contrôles** du parcours complet du journal de run sans soin obligatoire ;
 - scène principale démarrée sans erreur de script.
 
 Restent notamment à construire : interfaces complètes d’équipement/inventaire, récompenses et loot, logique des talents/sorts, API interactive pas à pas, application des effets spéciaux et persistance disque du carnet.

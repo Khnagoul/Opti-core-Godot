@@ -99,7 +99,9 @@ Les imports/exports ES sont remplacés par `preload`. Les réexports TypeScript 
 L’interface initiale TypeScript ne contenait qu’un écran d’initialisation. Godot propose maintenant deux onglets :
 
 - **Combat rapide** : les **20 armes** et **20 gemmes** sont sélectionnables, avec stats, DPS et rencontre automatique. Seule la première gemme socketée est exposée et la sélection est désactivée pour les armes sans socket.
-- **Journal de run** : port de la PR #26 avec soins configurables, pause, reprise, rejeu, barres de PV, journal chronologique, clôture d’étage, pages de carnet, citations, lore, EXP, navigation et nouvelle run. Le carnet reste en mémoire pendant la run, comme dans la PR source.
+- **Journal de run** : port de la PR #26 avec soins optionnels, trois premiers étages franchissables sans soin, pause, reprise, rejeu, barres de PV, journal chronologique, clôture d’étage, pages de carnet, citations, lore, EXP, navigation et nouvelle run. Le carnet reste en mémoire pendant la run, comme dans la PR source.
+
+Contrairement à la démo TypeScript, `run-scenario.gd` applique une calibration Godot spécifique au Journal de run : les ratios de dégâts sont multipliés par `0,25` et le ratio de DPS du boss passe à `1,15`. Cette divergence volontaire permet de valider les trois premiers étages avec `0` soin et sans critique. Le moteur de combat commun, le Combat rapide et les définitions de contenu sont inchangés.
 
 Les armures, enchantements et contenants restent disponibles dans les données, domaines et tests, mais n’ont pas encore leur interface complète. Le rendu HTML du carnet est remplacé par du texte Godot brut, ce qui supprime le besoin d’échappement HTML.
 
@@ -107,7 +109,7 @@ Les armures, enchantements et contenants restent disponibles dans les données, 
 
 Les 15 fichiers `*.test.ts` du socle ont chacun une suite `*.test.gd`. Les quatre suites de la PR #26 ont été ajoutées. `tests/run_tests.gd` exécute maintenant **19 suites** avec `tests/test_context.gd`.
 
-Le nombre de contrôles n’est pas identique au nombre de tests Vitest : les boucles et assertions sont regroupées différemment, et les tests d’exceptions ne sont pas reproduits littéralement. La suite Godot effectue **344 vérifications dans 19 suites**. Les smoke tests ajoutent **10 contrôles** pour l’interface et **17** pour le parcours complet du journal.
+Le nombre de contrôles n’est pas identique au nombre de tests Vitest : les boucles et assertions sont regroupées différemment, et les tests d’exceptions ne sont pas reproduits littéralement. La suite Godot effectue **347 vérifications dans 19 suites**. Les smoke tests ajoutent **10 contrôles** pour l’interface et **18** pour le parcours complet du journal sans soin obligatoire.
 
 ## Parité numérique vérifiée
 

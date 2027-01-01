@@ -17,16 +17,18 @@ Le rendu HTML du carnet est remplacé par du texte Godot natif. Les autres diff�
 
 Cette branche ne contient ni l’arène et la sauvegarde des anciennes PR #1/#2, ni les documents des PR #21/#24.
 
-## Parité numérique vérifiée
+## Équilibrage sans soin obligatoire
 
-Sans soins et sans critique, TypeScript et Godot produisent la même défaite au boss du premier étage : trois victoires puis défaite, 30 EXP gagnées, niveau 2 avec 10 EXP et dernier ennemi vaincu `etage-1-combat-3`.
+La démo TypeScript source perd le premier étage avec `0` soin et sans critique. Cette parité initiale a été vérifiée avant l’adaptation Godot.
 
-Avec 1000 soins entre les combats : victoire, 40 EXP gagnées, niveau 2 avec 20 EXP, citation de L’Auditeur, étage suivant débloqué et nouvelle run réinitialisée.
+Pour rendre la validation fonctionnelle accessible, `run-scenario.gd` applique maintenant une calibration propre au Journal de run : facteur `0,25` sur les ratios de dégâts et ratio de DPS du boss porté à `1,15`. Avec `0` soin et une valeur aléatoire de `0,99` qui désactive les critiques, les étages 1, 2 et 3 se terminent par une victoire avec des PV restants. Les soins restent optionnels pour faciliter les étages suivants.
+
+Cette adaptation ne change ni le moteur de combat commun, ni le Combat rapide, ni les définitions de contenu. L’équilibrage du scénario Godot diverge donc volontairement de la démo TypeScript sur ce point.
 
 ## Vérifications de cette branche
 
 - Source TypeScript à `2afd1b1` : **105 tests sur 19 fichiers**, build Vite réussi avec 24 modules.
-- **344 vérifications GDScript dans 19 suites**.
+- **347 vérifications GDScript dans 19 suites**.
 - **10 contrôles** de l’interface avec ses deux onglets.
-- **17 contrôles** du parcours complet du journal de run.
+- **18 contrôles** du parcours complet du journal, dont les victoires des étages 1, 2 et 3 sans soin.
 - Import editor et démarrage headless de la scène principale réussis.

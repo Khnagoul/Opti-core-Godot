@@ -84,7 +84,7 @@ func _build_interface() -> void:
 	var controls := HBoxContainer.new()
 	controls.add_theme_constant_override("separation", 8)
 	layout.add_child(controls)
-	controls.add_child(_label("Soins"))
+	controls.add_child(_label("Soins optionnels"))
 	_healing_input = SpinBox.new()
 	_healing_input.min_value = 0
 	_healing_input.max_value = 100000
@@ -102,11 +102,11 @@ func _build_interface() -> void:
 	_next_floor_button = _button("Étage suivant", go_to_next_floor)
 	controls.add_child(_next_floor_button)
 	controls.add_child(_button("Nouvelle run", start_new_run))
-	layout.add_child(_label("0 conserve l’attrition. 1000 restaure les PV entre les combats. Le carnet se remplit après le rejeu.", 12))
+	layout.add_child(_label("Les trois premiers étages sont franchissables avec 0 soin. Les soins restent optionnels et restaurent les PV entre les combats.", 12))
 
 	_run_progress = _label("")
 	layout.add_child(_run_progress)
-	_status = _label("Choisis les soins puis lance l’étage.")
+	_status = _label("Lance l’étage sans soin, ou ajoute des soins pour faciliter la survie.")
 	layout.add_child(_status)
 
 	var combatants := HBoxContainer.new()

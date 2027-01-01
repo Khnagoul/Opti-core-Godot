@@ -3,6 +3,7 @@ extends RefCounted
 const RunScenario = preload("res://scripts/domain/progression/run-scenario.gd")
 const Floors = preload("res://scripts/domain/progression/floors.gd")
 const Stats = preload("res://scripts/domain/shared/stats.gd")
+const RunFloor = preload("res://scripts/domain/progression/run-floor.gd")
 
 static func run(t) -> void:
 	var initial: Dictionary = RunScenario.prepare_initial_run()
@@ -19,3 +20,9 @@ static func run(t) -> void:
 	var third_snapshot: Dictionary = Floors.create_floor_player_snapshot(RunScenario.create_run_build(3))
 	t.check(Stats.get_effective_stat(third_snapshot["stats"], "strength") == Stats.get_effective_stat(second_snapshot["stats"], "strength") + 30.0, "Bonus de Force à partir de l’étage 3")
 	t.check(Stats.get_effective_stat(third_snapshot["stats"], "stamina") == Stats.get_effective_stat(second_snapshot["stats"], "stamina") + 30.0, "Bonus d’Endurance à partir de l’étage 3")
+
+	var runs: Array = [initial, second, third]
+	for index in range(runs.size()):
+		var current: Dictionary = runs[index]
+		var result: Dictionary = RunFloor.run_floor(current["floor"], current["build"], t.options())
+		t.check(result["status"] == "victory" and float(result["player"]["hp"]) > 0.0, "Étage %d victorieux sans soin ni critique" % (index + 1))
