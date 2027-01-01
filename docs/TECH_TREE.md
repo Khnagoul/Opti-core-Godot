@@ -39,6 +39,11 @@ Les quatre contenants sont définis dans `data/storages.json`, avec une capacit�
 - `Modifications.unsocket_gem` restitue cette instance au sac sans la recréer. Si le sac est plein, la gemme reste sertie.
 - `Modifications.apply_enchantment` transfère l’instance depuis la bibliothèque vers un équipement compatible.
 - `Modifications.remove_enchantment` libère l’équipement, retourne `destroyed_instance_id` et laisse la bibliothèque inchangée : aucun stock ni aucune capacité n’est restauré.
+- `Inventory.create` réunit les quatre contenants et les équipements dans un état de run commun.
+- `Inventory.validate` contrôle les catégories, les quantités, les capacités et l’unicité des identifiants dans les contenants, les équipements, les sockets et les enchantements.
+- `Inventory.add_item` route chaque instance vers son contenant et refuse un doublon dans tout l’inventaire.
+- `Inventory.socket_gem`, `unsocket_gem`, `apply_enchantment` et `remove_enchantment` coordonnent l’équipement et le contenant concerné, puis valident le nouvel état complet.
+- `Inventory.find_location` indique si une instance est stockée, équipée, sertie ou enchantée.
 
 Les opérations dupliquent les états au lieu de modifier leurs entrées. Un échec de validation ou de capacité ne perd donc aucun objet.
 
@@ -48,16 +53,17 @@ Les opérations dupliquent les états au lieu de modifier leurs entrées. Un éc
 |---|---|
 | Interface d’équipement | Sélecteurs, sockets, interdiction de déplacement dans l’UI et confirmation avant destruction |
 | Interface des contenants | Quatre vues avec capacité utilisée et restante |
-| Inventaire agrégé | Coordination des quatre contenants et vérification globale des identifiants dans un état de run complet |
+| Inventaire agrégé | Brancher l’interface sur `Inventory` et conserver la validation globale dans tous les parcours UI |
 | Persistance | Sérialisation des `instance_id` et des états stocké/équipé entre les étages |
 
 Le domaine ne prétend pas encore fournir ces interfaces ni une sauvegarde complète. Les identifiants explicites sont prévus pour permettre cette persistance sans régénérer l’identité des objets.
 
 ## Vérifications du domaine
 
-- **342 vérifications GDScript dans 15 suites** avec `tests/run_tests.gd`.
+- **371 vérifications GDScript dans 15 suites** avec `tests/run_tests.gd`.
 - `tests/domain/shared/equipment.test.gd` couvre l’unicité et les identifiants explicites.
 - `tests/domain/storage/storage.test.gd` couvre les instances distinctes, les capacités, les catégories, les doublons, l’immobilité et l’atomicité des transferts.
+- `tests/domain/storage/inventory.test.gd` couvre la coordination des quatre contenants, la localisation et l’unicité globale, les transferts agrégés et les échecs sans mutation.
 - `tests/domain/equipment/modifications.test.gd` couvre le sertissage, la restitution de la même gemme, un sac plein, les incompatibilités et la destruction des enchantements.
-- Les suites de combat, d’équipement et de progression existantes restent incluses dans les 342 contrôles.
+- Les suites de combat, d’équipement et de progression existantes restent incluses dans les 371 contrôles.
 - **9 contrôles** du smoke test de l’interface et démarrage headless de la scène principale réussis.

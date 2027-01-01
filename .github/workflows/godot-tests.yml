@@ -1,0 +1,85 @@
+name: Godot 4.3 headless tests
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  GODOT_ZIP_SHA256: 7de56444b130b10af84d19c7e0cf63cf9e9937ee4ba94364c3b7dd114253ca21
+
+jobs:
+  test:
+    name: Godot 4.3 on Ubuntu 24.04
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Install Godot runtime dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            ca-certificates \
+            curl \
+            unzip \
+            libasound2t64 \
+            libfontconfig1 \
+            libfreetype6 \
+            libgl1 \
+            libx11-6 \
+            libxcursor1 \
+            libxext6 \
+            libxfixes3 \
+            libxi6 \
+            libxinerama1 \
+            libxrandr2 \
+            libxrender1
+
+      - name: Download and verify Godot 4.3
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot"
+          curl -fL --retry 3 --retry-delay 2 \
+            -o "$RUNNER_TEMP/godot/godot.zip" \
+            https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_linux.x86_64.zip
+          echo "$GODOT_ZIP_SHA256  $RUNNER_TEMP/godot/godot.zip" | sha256sum --check
+          unzip -q "$RUNNER_TEMP/godot/godot.zip" -d "$RUNNER_TEMP/godot"
+          chmod +x "$RUNNER_TEMP/godot/Godot_v4.3-stable_linux.x86_64"
+          ln -sf "$RUNNER_TEMP/godot/Godot_v4.3-stable_linux.x86_64" "$RUNNER_TEMP/godot/godot"
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+
+      - name: Verify Godot version
+        run: godot --version
+
+      - name: Import project
+        run: godot --headless --path . --editor --quit
+
+      - name: Run domain tests
+        run: godot --headless --path . --script res://tests/run_tests.gd
+
+      - name: Run smoke tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          while IFS= read -r -d '' script; do
+            echo "::group::${script}"
+            godot --headless --path . --script "res://${script}"
+            echo "::endgroup::"
+          done < <(find tests -type f -name '*smoke.gd' -print0 | sort -z)
+
+      - name: Run archive tests when present
+        shell: bash
+        run: |
+          if [ -f tests/archive_tests.gd ]; then
+            godot --headless --path . --script res://tests/archive_tests.gd
+          fi
+
+      - name: Start main scene
+        run: godot --headless --path . --quit-after 3
