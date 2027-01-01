@@ -1,0 +1,4298 @@
+{
+  "metadata": {
+    "category": "equipment",
+    "status": "échantillon",
+    "contentOrigin": "World of Warcraft — WotLK Classic",
+    "slotCount": 23,
+    "itemCount": 46,
+    "referenceItemCount": 11001,
+    "selectionRule": "Tous les emplacements trouvés dans les données WotLK, avec deux équipements maximum par emplacement en privilégiant les phases 1 et 3. Ce n'est pas le catalogue complet.",
+    "normalization": "Stats, armure, armes et sockets sont extraits au mieux; les lignes non reconnues et les effets complexes sont conservés dans chaque fiche."
+  },
+  "slots": [
+    {
+      "id": "head",
+      "name": "Head",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "cloth",
+        "leather",
+        "mail",
+        "miscellaneous",
+        "plate"
+      ],
+      "referenceItemCount": 1043,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        44006,
+        48058
+      ]
+    },
+    {
+      "id": "neck",
+      "name": "Neck",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "miscellaneous"
+      ],
+      "referenceItemCount": 377,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        44661,
+        47144
+      ]
+    },
+    {
+      "id": "shoulder",
+      "name": "Shoulder",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "cloth",
+        "leather",
+        "mail",
+        "plate"
+      ],
+      "referenceItemCount": 958,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40594,
+        48061
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "cloth"
+      ],
+      "referenceItemCount": 330,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        44005,
+        47545
+      ]
+    },
+    {
+      "id": "chest",
+      "name": "Chest",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "cloth",
+        "leather",
+        "mail",
+        "miscellaneous",
+        "plate"
+      ],
+      "referenceItemCount": 1136,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40588,
+        48060
+      ]
+    },
+    {
+      "id": "shirt",
+      "name": "Shirt",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "miscellaneous"
+      ],
+      "referenceItemCount": 31,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        10055,
+        10054
+      ]
+    },
+    {
+      "id": "tabard",
+      "name": "Tabard",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "miscellaneous"
+      ],
+      "referenceItemCount": 78,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        28788,
+        49086
+      ]
+    },
+    {
+      "id": "wrist",
+      "name": "Wrist",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "cloth",
+        "leather",
+        "mail",
+        "plate"
+      ],
+      "referenceItemCount": 628,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        44008,
+        47441
+      ]
+    },
+    {
+      "id": "hands",
+      "name": "Hands",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "cloth",
+        "leather",
+        "mail",
+        "plate"
+      ],
+      "referenceItemCount": 988,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40564,
+        48087
+      ]
+    },
+    {
+      "id": "waist",
+      "name": "Waist",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "cloth",
+        "leather",
+        "mail",
+        "plate"
+      ],
+      "referenceItemCount": 690,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40566,
+        47472
+      ]
+    },
+    {
+      "id": "legs",
+      "name": "Legs",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "cloth",
+        "leather",
+        "mail",
+        "plate"
+      ],
+      "referenceItemCount": 1039,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40589,
+        48089
+      ]
+    },
+    {
+      "id": "feet",
+      "name": "Feet",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "cloth",
+        "leather",
+        "mail",
+        "miscellaneous",
+        "plate"
+      ],
+      "referenceItemCount": 703,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40591,
+        47077
+      ]
+    },
+    {
+      "id": "finger",
+      "name": "Finger",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "miscellaneous"
+      ],
+      "referenceItemCount": 480,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40399,
+        47157
+      ]
+    },
+    {
+      "id": "trinket",
+      "name": "Trinket",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "miscellaneous"
+      ],
+      "referenceItemCount": 358,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40531,
+        47432
+      ]
+    },
+    {
+      "id": "main-hand",
+      "name": "Main Hand",
+      "itemClasses": [
+        "weapon"
+      ],
+      "subclasses": [
+        "axe",
+        "dagger",
+        "fist weapon",
+        "mace",
+        "miscellaneous",
+        "sword"
+      ],
+      "referenceItemCount": 261,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40395,
+        47483
+      ]
+    },
+    {
+      "id": "one-hand",
+      "name": "One-Hand",
+      "itemClasses": [
+        "weapon"
+      ],
+      "subclasses": [
+        "axe",
+        "dagger",
+        "fist weapon",
+        "mace",
+        "sword"
+      ],
+      "referenceItemCount": 499,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40386,
+        47113
+      ]
+    },
+    {
+      "id": "two-hand",
+      "name": "Two-Hand",
+      "itemClasses": [
+        "weapon"
+      ],
+      "subclasses": [
+        "axe",
+        "fishing pole",
+        "mace",
+        "miscellaneous",
+        "polearm",
+        "staff",
+        "sword"
+      ],
+      "referenceItemCount": 524,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40388,
+        47463
+      ]
+    },
+    {
+      "id": "off-hand",
+      "name": "Off Hand",
+      "itemClasses": [
+        "armor",
+        "weapon"
+      ],
+      "subclasses": [
+        "axe",
+        "dagger",
+        "fist weapon",
+        "mace",
+        "shield",
+        "sword"
+      ],
+      "referenceItemCount": 231,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40400,
+        48438
+      ]
+    },
+    {
+      "id": "held-in-off-hand",
+      "name": "Held In Off-hand",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "miscellaneous"
+      ],
+      "referenceItemCount": 123,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40350,
+        47437
+      ]
+    },
+    {
+      "id": "ranged",
+      "name": "Ranged",
+      "itemClasses": [
+        "weapon"
+      ],
+      "subclasses": [
+        "bow",
+        "crossbow",
+        "gun",
+        "wand"
+      ],
+      "referenceItemCount": 303,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40385,
+        46995
+      ]
+    },
+    {
+      "id": "relic",
+      "name": "Relic",
+      "itemClasses": [
+        "armor"
+      ],
+      "subclasses": [
+        "idol",
+        "libram",
+        "sigil",
+        "totem"
+      ],
+      "referenceItemCount": 164,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        39728,
+        42599
+      ]
+    },
+    {
+      "id": "thrown",
+      "name": "Thrown",
+      "itemClasses": [
+        "weapon"
+      ],
+      "subclasses": [
+        "thrown"
+      ],
+      "referenceItemCount": 52,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        40190,
+        42483
+      ]
+    },
+    {
+      "id": "bag",
+      "name": "Bag",
+      "itemClasses": [
+        "container"
+      ],
+      "subclasses": [
+        "bag"
+      ],
+      "referenceItemCount": 5,
+      "selectedItemCount": 2,
+      "selectedItemIds": [
+        49295,
+        50317
+      ]
+    }
+  ],
+  "items": [
+    {
+      "itemId": 44006,
+      "name": "Obsidian Greathelm",
+      "slug": "obsidian-greathelm",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Head",
+      "slotId": "head",
+      "class": "armor",
+      "subclass": "plate",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_helmet_95",
+      "sellPriceCopper": 115827,
+      "armor": 1908,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "strength",
+          "value": 98,
+          "unit": "flat",
+          "raw": "+98 Strength"
+        },
+        {
+          "stat": "stamina",
+          "value": 145,
+          "unit": "flat",
+          "raw": "+145 Stamina"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 76,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 76."
+        },
+        {
+          "stat": "expertise_rating",
+          "value": 59,
+          "unit": "flat",
+          "raw": "Equip: Increases your expertise rating by 59."
+        }
+      ],
+      "sockets": [
+        "meta",
+        "blue"
+      ],
+      "socketBonus": [
+        {
+          "stat": "strength",
+          "value": 8,
+          "unit": "flat",
+          "raw": "+8 Strength"
+        }
+      ],
+      "durability": {
+        "current": 100,
+        "max": 100
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::the obsidian sanctum",
+          "type": "Raid",
+          "label": "The Obsidian Sanctum",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Sartharion",
+        "zone": 4493,
+        "dropChance": 0.1667
+      },
+      "url": "https://www.wowhead.com/wotlk/item=44006"
+    },
+    {
+      "itemId": 48058,
+      "name": "Zabra's Cowl of Triumph",
+      "slug": "zabras-cowl-of-triumph-48058",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Head",
+      "slotId": "head",
+      "class": "armor",
+      "subclass": "cloth",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_helmet_87",
+      "sellPriceCopper": 0,
+      "armor": 282,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 116,
+          "unit": "flat",
+          "raw": "+116 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 116,
+          "unit": "flat",
+          "raw": "+116 Intellect"
+        },
+        {
+          "stat": "spirit",
+          "value": 94,
+          "unit": "flat",
+          "raw": "+94 Spirit"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 86,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 86."
+        },
+        {
+          "stat": "spell_power",
+          "value": 151,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 151."
+        }
+      ],
+      "sockets": [
+        "meta",
+        "blue"
+      ],
+      "socketBonus": [
+        {
+          "stat": "spell_power",
+          "value": 9,
+          "unit": "flat",
+          "raw": "+9 Spell Power"
+        }
+      ],
+      "durability": {
+        "current": 60,
+        "max": 60
+      },
+      "classes": [
+        "Priest"
+      ],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "(2) Set : Increases the healing done by your Prayer of Mending spell by 20%.",
+        "(4) Set : Increases the shield from your Divine Aegis and the instant healing from your Empowered Renew by 10%."
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [
+        "Triumphant Zabra's Raiment (0/5)",
+        "Zabra's Gloves of Triumph",
+        "Zabra's Leggings of Triumph",
+        "Zabra's Robe of Triumph",
+        "Zabra's Shoulderpads of Triumph"
+      ],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::vendor::trial of the grand crusader tier (t9)",
+          "type": "Vendor",
+          "label": "Trial of the Grand Crusader tier (T9)",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=48058"
+    },
+    {
+      "itemId": 44661,
+      "name": "Wyrmrest Necklace of Power",
+      "slug": "wyrmrest-necklace-of-power",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Neck",
+      "slotId": "neck",
+      "class": "armor",
+      "subclass": "miscellaneous",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 0,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_jewelry_amulet_05",
+      "sellPriceCopper": 80002,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 46,
+          "unit": "flat",
+          "raw": "+46 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 48,
+          "unit": "flat",
+          "raw": "+48 Intellect"
+        },
+        {
+          "stat": "hit_rating",
+          "value": 33,
+          "unit": "flat",
+          "raw": "Equip: Improves hit rating by 33."
+        },
+        {
+          "stat": "haste_rating",
+          "value": 43,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 43."
+        },
+        {
+          "stat": "spell_power",
+          "value": 64,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 64."
+        }
+      ],
+      "sockets": [
+        "blue"
+      ],
+      "socketBonus": [
+        {
+          "stat": "spell_power",
+          "value": 5,
+          "unit": "flat",
+          "raw": "+5 Spell Power"
+        }
+      ],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::quest::quest rewards",
+          "type": "Quest",
+          "label": "Quest Rewards",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Quest",
+        "quests": [
+          {
+            "questId": 13385,
+            "name": "Heroic Judgment at the Eye of Eternity"
+          }
+        ]
+      },
+      "url": "https://www.wowhead.com/wotlk/item=44661"
+    },
+    {
+      "itemId": 47144,
+      "name": "Wail of the Val'kyr",
+      "slug": "wail-of-the-valkyr-47144",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Neck",
+      "slotId": "neck",
+      "class": "armor",
+      "subclass": "miscellaneous",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_jewelry_necklace_36",
+      "sellPriceCopper": 75623,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 65,
+          "unit": "flat",
+          "raw": "+65 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 65,
+          "unit": "flat",
+          "raw": "+65 Intellect"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 57,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 57."
+        },
+        {
+          "stat": "haste_rating",
+          "value": 43,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 43."
+        },
+        {
+          "stat": "spell_power",
+          "value": 91,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 91."
+        }
+      ],
+      "sockets": [
+        "yellow"
+      ],
+      "socketBonus": [
+        {
+          "stat": "spell_power",
+          "value": 5,
+          "unit": "flat",
+          "raw": "+5 Spell Power"
+        }
+      ],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::trial of the crusader",
+          "type": "Raid",
+          "label": "Trial of the Crusader",
+          "phase": 3
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=47144"
+    },
+    {
+      "itemId": 40594,
+      "name": "Spaulders of Catatonia",
+      "slug": "spaulders-of-catatonia",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Shoulder",
+      "slotId": "shoulder",
+      "class": "armor",
+      "subclass": "leather",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_shoulder_75",
+      "sellPriceCopper": 80109,
+      "armor": 443,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 74,
+          "unit": "flat",
+          "raw": "+74 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 62,
+          "unit": "flat",
+          "raw": "+62 Intellect"
+        },
+        {
+          "stat": "spirit",
+          "value": 60,
+          "unit": "flat",
+          "raw": "+60 Spirit"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 49,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 49."
+        },
+        {
+          "stat": "spell_power",
+          "value": 99,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 99."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": {
+        "current": 70,
+        "max": 70
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::the eye of eternity",
+          "type": "Raid",
+          "label": "The Eye of Eternity",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Malygos",
+        "zone": 4500,
+        "dropChance": 0.105
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40594"
+    },
+    {
+      "itemId": 48061,
+      "name": "Zabra's Shoulderpads of Triumph",
+      "slug": "zabras-shoulderpads-of-triumph-48061",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Shoulder",
+      "slotId": "shoulder",
+      "class": "armor",
+      "subclass": "cloth",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_shoulder_90",
+      "sellPriceCopper": 0,
+      "armor": 260,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 86,
+          "unit": "flat",
+          "raw": "+86 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 86,
+          "unit": "flat",
+          "raw": "+86 Intellect"
+        },
+        {
+          "stat": "spirit",
+          "value": 76,
+          "unit": "flat",
+          "raw": "+76 Spirit"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 68,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 68."
+        },
+        {
+          "stat": "spell_power",
+          "value": 124,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 124."
+        }
+      ],
+      "sockets": [
+        "yellow"
+      ],
+      "socketBonus": [
+        {
+          "stat": "spell_power",
+          "value": 5,
+          "unit": "flat",
+          "raw": "+5 Spell Power"
+        }
+      ],
+      "durability": {
+        "current": 60,
+        "max": 60
+      },
+      "classes": [
+        "Priest"
+      ],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "(2) Set : Increases the healing done by your Prayer of Mending spell by 20%.",
+        "(4) Set : Increases the shield from your Divine Aegis and the instant healing from your Empowered Renew by 10%."
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [
+        "Triumphant Zabra's Raiment (0/5)",
+        "Zabra's Cowl of Triumph",
+        "Zabra's Gloves of Triumph",
+        "Zabra's Leggings of Triumph",
+        "Zabra's Robe of Triumph"
+      ],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::vendor::trial of the grand crusader tier (t9)",
+          "type": "Vendor",
+          "label": "Trial of the Grand Crusader tier (T9)",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=48061"
+    },
+    {
+      "itemId": 44005,
+      "name": "Pennant Cloak",
+      "slug": "pennant-cloak",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Back",
+      "slotId": "back",
+      "class": "armor",
+      "subclass": "cloth",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_misc_cape_naxxramas_02",
+      "sellPriceCopper": 66069,
+      "armor": 157,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 54,
+          "unit": "flat",
+          "raw": "+54 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 46,
+          "unit": "flat",
+          "raw": "+46 Intellect"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 34,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 34."
+        },
+        {
+          "stat": "haste_rating",
+          "value": 42,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 42."
+        },
+        {
+          "stat": "spell_power",
+          "value": 64,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 64."
+        }
+      ],
+      "sockets": [
+        "blue"
+      ],
+      "socketBonus": [
+        {
+          "stat": "spell_power",
+          "value": 5,
+          "unit": "flat",
+          "raw": "+5 Spell Power"
+        }
+      ],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::the obsidian sanctum",
+          "type": "Raid",
+          "label": "The Obsidian Sanctum",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Sartharion",
+        "zone": 4493,
+        "dropChance": 0.1667
+      },
+      "url": "https://www.wowhead.com/wotlk/item=44005"
+    },
+    {
+      "itemId": 47545,
+      "name": "Vereesa's Dexterity",
+      "slug": "vereesas-dexterity",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Back",
+      "slotId": "back",
+      "class": "armor",
+      "subclass": "cloth",
+      "quality": "epic",
+      "itemLevel": 272,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_misc_cape_16",
+      "sellPriceCopper": 82150,
+      "armor": 182,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "agility",
+          "value": 97,
+          "unit": "flat",
+          "raw": "+97 Agility"
+        },
+        {
+          "stat": "stamina",
+          "value": 97,
+          "unit": "flat",
+          "raw": "+97 Stamina"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 65,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 65."
+        },
+        {
+          "stat": "attack_power",
+          "value": 114,
+          "unit": "flat",
+          "raw": "Equip: Increases attack power by 114."
+        },
+        {
+          "stat": "armor_penetration_rating",
+          "value": 57,
+          "unit": "flat",
+          "raw": "Equip: Increases your armor penetration by 57."
+        }
+      ],
+      "sockets": [
+        "red"
+      ],
+      "socketBonus": [
+        {
+          "stat": "attack_power",
+          "value": 8,
+          "unit": "flat",
+          "raw": "+8 Attack Power"
+        }
+      ],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::trial of the crusader",
+          "type": "Raid",
+          "label": "Trial of the Crusader",
+          "phase": 3
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=47545"
+    },
+    {
+      "itemId": 40588,
+      "name": "Tunic of the Artifact Guardian",
+      "slug": "tunic-of-the-artifact-guardian",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Chest",
+      "slotId": "chest",
+      "class": "armor",
+      "subclass": "mail",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_chest_chain_11",
+      "sellPriceCopper": 138492,
+      "armor": 1314,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 81,
+          "unit": "flat",
+          "raw": "+81 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 82,
+          "unit": "flat",
+          "raw": "+82 Intellect"
+        },
+        {
+          "stat": "mana_per_5_seconds",
+          "value": 29,
+          "unit": "flat",
+          "raw": "Restores +29 mana per 5 sec."
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 70,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 70."
+        },
+        {
+          "stat": "spell_power",
+          "value": 137,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 137."
+        }
+      ],
+      "sockets": [
+        "yellow"
+      ],
+      "socketBonus": [
+        {
+          "stat": "critical_strike_rating",
+          "value": 4,
+          "unit": "flat",
+          "raw": "+4 Critical Strike Rating"
+        }
+      ],
+      "durability": {
+        "current": 140,
+        "max": 140
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::the eye of eternity",
+          "type": "Raid",
+          "label": "The Eye of Eternity",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Malygos",
+        "zone": 4500,
+        "dropChance": 0.1
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40588"
+    },
+    {
+      "itemId": 48060,
+      "name": "Zabra's Robe of Triumph",
+      "slug": "zabras-robe-of-triumph-48060",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Chest",
+      "slotId": "chest",
+      "class": "armor",
+      "subclass": "cloth",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_chest_cloth_73",
+      "sellPriceCopper": 0,
+      "armor": 347,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 116,
+          "unit": "flat",
+          "raw": "+116 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 116,
+          "unit": "flat",
+          "raw": "+116 Intellect"
+        },
+        {
+          "stat": "spirit",
+          "value": 94,
+          "unit": "flat",
+          "raw": "+94 Spirit"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 94,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 94."
+        },
+        {
+          "stat": "spell_power",
+          "value": 160,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 160."
+        }
+      ],
+      "sockets": [
+        "red",
+        "blue"
+      ],
+      "socketBonus": [
+        {
+          "stat": "spell_power",
+          "value": 7,
+          "unit": "flat",
+          "raw": "+7 Spell Power"
+        }
+      ],
+      "durability": {
+        "current": 100,
+        "max": 100
+      },
+      "classes": [
+        "Priest"
+      ],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "(2) Set : Increases the healing done by your Prayer of Mending spell by 20%.",
+        "(4) Set : Increases the shield from your Divine Aegis and the instant healing from your Empowered Renew by 10%."
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [
+        "Triumphant Zabra's Raiment (0/5)",
+        "Zabra's Cowl of Triumph",
+        "Zabra's Gloves of Triumph",
+        "Zabra's Leggings of Triumph",
+        "Zabra's Shoulderpads of Triumph"
+      ],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::vendor::trial of the grand crusader tier (t9)",
+          "type": "Vendor",
+          "label": "Trial of the Grand Crusader tier (T9)",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=48060"
+    },
+    {
+      "itemId": 10055,
+      "name": "Pink Mageweave Shirt",
+      "slug": "pink-mageweave-shirt",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Shirt",
+      "slotId": "shirt",
+      "class": "armor",
+      "subclass": "miscellaneous",
+      "quality": "common",
+      "itemLevel": 47,
+      "requiredLevel": 0,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_shirt_red_01",
+      "sellPriceCopper": 3000,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": false,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [
+        {
+          "profession": "Tailoring",
+          "requiredSkill": 235,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 4339,
+              "name": "Bolt of Mageweave",
+              "quantity": 3
+            },
+            {
+              "itemId": 10290,
+              "name": "Pink Dye",
+              "quantity": 1
+            },
+            {
+              "itemId": 8343,
+              "name": "Heavy Silken Thread",
+              "quantity": 1
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 10317,
+              "name": "Pattern: Pink Mageweave Shirt"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::tailoring",
+          "type": "Crafted",
+          "label": "Tailoring",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=10055"
+    },
+    {
+      "itemId": 10054,
+      "name": "Lavender Mageweave Shirt",
+      "slug": "lavender-mageweave-shirt",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Shirt",
+      "slotId": "shirt",
+      "class": "armor",
+      "subclass": "miscellaneous",
+      "quality": "common",
+      "itemLevel": 46,
+      "requiredLevel": 0,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_shirt_purple_01",
+      "sellPriceCopper": 3000,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": false,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [
+        {
+          "profession": "Tailoring",
+          "requiredSkill": 230,
+          "yield": {
+            "min": 1,
+            "max": 1
+          },
+          "reagents": [
+            {
+              "itemId": 4339,
+              "name": "Bolt of Mageweave",
+              "quantity": 2
+            },
+            {
+              "itemId": 4342,
+              "name": "Purple Dye",
+              "quantity": 2
+            },
+            {
+              "itemId": 8343,
+              "name": "Heavy Silken Thread",
+              "quantity": 2
+            }
+          ],
+          "recipes": [
+            {
+              "itemId": 10314,
+              "name": "Pattern: Lavender Mageweave Shirt"
+            }
+          ]
+        }
+      ],
+      "acquisition": [
+        {
+          "key": "wrath classic::crafted::tailoring",
+          "type": "Crafted",
+          "label": "Tailoring",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=10054"
+    },
+    {
+      "itemId": 28788,
+      "name": "Tabard of the Protector",
+      "slug": "tabard-of-the-protector",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Tabard",
+      "slotId": "tabard",
+      "class": "armor",
+      "subclass": "miscellaneous",
+      "quality": "common",
+      "itemLevel": 60,
+      "requiredLevel": 0,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_shirt_guildtabard_01",
+      "sellPriceCopper": 0,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": true,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "Use: Show how heroic you are! (5 Min Cooldown)"
+      ],
+      "notes": [
+        "\"For Heroism at the Battle for the Dark Portal\""
+      ],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::tabard::tabards",
+          "type": "Tabard",
+          "label": "Tabards",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Quest",
+        "quests": [
+          {
+            "questId": 10259,
+            "name": "Into the Breach",
+            "faction": "Both"
+          }
+        ]
+      },
+      "url": "https://www.wowhead.com/wotlk/item=28788"
+    },
+    {
+      "itemId": 49086,
+      "name": "Relentless Gladiator's Tabard",
+      "slug": "relentless-gladiators-tabard",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Tabard",
+      "slotId": "tabard",
+      "class": "armor",
+      "subclass": "miscellaneous",
+      "quality": "epic",
+      "itemLevel": 80,
+      "requiredLevel": 0,
+      "phase": 3,
+      "heroic": false,
+      "icon": "inv_shirt_guildtabard_01",
+      "sellPriceCopper": 0,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::tabard::tabards",
+          "type": "Tabard",
+          "label": "Tabards",
+          "phase": 1
+        },
+        {
+          "key": "wrath classic::pvp::arena points",
+          "type": "PvP",
+          "label": "Arena Points",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=49086"
+    },
+    {
+      "itemId": 44008,
+      "name": "Unsullied Cuffs",
+      "slug": "unsullied-cuffs",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Wrist",
+      "slotId": "wrist",
+      "class": "armor",
+      "subclass": "cloth",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_bracer_17",
+      "sellPriceCopper": 45701,
+      "armor": 138,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 54,
+          "unit": "flat",
+          "raw": "+54 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 46,
+          "unit": "flat",
+          "raw": "+46 Intellect"
+        },
+        {
+          "stat": "spirit",
+          "value": 42,
+          "unit": "flat",
+          "raw": "+42 Spirit"
+        },
+        {
+          "stat": "haste_rating",
+          "value": 34,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 34."
+        },
+        {
+          "stat": "spell_power",
+          "value": 64,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 64."
+        }
+      ],
+      "sockets": [
+        "red"
+      ],
+      "socketBonus": [
+        {
+          "stat": "spirit",
+          "value": 4,
+          "unit": "flat",
+          "raw": "+4 Spirit"
+        }
+      ],
+      "durability": {
+        "current": 35,
+        "max": 35
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::the obsidian sanctum",
+          "type": "Raid",
+          "label": "The Obsidian Sanctum",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Sartharion",
+        "zone": 4493,
+        "dropChance": 0.5
+      },
+      "url": "https://www.wowhead.com/wotlk/item=44008"
+    },
+    {
+      "itemId": 47441,
+      "name": "Wristwraps of Cloudy Omen",
+      "slug": "wristwraps-of-cloudy-omen-47441",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Wrist",
+      "slotId": "wrist",
+      "class": "armor",
+      "subclass": "mail",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_bracer_29",
+      "sellPriceCopper": 73072,
+      "armor": 633,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 65,
+          "unit": "flat",
+          "raw": "+65 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 65,
+          "unit": "flat",
+          "raw": "+65 Intellect"
+        },
+        {
+          "stat": "mana_per_5_seconds",
+          "value": 28,
+          "unit": "flat",
+          "raw": "Restores +28 mana per 5 sec."
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 49,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 49."
+        },
+        {
+          "stat": "spell_power",
+          "value": 91,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 91."
+        }
+      ],
+      "sockets": [
+        "yellow"
+      ],
+      "socketBonus": [
+        {
+          "stat": "spell_power",
+          "value": 5,
+          "unit": "flat",
+          "raw": "+5 Spell Power"
+        }
+      ],
+      "durability": {
+        "current": 50,
+        "max": 50
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::trial of the crusader",
+          "type": "Raid",
+          "label": "Trial of the Crusader",
+          "phase": 3
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=47441"
+    },
+    {
+      "itemId": 40564,
+      "name": "Winter Spectacle Gloves",
+      "slug": "winter-spectacle-gloves",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Hands",
+      "slotId": "hands",
+      "class": "armor",
+      "subclass": "mail",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_gauntlets_15",
+      "sellPriceCopper": 66531,
+      "armor": 821,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 71,
+          "unit": "flat",
+          "raw": "+71 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 62,
+          "unit": "flat",
+          "raw": "+62 Intellect"
+        },
+        {
+          "stat": "mana_per_5_seconds",
+          "value": 31,
+          "unit": "flat",
+          "raw": "Restores +31 mana per 5 sec."
+        },
+        {
+          "stat": "haste_rating",
+          "value": 48,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 48."
+        },
+        {
+          "stat": "spell_power",
+          "value": 99,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 99."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": {
+        "current": 50,
+        "max": 50
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::the eye of eternity",
+          "type": "Raid",
+          "label": "The Eye of Eternity",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Malygos",
+        "zone": 4500,
+        "dropChance": 0.097
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40564"
+    },
+    {
+      "itemId": 48087,
+      "name": "Zabra's Handwraps of Triumph",
+      "slug": "zabras-handwraps-of-triumph-48087",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Hands",
+      "slotId": "hands",
+      "class": "armor",
+      "subclass": "cloth",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_gauntlets_55",
+      "sellPriceCopper": 0,
+      "armor": 217,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 86,
+          "unit": "flat",
+          "raw": "+86 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 86,
+          "unit": "flat",
+          "raw": "+86 Intellect"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 76,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 76."
+        },
+        {
+          "stat": "hit_rating",
+          "value": 68,
+          "unit": "flat",
+          "raw": "Equip: Improves hit rating by 68."
+        },
+        {
+          "stat": "spell_power",
+          "value": 124,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 124."
+        }
+      ],
+      "sockets": [
+        "yellow"
+      ],
+      "socketBonus": [
+        {
+          "stat": "spell_power",
+          "value": 5,
+          "unit": "flat",
+          "raw": "+5 Spell Power"
+        }
+      ],
+      "durability": {
+        "current": 35,
+        "max": 35
+      },
+      "classes": [
+        "Priest"
+      ],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "(2) Set : Increases the duration of your Vampiric Touch spell by 6 sec.",
+        "(4) Set : Increases the critical strike chance of your Mind Flay spell by 5%."
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [
+        "Triumphant Zabra's Regalia (0/5)",
+        "Zabra's Circlet of Triumph",
+        "Zabra's Mantle of Triumph",
+        "Zabra's Pants of Triumph",
+        "Zabra's Raiments of Triumph"
+      ],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::vendor::trial of the grand crusader tier (t9)",
+          "type": "Vendor",
+          "label": "Trial of the Grand Crusader tier (T9)",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=48087"
+    },
+    {
+      "itemId": 40566,
+      "name": "Unravelling Strands of Sanity",
+      "slug": "unravelling-strands-of-sanity",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Waist",
+      "slotId": "waist",
+      "class": "armor",
+      "subclass": "leather",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_belt_25",
+      "sellPriceCopper": 55850,
+      "armor": 333,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 97,
+          "unit": "flat",
+          "raw": "+97 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 43,
+          "unit": "flat",
+          "raw": "+43 Intellect"
+        },
+        {
+          "stat": "spirit",
+          "value": 62,
+          "unit": "flat",
+          "raw": "+62 Spirit"
+        },
+        {
+          "stat": "mana_per_5_seconds",
+          "value": 24,
+          "unit": "flat",
+          "raw": "Restores +24 mana per 5 sec."
+        },
+        {
+          "stat": "spell_power",
+          "value": 98,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 98."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": {
+        "current": 40,
+        "max": 40
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::the eye of eternity",
+          "type": "Raid",
+          "label": "The Eye of Eternity",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Malygos",
+        "zone": 4500,
+        "dropChance": 0.116
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40566"
+    },
+    {
+      "itemId": 47472,
+      "name": "Waistguard of Deathly Dominion",
+      "slug": "waistguard-of-deathly-dominion-47472",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Waist",
+      "slotId": "waist",
+      "class": "armor",
+      "subclass": "mail",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_belt_45a",
+      "sellPriceCopper": 78079,
+      "armor": 814,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "agility",
+          "value": 98,
+          "unit": "flat",
+          "raw": "+98 Agility"
+        },
+        {
+          "stat": "stamina",
+          "value": 90,
+          "unit": "flat",
+          "raw": "+90 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 60,
+          "unit": "flat",
+          "raw": "+60 Intellect"
+        },
+        {
+          "stat": "hit_rating",
+          "value": 60,
+          "unit": "flat",
+          "raw": "Equip: Improves hit rating by 60."
+        },
+        {
+          "stat": "attack_power",
+          "value": 135,
+          "unit": "flat",
+          "raw": "Equip: Increases attack power by 135."
+        },
+        {
+          "stat": "armor_penetration_rating",
+          "value": 68,
+          "unit": "flat",
+          "raw": "Equip: Increases your armor penetration by 68."
+        }
+      ],
+      "sockets": [
+        "yellow",
+        "red"
+      ],
+      "socketBonus": [
+        {
+          "stat": "agility",
+          "value": 6,
+          "unit": "flat",
+          "raw": "+6 Agility"
+        }
+      ],
+      "durability": {
+        "current": 50,
+        "max": 50
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::trial of the crusader",
+          "type": "Raid",
+          "label": "Trial of the Crusader",
+          "phase": 3
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=47472"
+    },
+    {
+      "itemId": 40589,
+      "name": "Legplates of Sovereignty",
+      "slug": "legplates-of-sovereignty",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Legs",
+      "slotId": "legs",
+      "class": "armor",
+      "subclass": "plate",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_pants_plate_21",
+      "sellPriceCopper": 146716,
+      "armor": 2054,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "strength",
+          "value": 82,
+          "unit": "flat",
+          "raw": "+82 Strength"
+        },
+        {
+          "stat": "stamina",
+          "value": 171,
+          "unit": "flat",
+          "raw": "+171 Stamina"
+        },
+        {
+          "stat": "defense_rating",
+          "value": 86,
+          "unit": "flat",
+          "raw": "Equip: Increases defense rating by 86."
+        },
+        {
+          "stat": "parry_rating",
+          "value": 57,
+          "unit": "flat",
+          "raw": "Equip: Increases your parry rating by 57."
+        },
+        {
+          "stat": "expertise_rating",
+          "value": 66,
+          "unit": "flat",
+          "raw": "Equip: Increases your expertise rating by 66."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": {
+        "current": 120,
+        "max": 120
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::the eye of eternity",
+          "type": "Raid",
+          "label": "The Eye of Eternity",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Malygos",
+        "zone": 4500,
+        "dropChance": 0.099
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40589"
+    },
+    {
+      "itemId": 48089,
+      "name": "Zabra's Pants of Triumph",
+      "slug": "zabras-pants-of-triumph-48089",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Legs",
+      "slotId": "legs",
+      "class": "armor",
+      "subclass": "cloth",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_pants_cloth_06",
+      "sellPriceCopper": 0,
+      "armor": 303,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 116,
+          "unit": "flat",
+          "raw": "+116 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 116,
+          "unit": "flat",
+          "raw": "+116 Intellect"
+        },
+        {
+          "stat": "hit_rating",
+          "value": 102,
+          "unit": "flat",
+          "raw": "Equip: Improves hit rating by 102."
+        },
+        {
+          "stat": "haste_rating",
+          "value": 86,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 86."
+        },
+        {
+          "stat": "spell_power",
+          "value": 160,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 160."
+        }
+      ],
+      "sockets": [
+        "red",
+        "blue"
+      ],
+      "socketBonus": [
+        {
+          "stat": "spell_power",
+          "value": 7,
+          "unit": "flat",
+          "raw": "+7 Spell Power"
+        }
+      ],
+      "durability": {
+        "current": 75,
+        "max": 75
+      },
+      "classes": [
+        "Priest"
+      ],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "(2) Set : Increases the duration of your Vampiric Touch spell by 6 sec.",
+        "(4) Set : Increases the critical strike chance of your Mind Flay spell by 5%."
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [
+        "Triumphant Zabra's Regalia (0/5)",
+        "Zabra's Circlet of Triumph",
+        "Zabra's Handwraps of Triumph",
+        "Zabra's Mantle of Triumph",
+        "Zabra's Raiments of Triumph"
+      ],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::vendor::trial of the grand crusader tier (t9)",
+          "type": "Vendor",
+          "label": "Trial of the Grand Crusader tier (T9)",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=48089"
+    },
+    {
+      "itemId": 40591,
+      "name": "Melancholy Sabatons",
+      "slug": "melancholy-sabatons",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Feet",
+      "slotId": "feet",
+      "class": "armor",
+      "subclass": "plate",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_boots_plate_06",
+      "sellPriceCopper": 110670,
+      "armor": 1614,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "strength",
+          "value": 88,
+          "unit": "flat",
+          "raw": "+88 Strength"
+        },
+        {
+          "stat": "stamina",
+          "value": 81,
+          "unit": "flat",
+          "raw": "+81 Stamina"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 54,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 54."
+        },
+        {
+          "stat": "armor_penetration_rating",
+          "value": 84,
+          "unit": "flat",
+          "raw": "Equip: Increases armor penetration rating by 84."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": {
+        "current": 75,
+        "max": 75
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::the eye of eternity",
+          "type": "Raid",
+          "label": "The Eye of Eternity",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Malygos",
+        "zone": 4500,
+        "dropChance": 0.096
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40591"
+    },
+    {
+      "itemId": 47077,
+      "name": "Treads of the Icewalker",
+      "slug": "treads-of-the-icewalker-47077",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Feet",
+      "slotId": "feet",
+      "class": "armor",
+      "subclass": "leather",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_boots_leather_02",
+      "sellPriceCopper": 89626,
+      "armor": 448,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "agility",
+          "value": 98,
+          "unit": "flat",
+          "raw": "+98 Agility"
+        },
+        {
+          "stat": "stamina",
+          "value": 114,
+          "unit": "flat",
+          "raw": "+114 Stamina"
+        },
+        {
+          "stat": "hit_rating",
+          "value": 76,
+          "unit": "flat",
+          "raw": "Equip: Improves hit rating by 76."
+        },
+        {
+          "stat": "attack_power",
+          "value": 135,
+          "unit": "flat",
+          "raw": "Equip: Increases attack power by 135."
+        },
+        {
+          "stat": "armor_penetration_rating",
+          "value": 68,
+          "unit": "flat",
+          "raw": "Equip: Increases your armor penetration by 68."
+        }
+      ],
+      "sockets": [
+        "yellow",
+        "red"
+      ],
+      "socketBonus": [
+        {
+          "stat": "agility",
+          "value": 6,
+          "unit": "flat",
+          "raw": "+6 Agility"
+        }
+      ],
+      "durability": {
+        "current": 60,
+        "max": 60
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::trial of the crusader",
+          "type": "Raid",
+          "label": "Trial of the Crusader",
+          "phase": 3
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=47077"
+    },
+    {
+      "itemId": 40399,
+      "name": "Signet of Manifested Pain",
+      "slug": "signet-of-manifested-pain",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Finger",
+      "slotId": "finger",
+      "class": "armor",
+      "subclass": "miscellaneous",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_jewelry_ring_51naxxramas",
+      "sellPriceCopper": 80002,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 46,
+          "unit": "flat",
+          "raw": "+46 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 49,
+          "unit": "flat",
+          "raw": "+49 Intellect"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 46,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 46."
+        },
+        {
+          "stat": "haste_rating",
+          "value": 36,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 36."
+        },
+        {
+          "stat": "spell_power",
+          "value": 74,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 74."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": true
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::naxxramas",
+          "type": "Raid",
+          "label": "Naxxramas",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Kel'Thuzad",
+        "zone": 3456,
+        "dropChance": 0.175
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40399"
+    },
+    {
+      "itemId": 47157,
+      "name": "Signet of the Traitor King",
+      "slug": "signet-of-the-traitor-king-47157",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Finger",
+      "slotId": "finger",
+      "class": "armor",
+      "subclass": "miscellaneous",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_jewelry_ring_57",
+      "sellPriceCopper": 75623,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "strength",
+          "value": 85,
+          "unit": "flat",
+          "raw": "+85 Strength"
+        },
+        {
+          "stat": "stamina",
+          "value": 116,
+          "unit": "flat",
+          "raw": "+116 Stamina"
+        },
+        {
+          "stat": "defense_rating",
+          "value": 45,
+          "unit": "flat",
+          "raw": "Equip: Increases defense rating by 45."
+        },
+        {
+          "stat": "dodge_rating",
+          "value": 37,
+          "unit": "flat",
+          "raw": "Equip: Increases your dodge rating by 37."
+        },
+        {
+          "stat": "parry_rating",
+          "value": 45,
+          "unit": "flat",
+          "raw": "Equip: Increases your parry rating by 45."
+        }
+      ],
+      "sockets": [
+        "red"
+      ],
+      "socketBonus": [
+        {
+          "stat": "stamina",
+          "value": 6,
+          "unit": "flat",
+          "raw": "+6 Stamina"
+        }
+      ],
+      "durability": null,
+      "classes": [],
+      "requirements": [
+        "Requires any Alliance race"
+      ],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": true
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::trial of the crusader",
+          "type": "Raid",
+          "label": "Trial of the Crusader",
+          "phase": 3
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=47157"
+    },
+    {
+      "itemId": 40531,
+      "name": "Mark of Norgannon",
+      "slug": "mark-of-norgannon",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Trinket",
+      "slotId": "trinket",
+      "class": "armor",
+      "subclass": "miscellaneous",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "ability_hunter_readiness",
+      "sellPriceCopper": 120536,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "expertise_rating",
+          "value": 69,
+          "unit": "flat",
+          "raw": "Equip: Increases your expertise rating by 69."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": true,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "Use: Increases your haste rating by 491 for 20 sec. (2 Min Cooldown)"
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::the eye of eternity",
+          "type": "Raid",
+          "label": "The Eye of Eternity",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Malygos",
+        "zone": 4500,
+        "dropChance": 0.091
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40531"
+    },
+    {
+      "itemId": 47432,
+      "name": "Solace of the Fallen",
+      "slug": "solace-of-the-fallen-47432",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Trinket",
+      "slotId": "trinket",
+      "class": "armor",
+      "subclass": "miscellaneous",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "achievement_dungeon_ulduar77_25man",
+      "sellPriceCopper": 113940,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "spell_power",
+          "value": 168,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 168."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": true,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "Equip: Each time you cast a spell, you gain 18 mana per 5 sec. for 10 sec. Stacks up to 8 times."
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::trial of the crusader",
+          "type": "Raid",
+          "label": "Trial of the Crusader",
+          "phase": 3
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=47432"
+    },
+    {
+      "itemId": 40395,
+      "name": "Torch of Holy Fire",
+      "slug": "torch-of-holy-fire",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Main Hand",
+      "slotId": "main-hand",
+      "class": "weapon",
+      "subclass": "mace",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_mace_82",
+      "sellPriceCopper": 225096,
+      "armor": null,
+      "block": null,
+      "weapon": {
+        "minDamage": 86,
+        "maxDamage": 271,
+        "speed": 1.8,
+        "dps": 99.17
+      },
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 36,
+          "unit": "flat",
+          "raw": "+36 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 49,
+          "unit": "flat",
+          "raw": "+49 Intellect"
+        },
+        {
+          "stat": "haste_rating",
+          "value": 48,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 48."
+        },
+        {
+          "stat": "spell_power",
+          "value": 520,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 520."
+        },
+        {
+          "stat": "mana_per_5_seconds",
+          "value": 19,
+          "unit": "flat",
+          "raw": "Equip: Restores 19 mana per 5 sec."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": {
+        "current": 105,
+        "max": 105
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "Increases attack power by 617 in Cat, Bear, Dire Bear, and Moonkin forms only."
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::naxxramas",
+          "type": "Raid",
+          "label": "Naxxramas",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Kel'Thuzad",
+        "zone": 3456,
+        "dropChance": 0.181
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40395"
+    },
+    {
+      "itemId": 47483,
+      "name": "Suffering's End",
+      "slug": "sufferings-end-47483",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Main Hand",
+      "slotId": "main-hand",
+      "class": "weapon",
+      "subclass": "mace",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_mace_103",
+      "sellPriceCopper": 251970,
+      "armor": null,
+      "block": null,
+      "weapon": {
+        "minDamage": 108,
+        "maxDamage": 342,
+        "speed": 1.8,
+        "dps": 125
+      },
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 66,
+          "unit": "flat",
+          "raw": "+66 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 66,
+          "unit": "flat",
+          "raw": "+66 Intellect"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 44,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 44."
+        },
+        {
+          "stat": "haste_rating",
+          "value": 66,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 66."
+        },
+        {
+          "stat": "spell_power",
+          "value": 701,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 701."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": {
+        "current": 105,
+        "max": 105
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "Increases attack power by 984 in Cat, Bear, Dire Bear, and Moonkin forms only."
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::trial of the crusader",
+          "type": "Raid",
+          "label": "Trial of the Crusader",
+          "phase": 3
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=47483"
+    },
+    {
+      "itemId": 40386,
+      "name": "Sinister Revenge",
+      "slug": "sinister-revenge",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "One-Hand",
+      "slotId": "one-hand",
+      "class": "weapon",
+      "subclass": "dagger",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_weapon_shortblade_92",
+      "sellPriceCopper": 211973,
+      "armor": null,
+      "block": null,
+      "weapon": {
+        "minDamage": 246,
+        "maxDamage": 370,
+        "speed": 1.8,
+        "dps": 171.11
+      },
+      "stats": [
+        {
+          "stat": "agility",
+          "value": 36,
+          "unit": "flat",
+          "raw": "+36 Agility"
+        },
+        {
+          "stat": "stamina",
+          "value": 42,
+          "unit": "flat",
+          "raw": "+42 Stamina"
+        },
+        {
+          "stat": "hit_rating",
+          "value": 37,
+          "unit": "flat",
+          "raw": "Equip: Improves hit rating by 37."
+        },
+        {
+          "stat": "haste_rating",
+          "value": 24,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 24."
+        },
+        {
+          "stat": "attack_power",
+          "value": 98,
+          "unit": "flat",
+          "raw": "Equip: Increases attack power by 98."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": {
+        "current": 75,
+        "max": 75
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "Increases attack power by 1628 in Cat, Bear, Dire Bear, and Moonkin forms only."
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::naxxramas",
+          "type": "Raid",
+          "label": "Naxxramas",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Kel'Thuzad",
+        "zone": 3456,
+        "dropChance": 0.1695
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40386"
+    },
+    {
+      "itemId": 47113,
+      "name": "Twin Spike",
+      "slug": "twin-spike-47113",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "One-Hand",
+      "slotId": "one-hand",
+      "class": "weapon",
+      "subclass": "dagger",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_weapon_shortblade_95",
+      "sellPriceCopper": 260290,
+      "armor": null,
+      "block": null,
+      "weapon": {
+        "minDamage": 312,
+        "maxDamage": 468,
+        "speed": 1.8,
+        "dps": 216.67
+      },
+      "stats": [
+        {
+          "stat": "agility",
+          "value": 58,
+          "unit": "flat",
+          "raw": "+58 Agility"
+        },
+        {
+          "stat": "stamina",
+          "value": 66,
+          "unit": "flat",
+          "raw": "+66 Stamina"
+        },
+        {
+          "stat": "hit_rating",
+          "value": 44,
+          "unit": "flat",
+          "raw": "Equip: Improves hit rating by 44."
+        },
+        {
+          "stat": "haste_rating",
+          "value": 44,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 44."
+        },
+        {
+          "stat": "attack_power",
+          "value": 84,
+          "unit": "flat",
+          "raw": "Equip: Increases attack power by 84."
+        }
+      ],
+      "sockets": [
+        "yellow"
+      ],
+      "socketBonus": [
+        {
+          "stat": "agility",
+          "value": 4,
+          "unit": "flat",
+          "raw": "+4 Agility"
+        }
+      ],
+      "durability": {
+        "current": 75,
+        "max": 75
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "Increases attack power by 2266 in Cat, Bear, Dire Bear, and Moonkin forms only."
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::trial of the crusader",
+          "type": "Raid",
+          "label": "Trial of the Crusader",
+          "phase": 3
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=47113"
+    },
+    {
+      "itemId": 40388,
+      "name": "Journey's End",
+      "slug": "journeys-end",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Two-Hand",
+      "slotId": "two-hand",
+      "class": "weapon",
+      "subclass": "staff",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_staff_89",
+      "sellPriceCopper": 267003,
+      "armor": null,
+      "block": null,
+      "weapon": {
+        "minDamage": 428,
+        "maxDamage": 642,
+        "speed": 2.4,
+        "dps": 222.92
+      },
+      "stats": [
+        {
+          "stat": "agility",
+          "value": 87,
+          "unit": "flat",
+          "raw": "+87 Agility"
+        },
+        {
+          "stat": "stamina",
+          "value": 114,
+          "unit": "flat",
+          "raw": "+114 Stamina"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 57,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 57."
+        },
+        {
+          "stat": "haste_rating",
+          "value": 75,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 75."
+        },
+        {
+          "stat": "attack_power",
+          "value": 228,
+          "unit": "flat",
+          "raw": "Equip: Increases attack power by 228."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": {
+        "current": 120,
+        "max": 120
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "Increases attack power by 2353 in Cat, Bear, Dire Bear, and Moonkin forms only."
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::naxxramas",
+          "type": "Raid",
+          "label": "Naxxramas",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Kel'Thuzad",
+        "zone": 3456,
+        "dropChance": 0.1795
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40388"
+    },
+    {
+      "itemId": 47463,
+      "name": "Twin's Pact",
+      "slug": "twins-pact-47463",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Two-Hand",
+      "slotId": "two-hand",
+      "class": "weapon",
+      "subclass": "staff",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_staff_97",
+      "sellPriceCopper": 314994,
+      "armor": null,
+      "block": null,
+      "weapon": {
+        "minDamage": 540,
+        "maxDamage": 811,
+        "speed": 2.4,
+        "dps": 281.46
+      },
+      "stats": [
+        {
+          "stat": "agility",
+          "value": 137,
+          "unit": "flat",
+          "raw": "+137 Agility"
+        },
+        {
+          "stat": "stamina",
+          "value": 141,
+          "unit": "flat",
+          "raw": "+141 Stamina"
+        },
+        {
+          "stat": "haste_rating",
+          "value": 102,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 102."
+        },
+        {
+          "stat": "attack_power",
+          "value": 204,
+          "unit": "flat",
+          "raw": "Equip: Increases attack power by 204."
+        },
+        {
+          "stat": "armor_penetration_rating",
+          "value": 94,
+          "unit": "flat",
+          "raw": "Equip: Increases your armor penetration by 94."
+        }
+      ],
+      "sockets": [
+        "blue",
+        "red"
+      ],
+      "socketBonus": [
+        {
+          "stat": "agility",
+          "value": 6,
+          "unit": "flat",
+          "raw": "+6 Agility"
+        }
+      ],
+      "durability": {
+        "current": 120,
+        "max": 120
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "Increases attack power by 3173 in Cat, Bear, Dire Bear, and Moonkin forms only."
+      ],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::trial of the crusader",
+          "type": "Raid",
+          "label": "Trial of the Crusader",
+          "phase": 3
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=47463"
+    },
+    {
+      "itemId": 40400,
+      "name": "Wall of Terror",
+      "slug": "wall-of-terror",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Off Hand",
+      "slotId": "off-hand",
+      "class": "armor",
+      "subclass": "shield",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_shield_32",
+      "sellPriceCopper": 146654,
+      "armor": 7890,
+      "block": 221,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "strength",
+          "value": 63,
+          "unit": "flat",
+          "raw": "+63 Strength"
+        },
+        {
+          "stat": "stamina",
+          "value": 94,
+          "unit": "flat",
+          "raw": "+94 Stamina"
+        },
+        {
+          "stat": "shield_block_rating",
+          "value": 31,
+          "unit": "flat",
+          "raw": "Equip: Increases your shield block rating by 31."
+        },
+        {
+          "stat": "defense_rating",
+          "value": 42,
+          "unit": "flat",
+          "raw": "Equip: Increases defense rating by 42."
+        },
+        {
+          "stat": "dodge_rating",
+          "value": 24,
+          "unit": "flat",
+          "raw": "Equip: Increases your dodge rating by 24."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": {
+        "current": 120,
+        "max": 120
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::naxxramas",
+          "type": "Raid",
+          "label": "Naxxramas",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Kel'Thuzad",
+        "zone": 3456,
+        "dropChance": 0.1759
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40400"
+    },
+    {
+      "itemId": 48438,
+      "name": "Relentless Gladiator's Swiftblade",
+      "slug": "relentless-gladiators-swiftblade",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Off Hand",
+      "slotId": "off-hand",
+      "class": "weapon",
+      "subclass": "sword",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": false,
+      "icon": "inv_sword_146",
+      "sellPriceCopper": 0,
+      "armor": null,
+      "block": null,
+      "weapon": {
+        "minDamage": 227,
+        "maxDamage": 423,
+        "speed": 1.5,
+        "dps": 216.67
+      },
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 99,
+          "unit": "flat",
+          "raw": "+99 Stamina"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 36,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 36."
+        },
+        {
+          "stat": "resilience_rating",
+          "value": 44,
+          "unit": "flat",
+          "raw": "Equip: Improves your resilience rating by 44."
+        },
+        {
+          "stat": "attack_power",
+          "value": 115,
+          "unit": "flat",
+          "raw": "Equip: Increases attack power by 115."
+        }
+      ],
+      "sockets": [
+        "blue"
+      ],
+      "socketBonus": [
+        {
+          "stat": "attack_power",
+          "value": 8,
+          "unit": "flat",
+          "raw": "+8 Attack Power"
+        }
+      ],
+      "durability": {
+        "current": 105,
+        "max": 105
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::pvp::arena points",
+          "type": "PvP",
+          "label": "Arena Points",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=48438"
+    },
+    {
+      "itemId": 40350,
+      "name": "Urn of Lost Memories",
+      "slug": "urn-of-lost-memories",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Held In Off-hand",
+      "slotId": "held-in-off-hand",
+      "class": "armor",
+      "subclass": "miscellaneous",
+      "quality": "epic",
+      "itemLevel": 213,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_offhand_naxxramas_04",
+      "sellPriceCopper": 75623,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 42,
+          "unit": "flat",
+          "raw": "+42 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 32,
+          "unit": "flat",
+          "raw": "+32 Intellect"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 41,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 41."
+        },
+        {
+          "stat": "spell_power",
+          "value": 66,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 66."
+        },
+        {
+          "stat": "mana_per_5_seconds",
+          "value": 21,
+          "unit": "flat",
+          "raw": "Equip: Restores 21 mana per 5 sec."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::naxxramas",
+          "type": "Raid",
+          "label": "Naxxramas",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Zone Drop",
+        "zone": 3456,
+        "dropChance": 0.0919
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40350"
+    },
+    {
+      "itemId": 47437,
+      "name": "Talisman of Heedless Sins",
+      "slug": "talisman-of-heedless-sins-47437",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Held In Off-hand",
+      "slotId": "held-in-off-hand",
+      "class": "armor",
+      "subclass": "miscellaneous",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_offhand_stratholme_a_02",
+      "sellPriceCopper": 75623,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 65,
+          "unit": "flat",
+          "raw": "+65 Stamina"
+        },
+        {
+          "stat": "intellect",
+          "value": 65,
+          "unit": "flat",
+          "raw": "+65 Intellect"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 57,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 57."
+        },
+        {
+          "stat": "hit_rating",
+          "value": 57,
+          "unit": "flat",
+          "raw": "Equip: Improves hit rating by 57."
+        },
+        {
+          "stat": "spell_power",
+          "value": 100,
+          "unit": "flat",
+          "raw": "Equip: Increases spell power by 100."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::trial of the crusader",
+          "type": "Raid",
+          "label": "Trial of the Crusader",
+          "phase": 3
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=47437"
+    },
+    {
+      "itemId": 40385,
+      "name": "Envoy of Mortality",
+      "slug": "envoy-of-mortality",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Ranged",
+      "slotId": "ranged",
+      "class": "weapon",
+      "subclass": "gun",
+      "quality": "epic",
+      "itemLevel": 226,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_weapon_rifle_24",
+      "sellPriceCopper": 158385,
+      "armor": 21,
+      "block": null,
+      "weapon": {
+        "minDamage": 376,
+        "maxDamage": 646,
+        "speed": 2.9,
+        "dps": 176.21
+      },
+      "stats": [
+        {
+          "stat": "agility",
+          "value": 36,
+          "unit": "flat",
+          "raw": "+36 Agility"
+        },
+        {
+          "stat": "stamina",
+          "value": 30,
+          "unit": "flat",
+          "raw": "+30 Stamina"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 26,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 26."
+        },
+        {
+          "stat": "attack_power",
+          "value": 72,
+          "unit": "flat",
+          "raw": "Equip: Increases attack power by 72."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": {
+        "current": 90,
+        "max": 90
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::naxxramas",
+          "type": "Raid",
+          "label": "Naxxramas",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Kel'Thuzad",
+        "zone": 3456,
+        "dropChance": 0.1716
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40385"
+    },
+    {
+      "itemId": 46995,
+      "name": "Talonstrike",
+      "slug": "talonstrike-46995",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Ranged",
+      "slotId": "ranged",
+      "class": "weapon",
+      "subclass": "crossbow",
+      "quality": "epic",
+      "itemLevel": 258,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": true,
+      "icon": "inv_weapon_crossbow_34",
+      "sellPriceCopper": 186804,
+      "armor": 45,
+      "block": null,
+      "weapon": {
+        "minDamage": 564,
+        "maxDamage": 784,
+        "speed": 2.8,
+        "dps": 240.71
+      },
+      "stats": [
+        {
+          "stat": "agility",
+          "value": 40,
+          "unit": "flat",
+          "raw": "+40 Agility"
+        },
+        {
+          "stat": "stamina",
+          "value": 48,
+          "unit": "flat",
+          "raw": "+48 Stamina"
+        },
+        {
+          "stat": "haste_rating",
+          "value": 32,
+          "unit": "flat",
+          "raw": "Equip: Improves haste rating by 32."
+        },
+        {
+          "stat": "attack_power",
+          "value": 49,
+          "unit": "flat",
+          "raw": "Equip: Increases attack power by 49."
+        },
+        {
+          "stat": "armor_penetration_rating",
+          "value": 32,
+          "unit": "flat",
+          "raw": "Equip: Increases your armor penetration by 32."
+        }
+      ],
+      "sockets": [
+        "blue"
+      ],
+      "socketBonus": [
+        {
+          "stat": "agility",
+          "value": 4,
+          "unit": "flat",
+          "raw": "+4 Agility"
+        }
+      ],
+      "durability": {
+        "current": 90,
+        "max": 90
+      },
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::trial of the crusader",
+          "type": "Raid",
+          "label": "Trial of the Crusader",
+          "phase": 3
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=46995"
+    },
+    {
+      "itemId": 39728,
+      "name": "Totem of Misery",
+      "slug": "totem-of-misery",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Relic",
+      "slotId": "relic",
+      "class": "armor",
+      "subclass": "totem",
+      "quality": "epic",
+      "itemLevel": 213,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "spell_nature_slowingtotem",
+      "sellPriceCopper": 0,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "Equip: Reduces the mana cost of Healing Wave by 79."
+      ],
+      "notes": [
+        "\"Counts as an Air, Earth, Fire, and Water totem.\""
+      ],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::naxxramas",
+          "type": "Raid",
+          "label": "Naxxramas",
+          "phase": 1
+        },
+        {
+          "key": "wrath classic::vendor::emblem of valor",
+          "type": "Vendor",
+          "label": "Emblem of Valor",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Vendor",
+        "name": "Ninsianna",
+        "faction": "Both",
+        "cost": 0
+      },
+      "url": "https://www.wowhead.com/wotlk/item=39728"
+    },
+    {
+      "itemId": 42599,
+      "name": "Relentless Gladiator's Totem of the Third Wind",
+      "slug": "relentless-gladiators-totem-of-the-third-wind",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Relic",
+      "slotId": "relic",
+      "class": "armor",
+      "subclass": "totem",
+      "quality": "epic",
+      "itemLevel": 251,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": false,
+      "icon": "spell_frost_summonwaterelemental",
+      "sellPriceCopper": 0,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [
+        "Equip: Increases spell power of Lesser Healing Wave by 404."
+      ],
+      "notes": [
+        "\"Counts as an Air, Earth, Fire, and Water totem.\""
+      ],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::pvp::arena points",
+          "type": "PvP",
+          "label": "Arena Points",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=42599"
+    },
+    {
+      "itemId": 40190,
+      "name": "Spinning Fate",
+      "slug": "spinning-fate",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Thrown",
+      "slotId": "thrown",
+      "class": "weapon",
+      "subclass": "thrown",
+      "quality": "epic",
+      "itemLevel": 213,
+      "requiredLevel": 80,
+      "phase": 1,
+      "heroic": false,
+      "icon": "inv_throwingknife_08",
+      "sellPriceCopper": 80002,
+      "armor": null,
+      "block": null,
+      "weapon": {
+        "minDamage": 293,
+        "maxDamage": 440,
+        "speed": 1.8,
+        "dps": 203.61
+      },
+      "stats": [
+        {
+          "stat": "agility",
+          "value": 16,
+          "unit": "flat",
+          "raw": "+16 Agility"
+        },
+        {
+          "stat": "stamina",
+          "value": 24,
+          "unit": "flat",
+          "raw": "+24 Stamina"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 16,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 16."
+        },
+        {
+          "stat": "hit_rating",
+          "value": 32,
+          "unit": "flat",
+          "raw": "Equip: Improves hit rating by 32."
+        },
+        {
+          "stat": "attack_power",
+          "value": 62,
+          "unit": "flat",
+          "raw": "Equip: Increases attack power by 62."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::naxxramas",
+          "type": "Raid",
+          "label": "Naxxramas",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": {
+        "category": "Boss Drop",
+        "name": "Noth the Plaguebringer",
+        "zone": 3456,
+        "dropChance": 0.1839
+      },
+      "url": "https://www.wowhead.com/wotlk/item=40190"
+    },
+    {
+      "itemId": 42483,
+      "name": "Relentless Gladiator's War Edge",
+      "slug": "relentless-gladiators-war-edge",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Thrown",
+      "slotId": "thrown",
+      "class": "weapon",
+      "subclass": "thrown",
+      "quality": "epic",
+      "itemLevel": 245,
+      "requiredLevel": 80,
+      "phase": 3,
+      "heroic": false,
+      "icon": "inv_throwingaxepvp320_07",
+      "sellPriceCopper": 0,
+      "armor": null,
+      "block": null,
+      "weapon": {
+        "minDamage": 388,
+        "maxDamage": 583,
+        "speed": 1.9,
+        "dps": 255.53
+      },
+      "stats": [
+        {
+          "stat": "stamina",
+          "value": 64,
+          "unit": "flat",
+          "raw": "+64 Stamina"
+        },
+        {
+          "stat": "critical_strike_rating",
+          "value": 28,
+          "unit": "flat",
+          "raw": "Equip: Improves critical strike rating by 28."
+        },
+        {
+          "stat": "resilience_rating",
+          "value": 28,
+          "unit": "flat",
+          "raw": "Equip: Improves your resilience rating by 28."
+        },
+        {
+          "stat": "attack_power",
+          "value": 85,
+          "unit": "flat",
+          "raw": "Equip: Increases attack power by 85."
+        }
+      ],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": null,
+      "constraints": {
+        "bound": true,
+        "unique": false,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::pvp::arena points",
+          "type": "PvP",
+          "label": "Arena Points",
+          "phase": 1
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=42483"
+    },
+    {
+      "itemId": 49295,
+      "name": "Enlarged Onyxia Hide Backpack",
+      "slug": "enlarged-onyxia-hide-backpack",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Bag",
+      "slotId": "bag",
+      "class": "container",
+      "subclass": "bag",
+      "quality": "epic",
+      "itemLevel": 55,
+      "requiredLevel": 0,
+      "phase": 3,
+      "heroic": false,
+      "icon": "inv_misc_bag_22",
+      "sellPriceCopper": 8750,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": 22,
+      "constraints": {
+        "bound": true,
+        "unique": true,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::raid::onyxia's lair",
+          "type": "Raid",
+          "label": "Onyxia's Lair",
+          "phase": 4
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=49295"
+    },
+    {
+      "itemId": 50317,
+      "name": "Papa's New Bag",
+      "slug": "papas-new-bag",
+      "gameVersion": "wotlk-classic",
+      "type": "equipment",
+      "slot": "Bag",
+      "slotId": "bag",
+      "class": "container",
+      "subclass": "bag",
+      "quality": "epic",
+      "itemLevel": 80,
+      "requiredLevel": 0,
+      "phase": 4,
+      "heroic": false,
+      "icon": "inv_misc_bag_26_spellfire",
+      "sellPriceCopper": 8750,
+      "armor": null,
+      "block": null,
+      "weapon": {},
+      "stats": [],
+      "sockets": [],
+      "socketBonus": [],
+      "durability": null,
+      "classes": [],
+      "requirements": [],
+      "containerSlots": 20,
+      "constraints": {
+        "bound": true,
+        "unique": true,
+        "uniqueEquipped": false
+      },
+      "effects": [],
+      "notes": [],
+      "unparsedTooltipLines": [],
+      "crafting": [],
+      "acquisition": [
+        {
+          "key": "wrath classic::dungeon::the forge of souls",
+          "type": "Dungeon",
+          "label": "The Forge of Souls",
+          "phase": 4
+        }
+      ],
+      "sourceDetail": null,
+      "url": "https://www.wowhead.com/wotlk/item=50317"
+    }
+  ]
+}
