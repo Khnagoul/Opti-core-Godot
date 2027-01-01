@@ -5,6 +5,7 @@ const Types = preload("res://scripts/domain/shared/types.gd")
 const Storage = preload("res://scripts/domain/storage/storage.gd")
 const Instances = preload("res://scripts/domain/shared/instances.gd")
 const Weapons = preload("res://scripts/domain/weapons/weapons.gd")
+const InventoryTest = preload("res://tests/domain/storage/inventory.test.gd")
 
 static func _item(instance_id: String, category: String, storage_size: int = 1, definition_id: String = "") -> Dictionary:
 	var id: String = definition_id if not definition_id.is_empty() else instance_id
@@ -133,3 +134,4 @@ static func run(t) -> void:
 	enchantment_destination_definition["id"] = "bibliotheque-parchemins-2"
 	var enchantment_move: Dictionary = Storage.move_to_storage(enchantment_move_source, Storage.create_storage(enchantment_destination_definition), "enchantment-move")
 	t.check(enchantment_move.is_empty() and Storage.get_stored_quantity(enchantment_move_source) == 1, "Déplacement d’enchantement interdit hors destruction")
+	InventoryTest.run(t)
