@@ -12,10 +12,21 @@ func _check(condition: bool, message: String) -> void:
 		_failures += 1
 		printerr("FAIL — " + message)
 
+func _find_tabs(node: Node) -> TabContainer:
+	if node is TabContainer:
+		return node
+	for child in node.get_children():
+		var found: TabContainer = _find_tabs(child)
+		if found != null:
+			return found
+	return null
+
 func _run() -> void:
 	var scene: Control = load("res://scenes/main.tscn").instantiate()
 	root.add_child(scene)
 	await process_frame
+	var tabs: TabContainer = _find_tabs(scene)
+	_check(tabs != null and tabs.get_tab_count() == 2 and tabs.get_tab_title(0) == "Combat rapide" and tabs.get_tab_title(1) == "Journal de run", "Les onglets Combat rapide et Journal de run sont présents")
 	_check(scene._weapon_option.item_count == 20 and scene._gem_option.item_count == 21, "L’interface expose les 20 armes et 20 gemmes")
 	_check(scene._stats_label.text.contains("PV max 60"), "L’interface affiche les 60 PV du build initial")
 	_check(scene._stats_label.text.contains("DPS moyen 5.145"), "L’interface affiche le DPS de référence")

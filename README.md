@@ -4,58 +4,42 @@ Prototype PC de roguelite où chaque run est un problème d’optimisation : éq
 
 ## Socle technique
 
-- Godot 4.3
-- GDScript
-- Cible initiale : PC
-- Rendu Compatibility, sans cell shading à ce stade
+- Godot 4.3 et GDScript
+- Cible PC
+- Rendu Compatibility
 
-## Parité avec le prototype TypeScript
+## Contenu porté
 
-Tous les éléments existants de [Opti-core](https://github.com/Khnagoul/Opti-core) ont un équivalent Godot :
+Le projet contient le socle de [Opti-core](https://github.com/Khnagoul/Opti-core) et le port de sa PR #26 :
 
-- types, stats, registre et équipement partagés ;
-- domaines des armes et des armures ;
-- formules, moteur de rounds, rencontres et scénario de référence ;
-- étages, calibration des boss, builds de progression et `runFloor` ;
-- sertissage, enchantements, stocks et contenants spécialisés ;
-- labels français et version du noyau ;
-- **80 contenus** : 20 armes, 20 armures, 20 gemmes et 20 enchantements ;
-- 15 suites de tests correspondant aux 15 fichiers de tests TypeScript.
+- types, stats, registre, équipement, armes et armures ;
+- combat, rencontres, étages, boss et `runFloor` ;
+- sertissage, enchantements, stocks et contenants ;
+- **80 contenus originaux** : 20 armes, 20 armures, 20 gemmes et 20 enchantements ;
+- **PR #26** : rejeu des événements, carnet de run, bilans, citations, lore, EXP et navigation entre étages.
 
-Le document **[Migration TypeScript → Godot](docs/migration-typescript-godot.md)** détaille le mapping des fichiers et toutes les différences d’implémentation.
+L’inventaire de ce port est dans **[docs/references/pr-26-recovery.md](docs/references/pr-26-recovery.md)**. Les différences d’implémentation sont dans **[docs/migration-typescript-godot.md](docs/migration-typescript-godot.md)**.
 
-## Architecture
+## Interfaces jouables
 
-```text
-scenes/          Scènes Godot
-data/            Contenus JSON et chargeur de registre
-resources/       Ressources partagées
-assets/          Assets visuels et audio
-scripts/
-├── armor/       Labels et réexport des emplacements d’armure
-├── domain/
-│   ├── shared/      Types, stats, registre et équipement
-│   ├── weapons/     Filtres, stats et dégâts des armes
-│   ├── armors/      Slots et valeurs des armures
-│   ├── combat/      Formules, moteur et scénario
-│   ├── progression/ Étages, builds et orchestration des runs
-│   ├── equipment/   Gemmes et enchantements
-│   └── storage/     Inventaire et contenants
-├── game/        Orchestration future des runs
-├── ui/          Contrôleurs d’interface
-└── version.gd   Nom du noyau
-tests/           15 suites GDScript et tests de fumée UI
-```
+### Onglet « Combat rapide »
 
-Les règles métier restent séparées de l’affichage. Les identifiants techniques sont stables et en anglais ; les noms affichés et descriptions restent en français.
+- sélection des **20 armes et 20 gemmes**, ou aucune gemme ;
+- stats et DPS recalculés à chaque modification ;
+- rencontre automatique de trois adversaires avec journal et résultat ;
+- premier socket utilisé et gemme désactivée si l’arme n’en possède aucun.
 
-## Interface jouable
+### Onglet « Journal de run »
 
-L’écran principal expose les **20 armes** et **20 gemmes**, avec possibilité de retirer la gemme. Les statistiques et le DPS moyen sont recalculés à chaque modification. Le bouton **Lancer la rencontre** enchaîne trois adversaires et affiche le journal des attaques, critiques, PV et du résultat.
+- préparation d’étages successifs avec `runFloor` ;
+- soins optionnels : les trois premiers étages sont franchissables avec `0` soin ;
+- rejeu image par image avec **Pause**, **Reprendre** et **Rejouer** ;
+- barres de PV et journal chronologique des actions ;
+- bouton **Clore dans le carnet** après le rejeu ;
+- pages de carnet avec bilan d’optimisation, EXP, niveau, citation et lore ;
+- navigation précédent/suivant, **Étage suivant** après une victoire et **Nouvelle run**.
 
-L’interface utilise le **premier socket** de l’arme et désactive la gemme si l’arme n’en possède aucun. Les armures, enchantements, contenants et étages sont portés dans les données, les domaines et les tests, mais n’ont pas encore leur interface complète.
-
-Le scénario `lame-rouillee` + `force-endurance` conserve les valeurs TypeScript : **8 Force, 6 Endurance, 60 PV et 5,145 DPS**. Sans critique, les combats durent **3, 4 et 5 rounds**, avec **31 PV** restants.
+Le carnet est persistant **pendant la run en mémoire**, comme dans la PR #26. Il n’est pas encore sauvegardé sur disque.
 
 ## Lancer le prototype
 
@@ -70,9 +54,15 @@ godot --path .
 ```bash
 godot --headless --path . --script res://tests/run_tests.gd
 godot --headless --path . --script res://tests/ui_smoke.gd
+godot --headless --path . --script res://tests/ui/run-journal.smoke.gd
 godot --headless --path . --quit-after 3
 ```
 
-Résultats de la branche : **307 vérifications dans 15 suites métier**, **9 vérifications d’interface**, et démarrage de la scène principale sans erreur de script.
+Résultats de la branche :
 
-Le cell shading, les récompenses, la sauvegarde, la méta-progression et la logique des talents/sorts actifs restent à construire. Les effets spéciaux sont portés comme définitions, mais ne sont pas encore appliqués au combat, comme dans le TypeScript.
+- **347 vérifications dans 19 suites métier** ;
+- **10 contrôles** de l’interface avec ses deux onglets ;
+- **18 contrôles** du parcours complet du journal de run sans soin obligatoire ;
+- scène principale démarrée sans erreur de script.
+
+Restent notamment à construire : interfaces complètes d’équipement/inventaire, récompenses et loot, logique des talents/sorts, API interactive pas à pas, application des effets spéciaux et persistance disque du carnet.
