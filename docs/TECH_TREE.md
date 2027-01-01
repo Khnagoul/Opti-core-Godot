@@ -42,6 +42,21 @@ Les quatre contenants sont définis dans `data/storages.json`, avec une capacit�
 
 Les opérations dupliquent les états au lieu de modifier leurs entrées. Un échec de validation ou de capacité ne perd donc aucun objet.
 
+## Base de données des identifiants
+
+Le projet prévoit une base de données centralisée regroupant tous les identifiants normalisés utilisés par le moteur et les contenus. Chaque table possède une clé primaire stable en anglais, un nom affiché en français et une description.
+
+| Table | Identifiants | Description |
+|---|---|---|
+| `armor_types` | Identifiants du type d’armure (ex. `light`, `medium`, `heavy`) | Détermine les restrictions de classe, les pénalités de vitesse et les bonus de défense par type |
+| `weapon_types` | Identifiants du type d’arme (ex. `sword`, `axe`, `bow`, `staff`, `dagger`) | Détermine les dégâts de base, la vitesse d’attaque et les compétences requises |
+| `damage_types` | `melee`, `ranged`, `magic` (déjà définis dans `types.gd` sous `DAMAGE_TYPES`) | Détermine les résistances et pénétrations applicables lors du calcul des dégâts |
+| `sizes` | Identifiants de taille (`storage_size`) normalisant l’occupation d’espace dans les contenants | Détermine la capacité consommée par arme, armure, gemme ou enchantement |
+| `damage` | Identifiants de dégâts (`base_damage`, `damage_bonus`, `melee_damage`, `ranged_damage`) | Détermine la puissance offensive brute et les bonus contextuels par type de dégâts |
+| `stat_bonuses` | Tous les identifiants de bonus de caractéristique (`strength`, `agility`, `stamina`, `intellect`, `spirit`, `all_stats`, `armor`, `critical_strike_rating`, `haste_rating`, `hit_rating`, `resist_all`, etc. — voir `STAT_IDS` dans `types.gd`) | Détermine les bonus `flat` et `percent` appliqués aux statistiques du personnage |
+
+Chaque entrée de ces tables pourra être référencée par les définitions JSON (`data/*.json`) afin d’éviter les chaînes libres et de garantir la cohérence entre le moteur, les contenus et l’interface.
+
 ## Travail restant
 
 | Domaine | Reste à construire |
